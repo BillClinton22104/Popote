@@ -1,0 +1,12 @@
+{
+  "name": "popote-robot",
+  "private": true,
+  "type": "module",
+  "description": "Robot de relevé des prix d'épicerie pour Popote",
+  "scripts": {
+    "relever": "node collecter.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}
