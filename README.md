@@ -7,7 +7,8 @@ Application web de planification de repas selon les **prix réels** des épiceri
 - `robot/collecter.mjs` : le robot. Il ouvre chaque site d'épicerie dans un navigateur, choisit la succursale et relève les prix.
 - `nettoyer.py` : il vérifie les prix relevés (filtres, prix unitaires) et produit `data/releve.json`.
 - `build.py` : il intègre le relevé dans l'app (`docs/index.html`).
-- `.github/workflows/prix.yml` : il lance le robot automatiquement **chaque jeudi matin**.
+- `.github/workflows/prix.yml` : essai du robot sur un serveur GitHub, à la main seulement (Maxi et Walmart bloquent les serveurs).
+- Le relevé hebdomadaire est fait chaque jeudi par une tâche programmée Claude, dans le navigateur de l'ordinateur ; elle publie ensuite les prix ici.
 
 ## Mise en ligne (à faire une seule fois)
 
@@ -15,7 +16,15 @@ Application web de planification de repas selon les **prix réels** des épiceri
 2. **Créer un dépôt** : bouton « New repository », nom `popote`, visibilité **Public** (obligatoire pour l'hébergement gratuit GitHub Pages).
 3. **Déposer les fichiers** : « Add file » → « Upload files », glisser tout le contenu du dossier `popote` (y compris le dossier `.github`), puis « Commit changes ».
 4. **Activer le site** : Settings → Pages → Source « Deploy from a branch », branche `main`, dossier `/docs` → Save. Le lien de l'app apparaît après une minute : `https://<ton-nom>.github.io/popote/`.
-5. **Lancer un premier relevé** : onglet Actions → « Relevé des prix » → « Run workflow ». Ensuite, il roule tout seul chaque jeudi.
+5. Les prix sont mis à jour chaque jeudi par la tâche programmée Claude, qui publie un commit « Relevé des prix du … ».
+
+## Robot sur ton ordinateur (Windows)
+
+Les sites de Maxi et de Walmart bloquent les serveurs. Le robot peut donc rouler sur ton ordinateur, avec ta connexion Internet.
+
+1. Installer **Node.js** (version LTS) depuis nodejs.org. À faire une seule fois.
+2. Dans le dossier `popote\robot`, double-cliquer sur **`lancer-robot.cmd`**.
+3. Le robot ouvre Microsoft Edge et relève les trois épiceries en même temps, en 25 à 30 minutes. Le bilan s'affiche à la fin et est enregistré dans `data\meta.json`.
 
 ## Ce qui peut arriver
 

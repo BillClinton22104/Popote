@@ -81,8 +81,22 @@ def best(cands, base):
     pool = [c for c in cands if c['u'] and c['b'] == base] or [c for c in cands if c['u']] or cands
     return sorted(pool, key=lambda c: (c['u'] if c['u'] else 9e9, c['p']))
 
-out = {'date': '2026-11-29', 'ville': 'Sherbrooke',
-       'magasins': [{'id': m[0], 'nom': m[1], 'succ': m[2]} for m in MAG],
+# Date du relevé et date des prix de chaque épicerie (une épicerie bloquée garde la date de ses derniers prix)
+from datetime import datetime
+from zoneinfo import ZoneInfo
+AUJ = datetime.now(ZoneInfo('America/Toronto')).date().isoformat()
+META = json.load(open(os.path.join(D, 'meta.json'), encoding='utf-8')) if os.path.exists(os.path.join(D, 'meta.json')) else {}
+try:
+    PREC = {m['id']: m.get('maj') for m in json.load(open(os.path.join(D, 'releve.json'), encoding='utf-8'))['magasins']}
+except Exception:
+    PREC = {}
+def maj(mid):
+    x = (META.get('magasins') or {}).get(mid) or {}
+    if x.get('releves'):
+        return META.get('date') or AUJ
+    return PREC.get(mid) or '2026-11-29'
+out = {'date': META.get('date') or AUJ, 'ville': 'Sherbrooke',
+       'magasins': [{'id': m[0], 'nom': m[1], 'succ': m[2], 'maj': maj(m[0])} for m in MAG],
        'ing': [[I[0], I[1], I[2], I[6]] for I in ING], 'prix': {}}
 stats = {}
 for mid, *_ in MAG:

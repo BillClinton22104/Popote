@@ -1,10 +1,9 @@
-name: Relevé des prix
+name: Relevé des prix (serveur, essai manuel)
 
+# Le relevé hebdomadaire est fait par une tâche programmée Claude dans le navigateur de l'ordinateur,
+# parce que Maxi et Walmart bloquent les serveurs. Ce flux reste disponible pour un essai à la main.
 on:
-  schedule:
-    # Chaque jeudi vers 6 h 20 (heure de l'Est) : les nouvelles circulaires commencent le jeudi.
-    - cron: '20 11 * * 4'
-  workflow_dispatch: {}   # bouton « Run workflow » pour lancer un relevé à la main
+  workflow_dispatch: {}
 
 permissions:
   contents: write
