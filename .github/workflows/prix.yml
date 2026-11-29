@@ -1,0 +1,39 @@
+name: Relevé des prix
+
+on:
+  schedule:
+    # Chaque jeudi vers 6 h 20 (heure de l'Est) : les nouvelles circulaires commencent le jeudi.
+    - cron: '20 11 * * 4'
+  workflow_dispatch: {}   # bouton « Run workflow » pour lancer un relevé à la main
+
+permissions:
+  contents: write
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Installer le robot
+        working-directory: robot
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+      - name: Relever les prix
+        working-directory: robot
+        run: node collecter.mjs
+      - name: Nettoyer et construire l'app
+        run: |
+          python3 nettoyer.py
+          python3 build.py
+      - name: Publier le nouveau relevé
+        run: |
+          git config user.name "popote-robot"
+          git config user.email "popote-robot@users.noreply.github.com"
+          git add data docs
+          git commit -m "Relevé des prix du $(date +%F)" || echo "Aucun changement"
+          git push
