@@ -1,20 +1,21 @@
 {
   "date": "2026-11-29",
+  "lieu": "navigateur",
   "magasins": {
     "maxi": {
-      "releves": 0,
+      "releves": 40,
       "total": 90,
-      "bloque": "bloqué dès l’accueil : Access Denied"
+      "bloque": "403 Access Denied au 41e ingrédient (patatedouce) ; 50 ingrédients non relevés"
     },
     "superc": {
       "releves": 0,
       "total": 90,
-      "bloque": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('input[type=\"text\"], input[type=\"search\"]').fi"
+      "bloque": "403 : page de vérification anti-robot Cloudflare (« Just a moment… ») dès la première recherche"
     },
     "walmart": {
       "releves": 0,
       "total": 90,
-      "bloque": "lait2"
+      "bloque": "redirection vers /blocked : CAPTCHA « appuyer et maintenir » dès la première recherche"
     }
   }
 }
