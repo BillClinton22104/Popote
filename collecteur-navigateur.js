@@ -51,7 +51,7 @@ const ING=[
 ["concombre","Concombre anglais","Fruits et légumes","concombre anglais","concombre","mini|cornichon|libanais|tzatziki|salade|marine","u"],
 ["champignon","Champignons blancs","Fruits et légumes","champignons blancs","champignon","conserve|soupe|creme|portobello|seche|shiitake|pleurote|sauce|marine|boite|pizza","g"],
 ["epinard", "Épinards bébé", "Fruits et légumes", "epinards", "^(?:[^ ]+ ){0,3}(?:bebes? )?epinards?\\b", "surgel|trempette|congel|pate|tortilla|coussin|feuillete|spanakopita|creme|nourriture|ravioli|craquel|fins au ble|tofu|jalapeno|hummus|houmous|feuillete|chien|chat|gaterie|saucisse|hache", "g"],
-["banane", "Bananes", "Fruits et légumes", "bananes", "^(?:[^ ]+ ){0,3}bananes?\\b", "chips|seche|pain|muffin|plantain|bio|yogourt|barre|lait|bonbon|puree|nourriture|collation|surgel|tranche|compote|pochette|melange", "g"],
+["banane", "Bananes", "Fruits et légumes", "bananes", "^(?:[^ ]+ ){0,3}bananes?\\b", "chips|seche|pain|muffin|plantain|bio|yogourt|barre|lait|bonbon|puree|nourriture|collation|surgel|tranche|compote|pochette|melange|smoothie|fraise|boisson|jus", "g"],
 ["pomme","Pommes (sac)","Fruits et légumes","pommes","^pommes?\\b|pommes? (mcintosh|cortland|gala|lobo|spartan|honeycrisp|empire|ambrosia|royal)","terre|jus|compote|sauce|chips|tarte|grenade|cannelle|croustade|beignet|vinaigre|seche|tranche|puree","g"],
 ["citron","Citrons","Fruits et légumes","citrons","citron","jus|vert|lime|limonade|tarte|gateau|\\bthe\\b|eau|zeste|confit|poivre|biscuit|vinaigrette|bonbon|yogourt|sorbet|savon|nettoy|detergent|vaisselle|tisane","u"],
 ["patatedouce","Patates douces","Fruits et légumes","patates douces","patates? douces?","frite|chips|puree|croustill|surgel|nourriture","g"],
