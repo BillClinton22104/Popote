@@ -563,3 +563,47 @@ desc: Croustilles de tortillas maison mijotées dans une sauce tomate, avec œuf
 4. Dans une autre poêle, cuire [oeufs] au plat.
 5. Ajouter les croustilles dans la sauce et mélanger 1 minute, juste pour les enrober : elles doivent rester un peu croquantes.
 6. Servir aussitôt avec un œuf, [cremesure] et [coriandre].
+
+=== riz_coco_dej
+nom: Riz au lait de coco, banane et cannelle
+origine: Thaïlande
+repas: dejeuner
+niveau: facile
+temps: 5 + 20
+portions: 4
+tags: avance, restes
+desc: Un déjeuner chaud et crémeux, végétalien et sans gluten. Se prépare la veille.
+- riz 150 | {¾} tasse~ (150 g) de riz
+- lait_coco 400 | {1} boîte~ (400 ml) de lait de coco
+- cassonade 40 | {3} c. à soupe de cassonade
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- sel 1 | {1} pincée~ de sel
+- banane 240 | {2} banane~
+1. Rincer [riz] dans une passoire jusqu'à ce que l'eau soit presque claire.
+2. Dans une casserole, mettre le riz, [lait_coco], 1½ tasse (375 ml) d'eau, [cassonade], [cannelle] et [sel]. Porter à ébullition en remuant.
+3. Baisser à feu doux, couvrir à demi et cuire 18 à 20 minutes en remuant souvent, jusqu'à ce que le riz soit tendre et crémeux. Ajouter un peu d'eau s'il épaissit trop.
+4. Servir chaud ou froid, garni de [banane] tranchée.
+note: Se garde 4 jours au réfrigérateur. Réchauffer 1 minute au micro-ondes avec un trait d'eau.
+
+=== hash_patate_douce
+nom: Poêlée de patates douces et haricots noirs
+origine: Mexique
+repas: dejeuner, diner
+niveau: facile
+temps: 10 + 15
+portions: 4
+desc: Un déjeuner salé et nourrissant, végétalien et sans gluten.
+- patatedouce 600 | {2} patate~ douce~ moyenne~
+- olive 30 | {2} c. à soupe d'huile d'olive
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- cumin 2 | {1} c. à thé de cumin moulu
+- chili 2 | {¼} c. à thé d'assaisonnement au chili
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés et égouttés
+- sel 2 | {¼} c. à thé de sel
+- avocat 1 | {1} avocat~
+1. Peler [patatedouce] et la couper en cubes de 1 cm : des petits cubes cuisent plus vite. Couper [oignon] et [poivron] en dés.
+2. Dans une grande poêle avec couvercle, chauffer [olive] à feu moyen-vif. Ajouter les patates douces et 3 c. à soupe d'eau, couvrir et cuire 6 minutes.
+3. Retirer le couvercle, ajouter l'oignon et le poivron. Cuire 6 minutes en remuant de temps en temps, jusqu'à ce que les patates douces soient tendres et dorées.
+4. Ajouter [cumin], [chili], [haricots_noirs] et [sel]. Cuire 2 minutes pour réchauffer les haricots.
+5. Servir avec [avocat] en tranches.

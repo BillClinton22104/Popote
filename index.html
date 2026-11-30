@@ -332,6 +332,45 @@ s.tk.x{font-weight:500;background:none;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){.tm.done{animation:none}}
 .tm button{width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.22);color:#fff;font-size:20px;cursor:pointer}
 #timers{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:45;max-width:calc(100% - 32px)}
+.pband.p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:980px){.pband.p4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.pband.p4{grid-template-columns:repeat(2,minmax(0,1fr))}.p4 .pst{display:block;padding:12px}.p4 .pst>span{display:none}.p4 .pst p{text-align:left}.p4 .pst strong{display:block;font-size:26px;margin:2px 0 0}.p4 .pst .wbar{margin:8px 0 4px}}
+.wbar.over i{background:#ffd2c8}
+.pact{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;margin:8px 0 6px}
+.pact p{margin:0;color:var(--muted);font-size:15px;flex:1 1 300px}.pact p svg{vertical-align:-3px}
+.pday{padding:18px 0 14px;border-top:1px solid var(--line)}
+.pday:first-of-type{border-top:0}
+.pdh{font-size:22px;margin:0 0 10px;display:flex;gap:6px 10px;align-items:center;flex-wrap:wrap}
+.pdh small{font:700 13px Figtree,system-ui,sans-serif;color:var(--tom);background:var(--tomsoft);padding:3px 10px;border-radius:999px}
+.pdh small.we{color:var(--ok);background:var(--soft)}
+.pslots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.ps{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:12px 14px 10px;display:flex;flex-direction:column;gap:6px}
+.ps.lk{border-color:var(--okfill);box-shadow:inset 0 0 0 1px var(--okfill)}
+.ps.left{background:var(--soft);border-style:dashed}
+.ps.none{background:var(--field);border-style:dashed}
+.psh{display:flex;justify-content:space-between;align-items:center;min-height:28px}
+.pm{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.plock{width:44px;height:44px;margin:-8px -10px -8px 0;border:0;border-radius:12px;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.plock:hover{background:var(--field)}.plock[aria-pressed=true]{color:var(--ok)}
+.psr{display:flex;flex-direction:column;gap:2px;margin:0;padding:0;border:0;background:none;text-align:left;font:inherit;color:inherit}
+button.psr{cursor:pointer}
+.psr b{font:800 18px/1.2 Archivo,system-ui,sans-serif;font-stretch:86%;text-wrap:balance}
+button.psr:hover b{text-decoration:underline;text-underline-offset:3px}
+.psr span{font-size:14px;color:var(--muted)}
+.psn{margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;font-weight:600;color:var(--muted)}
+.psn .g{color:var(--ok)}.psn .w{color:var(--tom)}
+.psf{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:6px;border-top:1px dashed var(--line)}
+.pcost{font-size:23px;font-weight:850;font-stretch:80%;color:var(--tom);font-family:Archivo,system-ui,sans-serif}
+.pcost.free{font:700 14px Figtree,system-ui,sans-serif;color:var(--muted)}
+dialog.rd.pk{width:min(720px,calc(100% - 32px))}
+.pkx{display:grid;gap:8px;margin:12px 0 14px}
+.pkl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pko{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);text-align:left;cursor:pointer;font:inherit;color:inherit}
+.pko:hover{border-color:var(--muted)}.pko.on{border-color:var(--tom);box-shadow:inset 0 0 0 1px var(--tom)}
+.pko.alt{background:var(--field);border-style:dashed}
+.pko b{font-weight:700}.pko .pkm{grid-column:1;font-size:14px;color:var(--muted)}
+.pko .pkc{grid-column:2;grid-row:1/span 2;font-size:20px;font-weight:850;font-stretch:80%;color:var(--tom);font-family:Archivo,system-ui,sans-serif;white-space:nowrap}
+.pko.alt .pkc{font:700 14px Figtree,system-ui,sans-serif;color:var(--muted)}
 footer{margin-top:40px;padding-block:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer p{margin:0 0 6px;max-width:820px}
 </style>
@@ -348,8 +387,8 @@ footer p{margin:0 0 6px;max-width:820px}
   <nav class="mods" aria-label="Sections de l’application">
     <a href="#config" data-route="config" class="on" aria-current="page">Configuration</a>
     <a href="#prix" data-route="prix">Prix réels</a>
-    <a href="#recettes" data-route="recettes">Recettes <small>nouveau</small></a>
-    <span aria-disabled="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Plan de repas <small>étape 4</small></span>
+    <a href="#recettes" data-route="recettes">Recettes</a>
+    <a href="#plan" data-route="plan">Plan de repas <small>nouveau</small></a>
     <span aria-disabled="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Garde-manger <small>étape 5</small></span>
     <span aria-disabled="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Liste d’épicerie <small>étape 6</small></span>
   </nav>
@@ -362,10 +401,11 @@ footer p{margin:0 0 6px;max-width:820px}
   </div>
   <section id="prixview" hidden aria-labelledby="prix-h"></section>
   <section id="recview" hidden aria-labelledby="rec-h"></section>
+  <section id="planview" hidden aria-labelledby="plan-h"></section>
 </main>
 
 <footer>
-  <p>Popote, prototype en construction : étape 3 sur 7 (banque de recettes). Tes choix sont gardés dans ce navigateur.</p>
+  <p>Popote, prototype en construction : étape 4 sur 7 (plan de repas). Tes choix sont gardés dans ce navigateur.</p>
   <p>Prix relevés le 29 novembre 2026 sur les sites en ligne des succursales indiquées; ils peuvent différer légèrement en magasin.</p>
   <p>Présence des épiceries : compilée de sources publiques en novembre 2026, approximative. Vérifie ta succursale sur le site de la bannière. Distances à vol d’oiseau.</p>
 </footer>
@@ -377,6 +417,8 @@ footer p{margin:0 0 6px;max-width:820px}
 </div></div>
 
 <div id="timers" class="tmbox" hidden aria-live="polite"></div>
+<dialog class="rd" id="rdlg" aria-labelledby="rd-h"></dialog>
+<dialog class="rd pk" id="pdlg" aria-labelledby="pk-h"></dialog>
 <script id="releve" type="application/json">/*RELEVE*/</script>
 <script id="recettes" type="application/json">/*RECETTES*/</script>
 <script>
@@ -396,6 +438,8 @@ pin:'<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="current
 cal:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
 info:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
 far:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h12M13 7l5 5-5 5"/></svg>',
+lock:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+unlock:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.6-1.8"/></svg>',
 clock:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
 ok:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 };
@@ -454,7 +498,7 @@ const EQUIP=[["four","Four"],["micro","Micro-ondes"],["mijoteuse","Mijoteuse"],[
 const LEVELS=[["facile","Facile",1,"Peu d’étapes, techniques de base, une dizaine d’ingrédients ou moins"],["moyen","Moyen",2,"Quelques techniques, cuisson en plusieurs temps"],["complexe","Plus complexe",3,"Recettes de fin de semaine : techniques avancées, plus de préparation"]];
 const MEALS=[["dej","Déjeuner"],["din","Dîner"],["sou","Souper"]];
 const STEPS=["Épiceries","Foyer et budget","Repas et temps","Résumé"];
-const ROAD=[["Configuration","Épiceries, foyer, budget, temps et difficulté","fait"],["Prix réels","Les prix exacts de tes succursales, relevés sur les sites des épiceries","fait"],["Banque de recettes","Recettes de partout, faciles à complexes, avec temps, portions et coût réel","now"],["Plan de repas","Déjeuners, dîners et soupers choisis selon les prix réels, ton budget et ton temps","next"],["Mon garde-manger","Coche ce que tu as déjà : recettes adaptées et liste allégée","next"],["Liste d’épicerie","Par épicerie et par rayon, coût réel, cases à cocher","next"],["Mise en ligne","App web installable et robot de prix automatique","next"]];
+const ROAD=[["Configuration","Épiceries, foyer, budget, temps et difficulté","fait"],["Prix réels","Les prix exacts de tes succursales, relevés sur les sites des épiceries","fait"],["Banque de recettes","Recettes de partout, faciles à complexes, avec temps, portions et coût réel","fait"],["Plan de repas","Déjeuners, dîners et soupers choisis selon les prix réels, ton budget et ton temps","now"],["Mon garde-manger","Coche ce que tu as déjà : recettes adaptées et liste allégée","next"],["Liste d’épicerie","Par épicerie et par rayon, coût réel, cases à cocher","next"],["Mise en ligne","App web installable et robot de prix automatique","next"]];
 
 const KEY="popote.v1";
 const D={step:0,maxStep:0,city:null,radius:25,onlyZone:true,filter:"all",stores:[],adults:2,kids:0,budget:160,unit:"sem",freq:"1w",day:"jeu",diet:[],avoid:[],
@@ -683,7 +727,7 @@ function bar(){
   const w=why(S.step),n=$("#next");
   $("#back").hidden=S.step===0;
   if(S.step<3){n.textContent="Continuer";n.disabled=!!w;$("#abmsg").textContent=w||`Ensuite : ${STEPS[S.step+1].toLowerCase()}`}
-  else{n.textContent="Générer mon plan";n.disabled=true;$("#abmsg").textContent="Le plan de repas arrive à l’étape 4. Les recettes sont déjà dans l’onglet Recettes."}
+  else{n.textContent=S.plan?"Voir mon plan de repas":"Générer mon plan";n.disabled=false;$("#abmsg").textContent=S.plan?"Ton plan sera mis à jour selon ces réglages.":"Les repas seront choisis selon ce profil et les prix réels."}
 }
 function draw(anim,k){
   panel.innerHTML=[s0,s1,s2,s3][S.step]();
@@ -773,7 +817,7 @@ panel.addEventListener("keydown",e=>{
 panel.addEventListener("focusout",e=>{if(e.target.id==="city")setTimeout(closeList,150)});
 $("#stepper").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
 $("#back").addEventListener("click",()=>go(Math.max(0,S.step-1)));
-$("#next").addEventListener("click",()=>{if(S.step<3&&!why(S.step))go(S.step+1)});
+$("#next").addEventListener("click",()=>{if(S.step<3){if(!why(S.step))go(S.step+1)}else location.hash="#plan"});
 
 
 /* ---------- Prix réels ---------- */
@@ -848,10 +892,10 @@ const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
 const RV={q:"",meal:"all",reg:"all",lvl:"all",prof:true,sort:"prix",store:"best",open:null,por:2,cook:null};
 const relStores=()=>{const ids=RL.magasins.map(m=>m.id),s=S.stores.filter(x=>ids.includes(x));return s.length?s:ids};
 const stName=id=>(RL.magasins.find(m=>m.id===id)||{nom:id}).nom;
-function priceOf(id,qty){
+function priceOf(id,qty,st){
   const base=INGM[id]&&INGM[id].base;if(!base)return null;
-  let best=null;
-  for(const s of RV.store==="best"?relStores():[RV.store]){
+  let best=null;st=st||RV.store;
+  for(const s of st==="best"?relStores():[st]){
     const cell=(RL.prix[id]||{})[s];if(!cell)continue;
     const x=cell.find(x=>x[4]&&x[5]===base);if(!x)continue;
     const c=base==="u"?qty*x[4]:qty/100*x[4];
@@ -884,14 +928,15 @@ function rInfo(r){
   const grp=block.length?"hors":!soft.length?"ok":(over===null||over<=20)?"presque":"hors";
   return {rm,block,soft,why:[...block,...soft],tot,we,ahead,grp};
 }
-function rCost(r,inf,f){
-  let sum=0,miss=0;const rows=[];
+function rCost(r,inf,f,st){
+  let sum=0,miss=0,save=0;const rows=[],sale=[];
   for(const i of r.ing){const [id,q]=i;
     if(inf.rm.has(id)){rows.push({i,q:q*f,x:true});continue}
-    const p=priceOf(id,q*f);if(p)sum+=p.c;else miss++;
+    const p=priceOf(id,q*f,st);
+    if(p){sum+=p.c;const x=p.x;if(x[3]&&x[2]&&x[3]>x[2]){save+=p.c*(x[3]/x[2]-1);sale.push(id)}}else miss++;
     rows.push({i,q:q*f,p});
   }
-  return {sum,miss,rows};
+  return {sum,miss,save,sale,rows};
 }
 function vegTag(r,inf){
   const ids=r.ing.filter(i=>!inf.rm.has(i[0])&&!optl(i)).map(i=>i[0]);
@@ -1010,7 +1055,7 @@ function recHTML(){
   <div class="rsum"><p id="rsumtxt"></p><div class="rsort" role="group" aria-label="Trier"><span>Trier :</span>${[["prix","Prix"],["temps","Temps"],["nom","Nom"]].map(([k,l])=>chip("sort",k,l)).join("")}</div></div>
   <div id="rlist"></div>
   <p class="pfoot">Toutes les recettes sont originales et n’utilisent que des ingrédients vendus dans tes épiceries, ceux du relevé de prix. Le coût correspond aux quantités utilisées; la liste d’épicerie (étape 6) calculera les formats à acheter. « Meilleur prix » prend, pour chaque ingrédient, l’épicerie la moins chère parmi celles que tu as choisies.</p>
-  <dialog class="rd" id="rdlg" aria-labelledby="rd-h"></dialog>`;
+`;
 }
 function rDetail(){
   const r=RC.find(x=>x.id===RV.open);if(!r)return "";
@@ -1031,7 +1076,7 @@ function rDetail(){
       <section><h3>Ingrédients <small>pour ${P} portion${P>1?"s":""}</small></h3><ul class="ril">${c.rows.map(o=>{const [id,,t]=o.i,txt=cap(scaleTxt(t,f,id,o.q)),mt=metric(id,o.q);
         const showMt=mt&&!/\(|c\. à (thé|soupe)|pincée|\d\s?(g|kg|ml|L)\b/.test(txt);
         const sub=[showMt?mt:"",optl(o.i)&&!o.x?"facultatif":""].filter(Boolean).join(" · ");
-        return `<li class="${o.x?"x":""}"><b>${esc(txt)}</b><span class="c${!o.x&&!o.p?" na":""}">${o.x?"retiré":o.p?`${mc(o.p.c)}<small>${esc(stName(o.p.s))}</small>`:"prix à venir"}</span>${sub?`<span class="q">${esc(sub)}</span>`:""}</li>`}).join("")}</ul>
+        return `<li class="${o.x?"x":""}"><b>${esc(txt)}</b><span class="c${!o.x&&!o.p?" na":""}">${o.x?"retiré":o.p?`${mc(o.p.c)}<small>${esc(stName(o.p.s))}${o.p.x[3]>o.p.x[2]?" · rabais":""}</small>`:"prix à venir"}</span>${sub?`<span class="q">${esc(sub)}</span>`:""}</li>`}).join("")}</ul>
         <div class="rtot"><span>Total pour ${P} portion${P>1?"s":""}</span><span>${m2(c.sum)}</span></div>
         <p class="rhint">Coût des quantités utilisées, au prix du format le plus avantageux.</p></section>
       <section><div class="rh"><h3>Préparation</h3><button type="button" class="btn pri" data-ra="cook">Cuisiner pas à pas</button></div>
@@ -1089,16 +1134,15 @@ function addTimer(min,l){
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tm]");if(!b)return;const k=TM.findIndex(t=>String(t.id)===b.dataset.tm);if(k>=0)TM.splice(k,1);drawTimers()});
 const rview=$("#recview");
 function redraw(keepScroll){const d=$("#rdlg");if(!d)return;const y=d.scrollTop;d.innerHTML=rDetail();d.scrollTop=keepScroll?y:0;drawTimers()}
-function openRec(id){
+function openRec(id,por){
   const d=$("#rdlg");if(!d)return;
-  RV.open=id;RV.cook=null;RV.por=Math.max(1,Math.round(portions()));
+  RV.open=id;RV.cook=null;RV.por=Math.max(1,Math.round(por||portions()));
   redraw(false);
   if(!d.open){d.showModal();d.addEventListener("close",()=>{RV.cook=null;wake(false);drawTimers()},{once:true})}
   const x=d.querySelector(".rdx");if(x)x.focus({preventScroll:true});
 }
 rview.addEventListener("input",e=>{if(e.target.id==="rq"){RV.q=e.target.value;rList()}});
-rview.addEventListener("click",e=>{
-  const card=e.target.closest("[data-rid]");if(card){openRec(card.dataset.rid);return}
+$("#rdlg").addEventListener("click",e=>{
   const d=$("#rdlg");
   if(e.target===d){d.close();return}
   const t=e.target.closest("[data-ra]");if(!t)return;
@@ -1111,6 +1155,11 @@ rview.addEventListener("click",e=>{
     if(a==="cnext"&&RV.cook>=r.etapes.length-1){RV.cook=null;wake(false);redraw(false);return}
     RV.cook+=a==="cnext"?1:-1;redraw(false);const b=d.querySelector(`[data-ra="${a}"]`);if(b&&!b.disabled)b.focus();return}
   if(a==="timer"){addTimer(+v,t.dataset.l||"Minuteur");return}
+});
+rview.addEventListener("click",e=>{
+  const card=e.target.closest("[data-rid]");if(card){openRec(card.dataset.rid);return}
+  const t=e.target.closest("[data-ra]");if(!t)return;
+  const a=t.dataset.ra,v=t.dataset.v;
   if(a==="prof")RV.prof=!RV.prof;else RV[a]=v;
   const y=window.scrollY;rview.innerHTML=recHTML();rList();window.scrollTo(0,y);
   const b=rview.querySelector(a==="prof"?`.pctl [data-ra="prof"]`:`[data-ra="${a}"][data-v="${CSS.escape(v||"")}"]`);if(b)b.focus({preventScroll:true});
@@ -1120,12 +1169,192 @@ document.addEventListener("keydown",e=>{
   if(e.key==="ArrowRight"){const b=$('#rdlg [data-ra="cnext"]');if(b)b.click()}
   else if(e.key==="ArrowLeft"){const b=$('#rdlg [data-ra="cprev"]');if(b&&!b.disabled)b.click()}
 });
+/* ---------- Plan de repas ---------- */
+const PN={"2pw":4,"1w":7,"2w":14,"1m":28};
+const MK={dej:"dejeuner",din:"diner",sou:"souper"};
+const DOWK=["dim","lun","mar","mer","jeu","ven","sam"];
+const RCM={};RC.forEach(r=>{RCM[r.id]=r});
+const PERISH=/^(coriandre|persil|epinard|chou|creme35|cremesure|avocat|oignonvert|celeri|romaine|champignon|courgette|yogourt|feta|tortillas|pain|lime|citron|gingembre|brocoli|concombre|tomate|lait_coco|fcreme)$/;
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const dKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const pDate=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d,12)};
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function pStart(){const t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+((DOWK.indexOf(S.day)-t.getDay()+7)%7));return t}
+const pDays=P=>[...Array(P.n)].map((_,i)=>addD(pDate(P.start),i));
+const isWE=d=>d.getDay()===0||d.getDay()===6;
+const mealsOn=()=>MEALS.map(m=>m[0]).filter(m=>S.meals[m].on);
+const useLeft=()=>S.left&&S.meals.din.on&&S.meals.sou.on;
+const fmtDay=d=>cap(d.toLocaleDateString("fr-CA",{weekday:"long",day:"numeric",month:"long"}));
+const mLab=m=>MEALS.find(x=>x[0]===m)[1];
+function baseOf(r){for(const i of r.ing){if(optl(i))continue;const id=i[0];if(/^(spaghetti|penne|macaroni|nouilles_oeufs|nouilles_riz|lasagne)$/.test(id))return "pâtes";if(/^(riz|basmati)$/.test(id))return "riz";if(/^(pdt|patatedouce)$/.test(id))return "pdt";if(/^(tortillas|pain)$/.test(id))return "pain"}return "autre"}
+function protOf(r){for(const i of r.ing){if(optl(i))continue;const id=i[0];if(/^poulet_/.test(id))return "poulet";if(/^(boeuf_|steak$)/.test(id))return "bœuf";if(PORK.test(id))return "porc";if(FISH.test(id)||SEA.test(id))return "poisson"}return "végé"}
+let PC={};
+function pCalc(){PC={};for(const r of RC){const inf=rInfo(r),c=rCost(r,inf,1,"best");PC[r.id]={inf,per:c.sum/r.portions,miss:c.miss,save:c.save/r.portions,sale:c.sale,prot:protOf(r),base:baseOf(r),tot:r.prep+(r.cuisson||0)+(r.attente||0)}}}
+function slotLim(day,m){const we=S.we&&isWE(day);if(m==="sou")return we?Math.max(S.meals.sou.min,S.weMin):S.meals.sou.min;if(m==="dej")return we?Math.max(S.meals.dej.min,30):S.meals.dej.min;return S.meals.din.min}
+/* 0 = respecte tout · 1 = jusqu'à 20 min de plus · 2 = autre niveau · 3 = trop long · -1 = exclu (restriction, aliment évité, équipement, mauvais repas) */
+function fitLvl(r,m,day){
+  const x=PC[r.id];if(!x||!r.repas.includes(MK[m])||x.inf.block.length)return -1;
+  const lim=slotLim(day,m),tOK=x.tot<=lim||(hasTag(r,"avance")&&(m!=="sou"||S.prep)),t20=x.tot<=lim+20,lOK=S.levels.includes(r.niveau);
+  return tOK&&lOK?0:t20&&lOK?1:(tOK||t20)?2:3;
+}
+const leftAfter=(P,i)=>!!(P.slots[`${i+1}-din`]&&P.slots[`${i+1}-din`].left&&mealsOn().includes("din"));
+const slotPor=(P,i,m)=>m==="sou"&&leftAfter(P,i)?portions()*2:portions();
+function perishIn(P,skip){const s=new Set();for(const k in P.slots){if(k===skip)continue;const x=P.slots[k];if(x.r&&RCM[x.r])for(const i of RCM[x.r].ing)if(PERISH.test(i[0]))s.add(i[0])}return s}
+function counts(P,skip){const c={prot:{},base:{}};for(const k in P.slots){if(k===skip||k.endsWith("dej"))continue;const x=P.slots[k];if(!x.r||!PC[x.r])continue;const p=PC[x.r];c.prot[p.prot]=(c.prot[p.prot]||0)+1;c.base[p.base]=(c.base[p.base]||0)+1}return c}
+function usedDays(P,skip){const u={};for(const k in P.slots){if(k===skip)continue;const x=P.slots[k];if(x.r)(u[x.r]=u[x.r]||[]).push(+k.split("-")[0])}return u}
+function scoreR(r,P,i,m,ctx){
+  const x=PC[r.id],pp=Math.max(.6,perPortion()*({dej:.55,din:.95,sou:1.35}[m])),ratio=x.per/pp;
+  /* sous la cible du budget, le prix compte peu; au-dessus, il pèse lourd */
+  let s=(ratio<=1?-.8*ratio:-.8-3.5*(ratio-1))+4*(x.per?x.save/x.per:0)-2*x.miss;
+  const u=ctx.used[r.id]||[];
+  if(m==="dej"){if(u.some(d=>Math.abs(d-i)<=1))s-=4;else if(u.length)s+=.3}
+  else{
+    if(u.length)s-=9;
+    for(const k of [`${i-1}-sou`,`${i-1}-din`,`${i}-sou`,`${i}-din`,`${i+1}-sou`,`${i+1}-din`]){const sl=P.slots[k];if(!sl||!sl.r||sl.r===r.id||!PC[sl.r])continue;const o=PC[sl.r];
+      if(o.prot===x.prot)s-=x.prot==="végé"?.6:1.3;if(o.base===x.base&&x.base!=="autre")s-=1.1;if(regOf(RCM[sl.r].origine)===regOf(r.origine))s-=.9}
+    s-=.45*((ctx.cnt.prot[x.prot]||0)+(ctx.cnt.base[x.base]||0));
+  }
+  let sh=0;for(const i2 of r.ing)if(PERISH.test(i2[0])&&ctx.perish.has(i2[0]))sh++;s+=Math.min(3,sh)*.5;
+  if(m==="sou"&&useLeft()&&i<P.n-1&&hasTag(r,"restes"))s+=1.6;
+  return s-Math.max(0,fitLvl(r,m,ctx.day))*3;
+}
+function pick(P,i,m,day,R,skip){
+  const ctx={used:usedDays(P,skip),perish:perishIn(P,skip),cnt:counts(P,skip),day};
+  let L=[];for(const lv of [0,1,2,3]){L=RC.filter(r=>{const f=fitLvl(r,m,day);return f>=0&&f<=lv});if(L.length>=3||(lv===3&&L.length))break}
+  let best=null,bs=-1e9;for(const r of L){const s=scoreR(r,P,i,m,ctx)+(R?R()*2:0);if(s>bs){bs=s;best=r}}
+  return best;
+}
+const pBudget=P=>weekB()*P.n/7;
+function pTotal(P){let t=0;const ms=mealsOn();for(const k in P.slots){const x=P.slots[k],[i,m]=k.split("-");if(!x.r||!PC[x.r]||!ms.includes(m)||+i>=P.n)continue;t+=PC[x.r].per*slotPor(P,+i,m)}return t}
+function fitBudget(P){
+  const B=pBudget(P),days=pDays(P);
+  for(let it=0;it<P.n*3&&pTotal(P)>B;it++){
+    let best=null;
+    for(const k in P.slots){const x=P.slots[k];if(!x.r||x.lock)continue;const [i,m]=k.split("-"),I=+i,cur=PC[x.r].per,por=slotPor(P,I,m),used=usedDays(P,k);
+      for(const r of RC){const f=fitLvl(r,m,days[I]);if(f<0||f>1||r.id===x.r)continue;if(m!=="dej"&&used[r.id])continue;if(m==="sou"&&leftAfter(P,I)&&!hasTag(r,"restes"))continue;
+        const gain=(cur-PC[r.id].per)*por-f*.5;if(gain>.3&&(!best||gain>best.gain))best={k,r,gain}}}
+    if(!best)break;P.slots[best.k]={r:best.r.id};
+  }
+}
+function genPlan(keep){
+  pCalc();
+  const start=pStart(),n=PN[S.freq]||7,R=rng((Math.random()*2147483647)|0);
+  const P={start:dKey(start),n,slots:{}};
+  if(keep&&S.plan&&S.plan.start===P.start&&S.plan.n===n)for(const k in S.plan.slots)if(S.plan.slots[k].lock)P.slots[k]=S.plan.slots[k];
+  const days=pDays(P),ms=mealsOn();
+  for(let i=0;i<n;i++)for(const m of ["sou","din","dej"]){
+    if(!ms.includes(m))continue;const k=`${i}-${m}`;if(P.slots[k])continue;
+    if(m==="din"&&useLeft()&&i>0){const p=P.slots[`${i-1}-sou`];if(p&&p.r&&hasTag(RCM[p.r],"restes")){P.slots[k]={left:true};continue}}
+    const r=pick(P,i,m,days[i],R,k);P.slots[k]=r?{r:r.id}:{none:true,empty:true};
+  }
+  fitBudget(P);
+  return P;
+}
+function normalize(P){
+  const days=pDays(P),ms=mealsOn();
+  for(let i=0;i<P.n;i++)for(const m of ["sou","din","dej"]){
+    if(!ms.includes(m))continue;const k=`${i}-${m}`,x=P.slots[k];
+    if(x&&x.left){const p=P.slots[`${i-1}-sou`];if(!(useLeft()&&i>0&&p&&p.r&&RCM[p.r]&&hasTag(RCM[p.r],"restes")))delete P.slots[k]}
+    if(x&&x.r&&!RCM[x.r])delete P.slots[k];
+    if(!P.slots[k]||(P.slots[k].empty&&!P.slots[k].lock)){const r=pick(P,i,m,days[i],rng(i*97+m.charCodeAt(0)),k);P.slots[k]=r?{r:r.id}:{none:true,empty:true}}
+  }
+}
+const plview=$("#planview");
+const PL={pick:null,q:""};
+function slotHTML(P,i,m,d){
+  const k=`${i}-${m}`,x=P.slots[k]||{none:true},lab=mLab(m);
+  if(x.left){const r=RCM[P.slots[`${i-1}-sou`].r];
+    return `<div class="ps left"><div class="psh"><span class="pm">${lab}</span></div>
+      <button type="button" class="psr" data-pa="open" data-k="${k}"><b>Restes : ${esc(r.nom)}</b><span>Cuisiné en double au souper d’hier</span></button>
+      <div class="psf"><span class="pcost free">Déjà compté</span><button type="button" class="link" data-pa="swap" data-k="${k}">Changer</button></div></div>`}
+  if(!x.r)return `<div class="ps none"><div class="psh"><span class="pm">${lab}</span></div>
+      <p class="psr">${x.empty?`<b>Aucune recette compatible</b><span>Aucune recette de la banque ne respecte toutes tes restrictions pour ce repas.</span>`:`<b>Pas de repas planifié</b><span>Restaurant, repas chez des amis…</span>`}</p>
+      <div class="psf"><span class="pcost free">0 $</span><button type="button" class="link" data-pa="swap" data-k="${k}">Choisir un repas</button></div></div>`;
+  const r=RCM[x.r],c=PC[r.id],por=slotPor(P,i,m),f=fitLvl(r,m,d),notes=[];
+  if(m==="sou"&&leftAfter(P,i))notes.push(["g","En double pour le dîner de demain"]);
+  if(f===-1)notes.push(["w","Ne respecte plus ton profil"]);else if(f===1)notes.push(["w","Un peu plus long que ton temps"]);else if(f===2)notes.push(["w","Autre niveau que ton choix"]);else if(f===3)notes.push(["w","Plus long que ton temps"]);
+  if(fitLvl(r,m,d)>=0&&hasTag(r,"avance")&&c.tot>slotLim(d,m))notes.push(["","À préparer d’avance"]);
+  if(c.sale.length)notes.push(["g","En rabais : "+c.sale.slice(0,2).map(id=>ingNom(id).toLowerCase()).join(", ")]);
+  return `<div class="ps${x.lock?" lk":""}"><div class="psh"><span class="pm">${lab}</span><button type="button" class="plock" data-pa="lock" data-k="${k}" aria-pressed="${!!x.lock}" aria-label="${x.lock?"Déverrouiller":"Verrouiller"} : ${esc(r.nom)}" title="${x.lock?"Verrouillé : gardé quand tu refais le plan":"Verrouiller pour le garder"}">${x.lock?I.lock:I.unlock}</button></div>
+    <button type="button" class="psr" data-pa="open" data-k="${k}"><b>${esc(r.nom)}</b><span>${esc(r.origine)} · ${fmtTot(r)} · ${fmtN(por)} portion${por>=2?"s":""}</span></button>
+    ${notes.length?`<p class="psn">${notes.map(([c2,t])=>`<span class="${c2}">${esc(t)}</span>`).join("")}</p>`:""}
+    <div class="psf"><span class="pcost num">${m2(c.per*por)}</span><button type="button" class="link" data-pa="swap" data-k="${k}">Changer</button></div></div>`;
+}
+function planHTML(){
+  if(!RC.length||!RL.ing.length)return `<div class="head"><h1 id="plan-h">Plan de repas</h1><p class="lede">Les recettes ou les prix ne sont pas disponibles pour le moment.</p></div>`;
+  const ms=mealsOn();
+  if(!ms.length)return `<div class="head"><h1 id="plan-h">Plan de repas</h1><p class="lede">Aucun repas n’est activé. <a class="link" href="#config">Choisis tes repas dans la configuration</a>.</p></div>`;
+  pCalc();
+  if(!S.plan||!S.plan.slots||!S.plan.start){S.plan=genPlan(false)}
+  normalize(S.plan);save();
+  const P=S.plan,days=pDays(P),B=pBudget(P),T=pTotal(P),today=new Date();today.setHours(12,0,0,0);
+  let cooked=0,left=0,none=0,mins=0,sv=0,eaten=0;const orig=new Set(),sale=new Set();
+  for(let i=0;i<P.n;i++)for(const m of ms){const x=P.slots[`${i}-${m}`];if(!x)continue;
+    if(x.left){left++;eaten++;continue}if(!x.r){none++;continue}
+    const r=RCM[x.r],c=PC[r.id];cooked++;eaten++;mins+=r.prep+(r.cuisson||0);sv+=c.save*slotPor(P,i,m);orig.add(r.origine);c.sale.forEach(id=>sale.add(id))}
+  const end=addD(pDate(P.start),P.n-1),ended=today>end,stale=!ended&&(P.n!==(PN[S.freq]||7)||(today<pDate(P.start)&&P.start!==dKey(pStart())));
+  const over=T>B,pct=Math.min(100,T/Math.max(1,B)*100);
+  const who=`${S.adults} adulte${S.adults>1?"s":""}${S.kids?` et ${S.kids} enfant${S.kids>1?"s":""}`:""}`;
+  return `<div class="head"><h1 id="plan-h">Ton plan de repas</h1><p class="lede">${fmtDay(days[0])} au ${fmtDay(end).toLowerCase()} : ${P.n} jours jusqu’à ta prochaine épicerie, pour ${who}. Les repas sont choisis selon les prix réels, ton budget, ton temps et la variété.</p></div>
+  ${!S.city?`<p class="pwarn">Ta configuration n’est pas terminée : le plan utilise les réglages par défaut. <a class="link" href="#config">Configurer mon profil</a></p>`:""}
+  ${ended?`<p class="pwarn">Ce plan est terminé. <button type="button" class="link" data-pa="regen">Faire le plan de la prochaine épicerie</button></p>`:stale?`<p class="pwarn">Ton jour ou ta fréquence d’épicerie a changé. <button type="button" class="link" data-pa="regen">Refaire le plan</button></p>`:""}
+  <div class="pband p4">
+    <div class="pst"><b>Coût du plan</b><span>Budget de ${m2(B)} pour ${P.n} jours</span><div class="wbar${over?" over":""}" aria-hidden="true"><i style="width:${pct}%"></i></div><p><strong class="num">${money(T)}</strong>${over?"au-dessus du budget":"dans ton budget"}</p><small>≈ ${m2(T/Math.max(1,eaten*portions()))} par portion</small></div>
+    <div class="pst"><b>Repas</b><span>${P.n} jours</span><p><strong class="num">${cooked}</strong>à cuisiner</p><small>${left?`${left} dîner${left>1?"s":""} avec les restes`:"Sans restes planifiés"}${none?` · ${none} sans repas`:""}</small></div>
+    <div class="pst"><b>Temps en cuisine</b><span>préparation et cuisson</span><p><strong class="num">${fmtMin(Math.round(mins/5)*5)}</strong>en tout</p><small>≈ ${fmtMin(Math.round(mins/P.n/5)*5)} par jour</small></div>
+    <div class="pst"><b>Rabais utilisés</b><span>${sale.size} ingrédient${sale.size>1?"s":""} en spécial</span><p><strong class="num">${m2(sv)}</strong>économisés</p><small>${orig.size} cuisines différentes</small></div>
+  </div>
+  ${over?`<p class="pwarn">Même avec les recettes les moins chères qui respectent ton profil, ce plan dépasse ton budget de ${m2(T-B)}. Pour l’alléger : plus de recettes végé, les restes pour le dîner, ou retirer quelques repas (« Changer », puis « Pas de repas »).</p>`:""}
+  <div class="pact"><button type="button" class="btn pri" data-pa="regen">Nouveau plan</button><p>Les repas verrouillés ${I.lock} sont gardés. Touche un repas pour voir la recette à la bonne quantité, ou « Changer » pour en choisir un autre.</p></div>
+  ${days.map((d,i)=>`<section class="pday" aria-label="${esc(fmtDay(d))}"><h3 class="pdh">${fmtDay(d)}${i===0?`<small>Jour de l’épicerie</small>`:""}${S.we&&isWE(d)?`<small class="we">Fin de semaine</small>`:""}</h3><div class="pslots">${ms.map(m=>slotHTML(P,i,m,d)).join("")}</div></section>`).join("")}
+  <p class="pfoot">Le coût d’un repas correspond aux quantités utilisées, au meilleur prix de chaque ingrédient parmi tes épiceries. La liste d’épicerie (étape 6) regroupera tout par épicerie et par rayon, en formats réels. Ton plan est gardé dans ce navigateur.</p>`;
+}
+function pickHTML(){
+  const P=S.plan,k=PL.pick;if(!P||!k)return "";
+  const [i,m]=k.split("-"),I=+i,d=pDays(P)[I],cur=P.slots[k]||{},ctx={used:usedDays(P,k),perish:perishIn(P,k),cnt:counts(P,k),day:d},q=nrm(PL.q);
+  const por=slotPor(P,I,m),prev=P.slots[`${I-1}-sou`];
+  const canLeft=m==="din"&&useLeft()&&I>0&&prev&&prev.r&&hasTag(RCM[prev.r],"restes")&&!cur.left;
+  const L=RC.map(r=>({r,f:fitLvl(r,m,d)})).filter(o=>o.f>=0&&o.f<=2&&(!q||nrm(o.r.nom+" "+o.r.origine+" "+regOf(o.r.origine)).includes(q)||o.r.ing.some(x=>nrm(ingNom(x[0])).includes(q))))
+    .map(o=>({...o,s:scoreR(o.r,P,I,m,ctx)})).sort((a,b)=>b.s-a.s).slice(0,40);
+  const lvTxt=["","un peu plus long","autre niveau"];
+  return `<div class="rdh"><div><span class="ro">${esc(fmtDay(d))} · ${mLab(m)}</span><h2 id="pk-h">Choisir un repas</h2><p>Classés selon ton profil, les prix, les rabais et la variété de ton plan. Prix pour ${fmtN(por)} portion${por>=2?"s":""}.</p></div><button type="button" class="rdx" data-pa="pclose" aria-label="Fermer">×</button></div>
+  <div class="rdb"><input type="search" id="pkq" placeholder="Chercher (ex. : poulet, Cuba, végé)" aria-label="Chercher une recette" value="${esc(PL.q)}">
+    <div class="pkx">${canLeft?`<button type="button" class="pko alt" data-pa="setleft"><b>Restes du souper d’hier</b><span class="pkm">${esc(RCM[prev.r].nom)}, cuisiné en double</span><span class="pkc">inclus</span></button>`:""}
+      <button type="button" class="pko alt" data-pa="setnone"><b>Pas de repas</b><span class="pkm">Restaurant, repas chez des amis…</span><span class="pkc">0 $</span></button></div>
+    <ul class="pkl">${L.map(({r,f})=>{const c=PC[r.id],t=[];if(ctx.used[r.id])t.push("déjà au plan");if(f)t.push(lvTxt[f]);if(c.sale.length)t.push("en rabais");const v=vegTag(r,c.inf);if(v)t.push(v.toLowerCase());
+      return `<li><button type="button" class="pko${cur.r===r.id?" on":""}" data-pa="setr" data-v="${esc(r.id)}"><b>${esc(r.nom)}</b><span class="pkm">${esc(r.origine)} · ${fmtTot(r)} · ${LVL[r.niveau][0]}${t.length?" · "+esc(t.join(" · ")):""}</span><span class="pkc num">${m2(c.per*por)}</span></button></li>`}).join("")||`<li class="note">Aucune recette ne correspond.</li>`}</ul>
+  </div>`;
+}
+function drawPlan(keepScroll){const y=window.scrollY;plview.innerHTML=planHTML();if(keepScroll)window.scrollTo(0,y)}
+function openPick(k){const d=$("#pdlg");PL.pick=k;PL.q="";d.innerHTML=pickHTML();if(!d.open)d.showModal();const x=d.querySelector("#pkq");if(x&&matchMedia("(pointer:fine)").matches)x.focus();else{const c=d.querySelector(".rdx");if(c)c.focus()}}
+function pChange(fn){fn(S.plan);normalize(S.plan);save();const d=$("#pdlg");if(d.open)d.close();drawPlan(true)}
+plview.addEventListener("click",e=>{
+  const t=e.target.closest("[data-pa]");if(!t)return;
+  const a=t.dataset.pa,k=t.dataset.k;
+  if(a==="regen"){S.plan=genPlan(true);save();drawPlan(false);window.scrollTo(0,0);return}
+  if(a==="lock"){S.plan.slots[k].lock=!S.plan.slots[k].lock;save();drawPlan(true);const b=plview.querySelector(`[data-pa="lock"][data-k="${k}"]`);if(b)b.focus({preventScroll:true});return}
+  if(a==="swap"){openPick(k);return}
+  if(a==="open"){const [i,m]=k.split("-"),x=S.plan.slots[k];const rid=x.left?S.plan.slots[`${+i-1}-sou`].r:x.r;openRec(rid,x.left?portions():slotPor(S.plan,+i,m));return}
+});
+const pdlg=$("#pdlg");
+pdlg.addEventListener("input",e=>{if(e.target.id==="pkq"){PL.q=e.target.value;const y=pdlg.querySelector(".pkl");const tmp=document.createElement("div");tmp.innerHTML=pickHTML();y.replaceWith(tmp.querySelector(".pkl"))}});
+pdlg.addEventListener("click",e=>{
+  if(e.target===pdlg){pdlg.close();return}
+  const t=e.target.closest("[data-pa]");if(!t)return;const a=t.dataset.pa,k=PL.pick;
+  if(a==="pclose"){pdlg.close();return}
+  if(a==="setr")pChange(P=>{P.slots[k]={r:t.dataset.v,lock:true}});
+  else if(a==="setnone")pChange(P=>{P.slots[k]={none:true,lock:true}});
+  else if(a==="setleft")pChange(P=>{P.slots[k]={left:true}});
+});
 function applyRoute(){
-  const h=location.hash.slice(1),r=["prix","recettes"].includes(h)?h:"config";
-  $("#cfgview").hidden=r!=="config";pview.hidden=r!=="prix";rview.hidden=r!=="recettes";document.querySelector(".ab").hidden=r!=="config";
+  const h=location.hash.slice(1),r=["prix","recettes","plan"].includes(h)?h:"config";
+  ["rdlg","pdlg"].forEach(id=>{const d=$("#"+id);if(d&&d.open)d.close()});
+  $("#cfgview").hidden=r!=="config";pview.hidden=r!=="prix";rview.hidden=r!=="recettes";plview.hidden=r!=="plan";document.querySelector(".ab").hidden=r!=="config";
   document.querySelectorAll(".mods [data-route]").forEach(a=>{const on=a.dataset.route===r;a.classList.toggle("on",on);on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
   if(r==="prix"&&!pview.dataset.ready){pview.innerHTML=prixHTML();pview.dataset.ready="1";if(RL.ing.length)plist()}
-  if(r==="recettes"){const d=$("#rdlg");if(d&&d.open)d.close();rview.innerHTML=recHTML();if(RC.length)rList()}
+  if(r==="recettes"){rview.innerHTML=recHTML();if(RC.length)rList()}
+  if(r==="plan")drawPlan(false);
+  if(r==="config")bar();
   if(r!=="config")window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",applyRoute);
