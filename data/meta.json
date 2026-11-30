@@ -3,19 +3,19 @@
   "lieu": "navigateur",
   "magasins": {
     "maxi": {
-      "releves": 40,
-      "total": 90,
-      "bloque": "403 Access Denied au 41e ingrédient (patatedouce) ; 50 ingrédients non relevés"
-    },
-    "superc": {
       "releves": 0,
       "total": 90,
-      "bloque": "403 : page de vérification anti-robot Cloudflare (« Just a moment… ») dès la première recherche"
+      "bloque": "403 Access Denied dès l'accueil (blocage encore actif depuis le relevé précédent)"
+    },
+    "superc": {
+      "releves": 90,
+      "total": 90,
+      "bloque": null
     },
     "walmart": {
       "releves": 0,
       "total": 90,
-      "bloque": "redirection vers /blocked : CAPTCHA « appuyer et maintenir » dès la première recherche"
+      "bloque": "page de vérification anti-robot (CAPTCHA « appuyer et maintenir ») dès la première recherche"
     }
   }
 }
