@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-29",
-  "lieu": "navigateur",
-  "magasins": {
-    "maxi": {
-      "releves": 0,
-      "total": 90,
-      "bloque": "403 Access Denied dès l'accueil (blocage encore actif depuis le relevé précédent)"
-    },
-    "superc": {
-      "releves": 90,
-      "total": 90,
-      "bloque": null
-    },
-    "walmart": {
-      "releves": 0,
-      "total": 90,
-      "bloque": "page de vérification anti-robot (CAPTCHA « appuyer et maintenir ») dès la première recherche"
-    }
+ "date": "2026-11-29",
+ "lieu": "navigateur",
+ "magasins": {
+  "maxi": {
+   "releves": 0,
+   "total": 105,
+   "bloque": "403 Access Denied dès l'accueil (blocage encore actif depuis le relevé précédent)"
+  },
+  "superc": {
+   "releves": 105,
+   "total": 105,
+   "bloque": null
+  },
+  "walmart": {
+   "releves": 0,
+   "total": 105,
+   "bloque": "page de vérification anti-robot (CAPTCHA « appuyer et maintenir ») dès la première recherche"
   }
+ }
 }
