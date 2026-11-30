@@ -1,0 +1,689 @@
+# Dîners, soupes et repas légers
+
+=== soupe_pois
+nom: Soupe aux pois à l'ancienne
+origine: Québec
+repas: diner, souper
+niveau: facile
+temps: 15 + 120
+portions: 6
+tags: restes, congel, avance
+desc: Une grande soupe-repas réconfortante, qui coûte très peu par bol.
+- pois_casses 450 | {2} tasse~ (450 g) de pois cassés jaunes
+- oignon 150 | {1} oignon~ moyen~
+- carotte 160 | {2} carotte~
+- celeri 0.2 | {2} branche~ de céleri
+- jambon 200 | {1½} tasse~ (200 g) de jambon cuit en dés
+- bouillon_poulet 1000 | {4} tasse~ (1 L) de bouillon de poulet
+- thym 1 | {1} c. à thé de thym séché
+- sel 3 | {½} c. à thé de sel
+- poivre 1 | poivre, au goût
+1. Rincer [pois_casses] dans une passoire sous l'eau froide. Hacher [oignon], couper [carotte] et [celeri] en petits dés.
+2. Dans une grande casserole de 5 L, mettre les pois, les légumes, [jambon], [bouillon_poulet], 6 tasses (1,5 L) d'eau et [thym].
+3. Porter à ébullition à feu vif. Avec une cuillère, retirer l'écume qui se forme sur le dessus.
+4. Baisser à feu doux, couvrir en laissant le couvercle entrouvert et mijoter 1 h 30 à 2 h, en remuant toutes les 20 minutes pour que les pois ne collent pas au fond. La soupe est prête quand les pois sont défaits.
+5. Assaisonner avec [sel] et [poivre]. La soupe épaissit en refroidissant : allonger d'eau en la réchauffant.
+note: Se fait aussi à la mijoteuse : 8 heures à faible intensité.
+
+=== soupe_lentilles
+nom: Soupe-repas aux lentilles et légumes
+origine: Méditerranée
+repas: diner, souper
+niveau: facile
+temps: 15 + 35
+portions: 6
+tags: restes, congel, avance
+desc: Riche en protéines, végétalienne et très bon marché.
+- oignon 150 | {1} oignon~ moyen~
+- carotte 160 | {2} carotte~
+- celeri 0.2 | {2} branche~ de céleri
+- ail 10 | {2} gousse~ d'ail
+- olive 15 | {1} c. à soupe d'huile d'olive
+- cumin 2 | {1} c. à thé de cumin moulu
+- lentilles 250 | {1¼} tasse~ (250 g) de lentilles sèches
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_legumes 1000 | {4} tasse~ (1 L) de bouillon de légumes
+- epinard 100 | {3} tasse~ (100 g) de bébés épinards
+- sel 2 | {¼} c. à thé de sel
+1. Hacher [oignon], couper [carotte] et [celeri] en petits dés, hacher [ail]. Rincer [lentilles].
+2. Dans une grande casserole, chauffer [olive] à feu moyen. Cuire l'oignon, la carotte et le céleri 5 minutes, jusqu'à ce que l'oignon soit tendre.
+3. Ajouter l'ail et [cumin], puis cuire 30 secondes en remuant.
+4. Ajouter les lentilles, [tomates_des], [bouillon_legumes] et 2 tasses (500 ml) d'eau. Porter à ébullition, puis couvrir et mijoter 25 à 30 minutes à feu doux, jusqu'à ce que les lentilles soient tendres.
+5. Ajouter [epinard] et cuire 1 minute. Goûter et ajouter [sel].
+
+=== salade_pois_chiches
+nom: Salade de pois chiches à la grecque
+origine: Grèce
+repas: diner
+niveau: facile
+temps: 15 + 0
+portions: 4
+tags: restes, avance
+desc: Une salade-repas fraîche qui se garde bien pour les lunchs.
+- olive 45 | {3} c. à soupe d'huile d'olive
+- citron 1 | {1} citron~
+- origan 1 | {1} c. à thé d'origan séché
+- pois_chiches 540 | {1} boîte~ (540 ml) de pois chiches, rincés et égouttés
+- concombre 1 | {1} concombre~ anglais
+- tomate 300 | {2} tomate~
+- oignon 75 | {½} oignon~ rouge ou jaune
+- feta 100 | {¾} tasse~ (100 g) de feta
+1. Dans un grand bol, fouetter [olive], le jus de [citron] et [origan]. Saler et poivrer.
+2. Couper [concombre] et [tomate] en dés de 1 cm. Hacher finement [oignon].
+3. Ajouter [pois_chiches] et les légumes dans le bol, puis mélanger.
+4. Émietter [feta] sur le dessus au moment de servir.
+note: Se garde 3 jours au réfrigérateur. Ajouter la feta le jour même.
+
+=== wraps_cesar
+nom: Wraps au poulet César
+origine: États-Unis
+repas: diner
+niveau: facile
+temps: 15 + 12
+portions: 4
+desc: La salade César, en version lunch à emporter.
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- canola 15 | {1} c. à soupe d'huile de canola
+- mayo 60 | {¼} tasse~ (60 ml) de mayonnaise
+- citron 0.5 | {½} citron~
+- ail 5 | {1} gousse~ d'ail
+- moutarde 5 | {1} c. à thé de moutarde
+- parmesan 30 | {⅓} tasse~ (30 g) de parmesan râpé
+- romaine 1 | {1} cœur~ de laitue romaine
+- tortillas 245 | {4} grande~ tortilla~ de blé
+1. Couper [poulet_poitrine] en deux dans l'épaisseur pour obtenir des escalopes minces. Saler et poivrer.
+2. Dans une poêle, chauffer [canola] à feu moyen-vif. Cuire le poulet 4 à 5 minutes de chaque côté, jusqu'à ce que l'intérieur ne soit plus rosé (74 °C). Laisser reposer 5 minutes, puis trancher.
+3. Sauce : mélanger [mayo], le jus de [citron], [ail] râpé, [moutarde] et [parmesan:½].
+4. Laver et émincer [romaine], puis mélanger avec la sauce.
+5. Étaler la laitue au centre de [tortillas], ajouter le poulet et [parmesan:½]. Replier les côtés et rouler serré. Couper en deux en biais.
+
+=== quesadillas
+nom: Quesadillas aux haricots noirs et maïs
+origine: Mexique
+repas: diner, souper
+niveau: facile
+temps: 10 + 15
+portions: 4
+desc: Croustillantes, fromagées et végétariennes.
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés et égouttés
+- cumin 2 | {1} c. à thé de cumin moulu
+- poivron 180 | {1} poivron~ rouge~
+- mais_surg 150 | {1} tasse~ (150 g) de maïs surgelé
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- cheddar 150 | {1½} tasse~ (150 g) de cheddar râpé
+- tomate 150 | {1} tomate~
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+1. Dans un bol, écraser grossièrement [haricots_noirs] avec [cumin] à la fourchette.
+2. Couper [poivron] en petits dés. Passer [mais_surg] 1 minute au micro-ondes.
+3. Étaler les haricots sur la moitié de chaque tortilla parmi [tortillas]. Ajouter le poivron, le maïs et [cheddar]. Replier en demi-lune.
+4. Chauffer une grande poêle sèche à feu moyen. Cuire 2 quesadillas à la fois, 2 à 3 minutes de chaque côté, en pressant avec une spatule, jusqu'à ce qu'elles soient dorées et que le fromage soit fondu.
+5. Couper en pointes. Servir avec [tomate] en dés et [cremesure].
+
+=== sandwich_oeufs
+nom: Sandwichs aux œufs
+origine: Québec
+repas: diner
+niveau: facile
+temps: 10 + 12
+portions: 4
+tags: avance
+desc: Un classique des boîtes à lunch, économique et rassasiant.
+- oeufs 8 | {8} œuf~
+- mayo 80 | {⅓} tasse~ (80 ml) de mayonnaise
+- oignonvert 0.3 | {2} oignon~ vert~
+- sel 1 | {¼} c. à thé de sel
+- poivre 1 | poivre, au goût
+- pain 300 | {8} tranche~ de pain
+- romaine 0.5 | {4} feuille~ de laitue
+1. Déposer [oeufs] dans une casserole et couvrir d'eau froide de 2 cm. Porter à ébullition à feu vif.
+2. Dès que l'eau bout, retirer du feu, couvrir et laisser reposer 10 minutes. Plonger les œufs dans l'eau très froide 5 minutes, puis les écaler.
+3. Dans un bol, écraser les œufs à la fourchette avec [mayo], [oignonvert] finement émincé, [sel] et [poivre].
+4. Tartiner sur la moitié de [pain], ajouter [romaine] et couvrir avec le reste du pain.
+note: La garniture se garde 3 jours au réfrigérateur.
+
+=== riz_frit
+nom: Riz frit aux légumes et aux œufs
+origine: Chine
+repas: diner, souper
+niveau: facile
+temps: 10 + 12
+portions: 4
+tags: restes
+desc: Le meilleur usage du riz cuit de la veille.
+- riz 250 | {1¼} tasse~ (250 g) de riz, cuit la veille
+- canola 30 | {2} c. à soupe d'huile de canola
+- oeufs 3 | {3} œuf~
+- carotte 80 | {1} carotte~
+- ail 5 | {1} gousse~ d'ail
+- oignonvert 0.5 | {4} oignon~ vert~
+- pois_surg 150 | {1} tasse~ (150 g) de petits pois surgelés
+- soya 45 | {3} c. à soupe de sauce soya
+- sesame 10 | {2} c. à thé d'huile de sésame
+1. Si le riz n'est pas déjà cuit : cuire [riz] selon le sac, l'étaler sur une plaque et le refroidir 30 minutes au réfrigérateur. Du riz chaud colle et devient pâteux.
+2. Couper [carotte] en petits dés, hacher [ail] et émincer [oignonvert] en séparant le blanc du vert.
+3. Dans une grande poêle ou un wok, chauffer [canola:⅓] à feu moyen-vif. Brouiller [oeufs] battus 1 minute, puis les réserver dans une assiette.
+4. Ajouter [canola:⅔], la carotte, l'ail et le blanc des oignons verts. Sauter 3 minutes à feu vif.
+5. Ajouter le riz froid et [pois_surg]. Sauter 5 minutes en défaisant les grumeaux, jusqu'à ce que le riz soit bien chaud.
+6. Ajouter [soya], [sesame], les œufs et le vert des oignons verts. Mélanger 1 minute.
+
+=== teriyaki
+nom: Bols de poulet teriyaki
+origine: Japon
+repas: diner, souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+tags: restes
+desc: Une sauce maison sucrée-salée, plus simple et moins chère qu'en bouteille.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- miel 42 | {2} c. à soupe de miel
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- ail 5 | {1} gousse~ d'ail
+- fecule 8 | {1} c. à soupe de fécule de maïs
+- poulet_cuisse 600 | {600} g de hauts de cuisse de poulet désossés
+- canola 15 | {1} c. à soupe d'huile de canola
+- brocoli 1 | {1} couronne~ de brocoli
+- sesame 5 | {1} c. à thé d'huile de sésame
+1. Cuire [riz] selon le sac.
+2. Sauce : dans un bol, mélanger [soya], [miel], [gingembre], [ail] râpé, [fecule] et ¼ tasse (60 ml) d'eau.
+3. Couper [poulet_cuisse] en morceaux de 3 cm. Dans une grande poêle, chauffer [canola] à feu moyen-vif et dorer le poulet 7 à 8 minutes, jusqu'à ce qu'il soit cuit (74 °C).
+4. Verser la sauce dans la poêle et remuer 1 à 2 minutes, jusqu'à ce qu'elle épaississe et nappe le poulet.
+5. Couper [brocoli] en petits bouquets et le cuire à la vapeur ou au micro-ondes, avec 2 c. à soupe d'eau dans un bol couvert, 3 à 4 minutes.
+6. Servir en bols : riz, poulet, brocoli, avec un filet de [sesame].
+
+=== houmous
+nom: Houmous maison et crudités
+origine: Liban
+repas: diner
+niveau: facile
+temps: 15 + 8
+portions: 4
+equip: robot
+tags: avance
+desc: Version économique sans tahini, servie avec des légumes et des tortillas grillées.
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- pois_chiches 540 | {1} boîte~ (540 ml) de pois chiches, rincés et égouttés
+- citron 1 | {1} citron~
+- ail 5 | {1} gousse~ d'ail
+- cumin 1 | {½} c. à thé de cumin moulu
+- olive 45 | {3} c. à soupe d'huile d'olive
+- carotte 160 | {2} carotte~
+- concombre 1 | {1} concombre~ anglais
+- poivron 180 | {1} poivron~ rouge~
+1. Préchauffer le four à 200 °C (400 °F). Couper [tortillas] en pointes, les étaler sur une plaque et cuire 6 à 8 minutes, jusqu'à ce qu'elles soient croustillantes.
+2. Au robot, mettre [pois_chiches], le jus de [citron], [ail], [cumin], [olive:⅔] et 4 c. à soupe d'eau froide. Mélanger 2 minutes, en raclant les parois, jusqu'à ce que ce soit très lisse.
+3. Saler au goût. Verser dans un bol et arroser de [olive:⅓].
+4. Couper [carotte], [concombre] et [poivron] en bâtonnets. Servir avec l'houmous et les pointes de tortillas.
+note: L'houmous se garde 5 jours au réfrigérateur.
+
+=== mac_cheese
+nom: Macaroni au fromage maison
+origine: États-Unis
+repas: diner, souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+tags: restes, congel
+desc: Crémeux, sans boîte ni poudre orange.
+- macaroni 450 | {1} sac~ (450 g) de macaronis
+- beurre 45 | {3} c. à soupe de beurre
+- farine 30 | {¼} tasse~ (30 g) de farine tout usage
+- lait2 750 | {3} tasse~ (750 ml) de lait
+- cheddar 300 | {3} tasse~ (300 g) de cheddar râpé
+- moutarde 5 | {1} c. à thé de moutarde
+- sel 3 | {½} c. à thé de sel
+- poivre 1 | poivre, au goût
+1. Porter une grande casserole d'eau salée à ébullition. Cuire [macaroni] 1 minute de moins que le temps indiqué sur le sac, puis égoutter.
+2. Pendant ce temps, dans une autre casserole, faire fondre [beurre] à feu moyen. Ajouter [farine] et cuire 1 minute en fouettant.
+3. Verser [lait2] petit à petit en fouettant sans arrêt pour éviter les grumeaux. Cuire 5 à 6 minutes en fouettant, jusqu'à ce que la sauce nappe une cuillère.
+4. Hors du feu, ajouter [cheddar], [moutarde], [sel] et [poivre]. Remuer jusqu'à ce que le fromage soit fondu.
+5. Ajouter les pâtes à la sauce et mélanger. Pour une croûte dorée, verser dans un plat et passer 4 à 5 minutes sous le gril du four.
+
+=== salade_pates
+nom: Salade de pâtes à l'italienne
+origine: Italie
+repas: diner
+niveau: facile
+temps: 15 + 10
+portions: 4
+tags: restes, avance
+desc: Une salade-repas pour les lunchs de la semaine.
+- penne 340 | {3} tasse~ (340 g) de pennes
+- olive 45 | {3} c. à soupe d'huile d'olive
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- origan 1 | {1} c. à thé d'origan séché
+- tomate 300 | {2} tomate~
+- concombre 0.5 | {½} concombre~ anglais
+- poivron 180 | {1} poivron~
+- feta 100 | {¾} tasse~ (100 g) de feta
+1. Cuire [penne] dans une grande casserole d'eau salée selon le sac. Égoutter et rincer à l'eau froide pour arrêter la cuisson. Bien égoutter.
+2. Dans un grand bol, fouetter [olive], [vinaigre] et [origan]. Saler et poivrer.
+3. Couper [tomate], [concombre] et [poivron] en dés de 1 cm.
+4. Ajouter les pâtes et les légumes dans le bol, puis mélanger. Émietter [feta] sur le dessus.
+note: Se garde 4 jours au réfrigérateur.
+
+=== bol_thon
+nom: Bols de riz au thon, avocat et concombre
+origine: Japon
+repas: diner
+niveau: facile
+temps: 15 + 15
+portions: 4
+desc: Un bol style poké avec du thon en conserve, frais et rapide.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- sucre 5 | {1} c. à thé de sucre
+- thon 340 | {2} boîte~ (170 g) de thon, égoutté
+- mayo 45 | {3} c. à soupe de mayonnaise
+- soya 45 | {3} c. à soupe de sauce soya
+- sesame 10 | {2} c. à thé d'huile de sésame
+- avocat 2 | {2} avocat~
+- concombre 1 | {1} concombre~ anglais
+- carotte 80 | {1} carotte~
+1. Cuire [riz] selon le sac. Mélanger avec [vinaigre] et [sucre], puis laisser tiédir.
+2. Dans un bol, mélanger [thon], [mayo] et [soya:⅓].
+3. Couper [avocat] et [concombre] en dés. Râper [carotte].
+4. Répartir le riz dans 4 bols. Ajouter le thon et les légumes en petits tas.
+5. Arroser de [soya:⅔] et de [sesame].
+
+=== aglio_olio
+nom: Spaghetti à l'ail et à l'huile d'olive
+origine: Italie
+repas: diner, souper
+niveau: facile
+temps: 5 + 15
+portions: 4
+desc: Aglio e olio : le plat de pâtes le plus simple d'Italie, prêt en 20 minutes.
+- spaghetti 450 | {1} paquet~ (450 g) de spaghettis
+- ail 20 | {4} gousse~ d'ail
+- olive 80 | {⅓} tasse~ (80 ml) d'huile d'olive
+- chili 1 | {¼} c. à thé d'assaisonnement au chili
+- persil 0.3 | {¼} botte~ de persil
+- parmesan 40 | {½} tasse~ (40 g) de parmesan râpé
+1. Porter une grande casserole d'eau à ébullition et ajouter 1 c. à soupe de sel. Cuire [spaghetti] selon le sac. Avant d'égoutter, garder 1 tasse (250 ml) d'eau de cuisson.
+2. Pendant ce temps, trancher finement [ail] et hacher [persil].
+3. Dans une grande poêle, chauffer [olive] et l'ail à feu doux 3 à 4 minutes, jusqu'à ce que l'ail soit doré pâle. Il ne doit pas brunir, sinon il devient amer. Ajouter [chili].
+4. Ajouter les pâtes égouttées et ½ tasse de l'eau de cuisson. Mélanger 1 minute à feu moyen, jusqu'à ce que la sauce enrobe les pâtes. Ajouter de l'eau au besoin.
+5. Ajouter le persil et servir avec [parmesan].
+
+=== sandwich_thon
+nom: Sandwichs au thon et céleri
+origine: Canada
+repas: diner
+niveau: facile
+temps: 10 + 0
+portions: 4
+tags: avance
+desc: Le lunch express, sans cuisson.
+- thon 340 | {2} boîte~ (170 g) de thon, égoutté
+- celeri 0.1 | {1} branche~ de céleri
+- mayo 80 | {⅓} tasse~ (80 ml) de mayonnaise
+- citron 0.5 | {½} citron~
+- poivre 1 | poivre, au goût
+- pain 300 | {8} tranche~ de pain
+- romaine 0.5 | {4} feuille~ de laitue
+1. Égoutter [thon] en pressant le couvercle sur la boîte.
+2. Couper [celeri] en tout petits dés.
+3. Dans un bol, mélanger le thon, le céleri, [mayo], le jus de [citron] et [poivre].
+4. Tartiner sur la moitié de [pain], ajouter [romaine] et refermer.
+
+=== grilled_cheese
+nom: Grilled cheese et soupe aux tomates
+origine: États-Unis
+repas: diner, souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+desc: La soupe aux tomates maison, crémeuse, et le sandwich au fromage doré.
+- oignon 150 | {1} oignon~ moyen~
+- ail 5 | {1} gousse~ d'ail
+- beurre 60 | {4} c. à soupe de beurre
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_legumes 500 | {2} tasse~ (500 ml) de bouillon de légumes
+- sucre 5 | {1} c. à thé de sucre
+- creme35 60 | {¼} tasse~ (60 ml) de crème 35 %
+- pain 300 | {8} tranche~ de pain
+- cheddar 160 | {8} tranche~ (160 g) de cheddar
+1. Hacher [oignon] et [ail].
+2. Soupe : dans une casserole, faire fondre [beurre:¼] à feu moyen. Cuire l'oignon 5 minutes, ajouter l'ail et cuire 30 secondes.
+3. Ajouter [tomates_des], [bouillon_legumes] et [sucre]. Mijoter 12 minutes à feu moyen-doux.
+4. Réduire en purée lisse avec un pied-mélangeur, ou au mélangeur en le remplissant à moitié seulement. Ajouter [creme35], saler et poivrer.
+5. Sandwichs : tartiner un côté de chaque tranche de [pain] avec [beurre:¾]. Placer [cheddar] entre deux tranches, côtés beurrés à l'extérieur.
+6. Cuire dans une poêle à feu moyen-doux 3 à 4 minutes de chaque côté, en pressant avec une spatule, jusqu'à ce que le pain soit doré et le fromage fondu. Couper en deux et servir avec la soupe.
+
+=== lo_mein
+nom: Nouilles sautées aux légumes (lo mein)
+origine: Chine
+repas: diner, souper
+niveau: facile
+temps: 10 + 12
+portions: 4
+tags: restes
+desc: Plus rapide qu'une commande au comptoir chinois.
+- nouilles_oeufs 340 | {340} g de nouilles aux œufs
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- cassonade 12 | {1} c. à soupe de cassonade
+- sesame 10 | {2} c. à thé d'huile de sésame
+- canola 30 | {2} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- legumes_surg 500 | {3} tasse~ (500 g) de légumes mélangés surgelés
+- oignonvert 0.5 | {4} oignon~ vert~
+1. Cuire [nouilles_oeufs] dans l'eau bouillante selon le sac. Égoutter et rincer à l'eau froide pour qu'elles ne collent pas.
+2. Sauce : mélanger [soya], [cassonade], [sesame] et 2 c. à soupe d'eau.
+3. Dans une grande poêle ou un wok, chauffer [canola] à feu vif. Sauter [ail] haché et [gingembre] 30 secondes.
+4. Ajouter [legumes_surg] sans les décongeler et sauter 5 minutes, jusqu'à ce qu'ils soient chauds et encore croquants.
+5. Ajouter les nouilles et la sauce. Sauter 2 minutes en soulevant avec des pinces. Ajouter [oignonvert] émincé et servir.
+
+=== salade_lentilles
+nom: Salade tiède de lentilles, carottes et feta
+origine: France
+repas: diner
+niveau: facile
+temps: 15 + 25
+portions: 4
+tags: restes, avance
+desc: Une salade-repas végétarienne qui se garde toute la semaine.
+- lentilles 250 | {1¼} tasse~ (250 g) de lentilles sèches
+- thym 1 | {½} c. à thé de thym séché
+- carotte 160 | {2} carotte~
+- oignonvert 0.3 | {2} oignon~ vert~
+- olive 45 | {3} c. à soupe d'huile d'olive
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- moutarde 10 | {2} c. à thé de moutarde
+- sel 2 | {¼} c. à thé de sel
+- feta 100 | {¾} tasse~ (100 g) de feta
+1. Rincer [lentilles]. Les mettre dans une casserole avec [thym], couvrir de 5 cm d'eau et porter à ébullition. Mijoter 20 à 25 minutes à feu doux, jusqu'à ce qu'elles soient tendres mais pas en purée. Égoutter.
+2. Pendant ce temps, râper [carotte] et émincer [oignonvert].
+3. Vinaigrette : dans un grand bol, fouetter [olive], [vinaigre], [moutarde] et [sel].
+4. Ajouter les lentilles encore tièdes, la carotte et l'oignon vert : les lentilles tièdes absorbent mieux la vinaigrette. Mélanger.
+5. Servir avec [feta] émiettée.
+
+=== bol_burrito
+nom: Bols burrito au riz et haricots noirs
+origine: Mexique
+repas: diner, souper
+niveau: facile
+temps: 15 + 20
+portions: 4
+tags: restes, avance
+desc: Tout ce qu'il y a dans un burrito, en bol à emporter.
+- riz 250 | {1¼} tasse~ (250 g) de riz
+- lime 2 | {2} lime~
+- coriandre 0.5 | {½} botte~ de coriandre
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés et égouttés
+- cumin 2 | {1} c. à thé de cumin moulu
+- chili 4 | {½} c. à soupe d'assaisonnement au chili
+- mais_surg 200 | {1¼} tasse~ (200 g) de maïs surgelé
+- tomate 300 | {2} tomate~
+- oignon 75 | {½} oignon~
+- avocat 1 | {1} avocat~
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+1. Cuire [riz] selon le sac. Ajouter le jus de [lime:½] et la moitié de [coriandre] hachée.
+2. Dans une petite casserole, chauffer [haricots_noirs] avec [cumin], [chili] et ¼ tasse d'eau, 5 minutes à feu moyen.
+3. Chauffer [mais_surg] 2 minutes au micro-ondes.
+4. Salsa : couper [tomate] en petits dés, hacher finement [oignon] et mélanger avec le jus de [lime:½], le reste de la coriandre et une pincée de sel.
+5. Répartir dans 4 bols : riz, haricots, maïs, salsa, [avocat] en tranches et [cheddar].
+note: Pour les lunchs, garder l'avocat à part et l'ajouter le jour même.
+
+=== pizza_tortilla
+nom: Pizzas minces sur tortillas
+origine: Italie
+repas: diner, souper
+niveau: facile
+temps: 10 + 10
+portions: 4
+equip: four
+desc: Croustillantes en 10 minutes, les enfants peuvent les garnir eux-mêmes.
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- sauce_tomate 180 | {¾} tasse~ (180 ml) de sauce tomate
+- origan 1 | {1} c. à thé d'origan séché
+- mozza 200 | {2} tasse~ (200 g) de mozzarella râpée
+- poivron 90 | {½} poivron~
+- jambon 100 | {¾} tasse~ (100 g) de jambon cuit
+1. Placer la grille au bas du four et préchauffer à 220 °C (425 °F).
+2. Déposer [tortillas] sur 2 plaques. Les cuire 3 minutes seules pour qu'elles deviennent croustillantes.
+3. Étaler [sauce_tomate] sur chaque tortilla en laissant 1 cm de bordure. Saupoudrer de [origan].
+4. Ajouter [mozza], [poivron] en fines lanières et [jambon] en dés.
+5. Cuire 6 à 8 minutes, jusqu'à ce que le fromage soit fondu et les bords bien dorés. Couper en pointes.
+
+=== minestrone
+nom: Minestrone
+origine: Italie
+repas: diner, souper
+niveau: facile
+temps: 15 + 30
+portions: 6
+tags: restes, congel, avance
+desc: La grosse soupe italienne aux légumes, haricots et pâtes.
+- oignon 150 | {1} oignon~ moyen~
+- carotte 160 | {2} carotte~
+- celeri 0.2 | {2} branche~ de céleri
+- courgette 200 | {1} courgette~
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_legumes 1500 | {6} tasse~ (1,5 L) de bouillon de légumes
+- origan 1 | {1} c. à thé d'origan séché
+- haricots_rouges 540 | {1} boîte~ (540 ml) de haricots rouges, rincés
+- macaroni 100 | {1} tasse~ (100 g) de macaronis
+- parmesan 40 | {½} tasse~ (40 g) de parmesan râpé
+1. Hacher [oignon]. Couper [carotte], [celeri] et [courgette] en dés de 1 cm. Hacher [ail].
+2. Dans une grande casserole, chauffer [olive] à feu moyen. Cuire l'oignon, la carotte et le céleri 6 minutes.
+3. Ajouter l'ail et la courgette, puis cuire 2 minutes.
+4. Ajouter [tomates_des], [bouillon_legumes] et [origan]. Porter à ébullition, puis mijoter 15 minutes à feu moyen-doux.
+5. Ajouter [haricots_rouges] et [macaroni]. Cuire 8 à 10 minutes, jusqu'à ce que les pâtes soient tendres. Saler et poivrer.
+6. Servir avec [parmesan].
+note: Pour congeler, cuire les pâtes à part : elles gonflent dans la soupe.
+
+=== avgolemono
+nom: Soupe au poulet, riz et citron (avgolemono)
+origine: Grèce
+repas: diner, souper
+niveau: moyen
+temps: 10 + 30
+portions: 4
+tags: restes
+desc: Une soupe crémeuse sans crème : les œufs et le citron l'épaississent.
+- bouillon_poulet 1500 | {6} tasse~ (1,5 L) de bouillon de poulet
+- poulet_poitrine 400 | {2} petite~ poitrine~ de poulet désossée~
+- riz 100 | {½} tasse~ (100 g) de riz
+- oeufs 3 | {3} œuf~
+- citron 2 | {2} citron~
+- ?persil 0.3 | {¼} botte~ de persil, pour garnir
+1. Dans une casserole, porter [bouillon_poulet] à ébullition. Ajouter [poulet_poitrine] entières, baisser le feu et pocher 15 minutes à frémissement. Retirer le poulet et l'effilocher à la fourchette.
+2. Ajouter [riz] au bouillon et cuire 15 minutes à feu moyen-doux.
+3. Dans un bol, fouetter [oeufs] avec le jus de [citron] jusqu'à ce que ce soit mousseux.
+4. Étape importante pour que les œufs ne figent pas : verser lentement une louche de bouillon chaud dans les œufs en fouettant sans arrêt. Répéter avec une deuxième louche.
+5. Verser le mélange dans la casserole, à feu doux, en remuant. Ajouter le poulet. Chauffer 3 minutes sans laisser bouillir, jusqu'à ce que la soupe épaississe légèrement.
+6. Saler, poivrer et garnir de [persil].
+
+=== salade_grecque_poulet
+nom: Salade grecque au poulet
+origine: Grèce
+repas: diner, souper
+niveau: facile
+temps: 15 + 12
+portions: 4
+desc: Une grande salade-repas, avec le poulet mariné au citron et à l'origan.
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- citron 1 | {1} citron~
+- origan 2 | {2} c. à thé d'origan séché
+- ail 5 | {1} gousse~ d'ail
+- romaine 1 | {1} cœur~ de laitue romaine
+- concombre 1 | {1} concombre~ anglais
+- tomate 300 | {2} tomate~
+- oignon 75 | {½} oignon~ rouge ou jaune
+- feta 100 | {¾} tasse~ (100 g) de feta
+1. Vinaigrette : fouetter [olive], le jus de [citron], [origan] et [ail] râpé. Saler et poivrer.
+2. Couper [poulet_poitrine] en deux dans l'épaisseur. Enrober de 2 c. à soupe de la vinaigrette.
+3. Chauffer une poêle à feu moyen-vif et cuire le poulet 4 à 5 minutes de chaque côté (74 °C à l'intérieur). Laisser reposer 5 minutes et trancher.
+4. Couper [romaine] en morceaux, [concombre] et [tomate] en dés, et émincer finement [oignon].
+5. Mélanger les légumes avec le reste de la vinaigrette. Garnir de poulet et de [feta] émiettée.
+
+=== croque_monsieur
+nom: Croque-monsieur
+origine: France
+repas: diner, souper
+niveau: facile
+temps: 10 + 10
+portions: 4
+equip: four
+desc: Le sandwich jambon-fromage gratiné des cafés parisiens.
+- beurre 30 | {2} c. à soupe de beurre
+- pain 300 | {8} tranche~ de pain
+- moutarde 10 | {2} c. à thé de moutarde
+- jambon 160 | {4} tranche~ (160 g) de jambon cuit
+- mozza 150 | {1½} tasse~ (150 g) de mozzarella râpée
+1. Placer la grille au tiers supérieur du four et allumer le gril (broil).
+2. Beurrer un côté de chaque tranche de [pain] avec [beurre]. Tartiner l'autre côté de 4 tranches de [moutarde].
+3. Sur les tranches moutardées, déposer [jambon] et la moitié de [mozza]. Couvrir avec les autres tranches, côté beurré à l'extérieur.
+4. Dorer dans une poêle à feu moyen 2 minutes de chaque côté.
+5. Déposer sur une plaque, couvrir du reste du fromage et passer sous le gril 2 à 3 minutes, jusqu'à ce que le fromage soit doré. Surveiller : ça brûle vite.
+
+=== pasta_ceci
+nom: Pâtes et pois chiches à la tomate (pasta e ceci)
+origine: Italie
+repas: diner, souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+tags: restes
+desc: Un plat italien de garde-manger, entre la soupe et les pâtes.
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- pate_tomate 30 | {2} c. à soupe de pâte de tomates
+- thym 1 | {½} c. à thé de thym séché
+- pois_chiches 540 | {1} boîte~ (540 ml) de pois chiches, rincés
+- bouillon_legumes 750 | {3} tasse~ (750 ml) de bouillon de légumes
+- macaroni 225 | {2} tasse~ (225 g) de macaronis
+- parmesan 40 | {½} tasse~ (40 g) de parmesan râpé
+1. Hacher [ail]. Dans une casserole, chauffer [olive] à feu moyen et cuire l'ail 1 minute.
+2. Ajouter [pate_tomate] et [thym]. Cuire 1 minute en remuant.
+3. Ajouter [pois_chiches] et [bouillon_legumes]. Porter à ébullition. Écraser environ le quart des pois chiches contre la paroi avec une cuillère : ça épaissit la sauce.
+4. Ajouter [macaroni] et cuire à feu moyen 10 à 12 minutes en remuant souvent, jusqu'à ce que les pâtes soient tendres. Ajouter de l'eau si ça devient trop épais.
+5. Saler, poivrer et servir avec [parmesan] et un filet d'huile d'olive.
+
+=== soupe_nouilles_poulet
+nom: Soupe-repas poulet et nouilles
+origine: Québec
+repas: diner, souper
+niveau: facile
+temps: 15 + 30
+portions: 6
+tags: restes, congel, avance
+desc: La soupe réconfortante de grand-maman, version complète.
+- oignon 150 | {1} oignon~ moyen~
+- carotte 160 | {2} carotte~
+- celeri 0.2 | {2} branche~ de céleri
+- beurre 15 | {1} c. à soupe de beurre
+- bouillon_poulet 1500 | {6} tasse~ (1,5 L) de bouillon de poulet
+- thym 1 | {½} c. à thé de thym séché
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- nouilles_oeufs 150 | {2} tasse~ (150 g) de nouilles aux œufs
+- ?persil 0.3 | {¼} botte~ de persil, pour garnir
+1. Hacher [oignon], couper [carotte] et [celeri] en rondelles minces.
+2. Dans une grande casserole, faire fondre [beurre] à feu moyen. Cuire les légumes 5 minutes.
+3. Ajouter [bouillon_poulet], 2 tasses (500 ml) d'eau et [thym]. Porter à ébullition.
+4. Ajouter [poulet_poitrine] entières. Baisser le feu et pocher 15 minutes à frémissement. Retirer le poulet et le couper en bouchées.
+5. Ajouter [nouilles_oeufs] et cuire 6 à 8 minutes. Remettre le poulet, saler et poivrer, puis garnir de [persil].
+
+=== salade_nicoise
+nom: Salade niçoise au thon
+origine: France
+repas: diner, souper
+niveau: facile
+temps: 15 + 15
+portions: 4
+desc: Pommes de terre, œufs, thon et légumes, avec une vinaigrette à la moutarde.
+- pdt 600 | {6} petite~ pomme~ de terre
+- oeufs 4 | {4} œuf~
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- vinaigre 20 | {4} c. à thé de vinaigre
+- moutarde 10 | {2} c. à thé de moutarde
+- romaine 1 | {1} cœur~ de laitue romaine
+- tomate 300 | {2} tomate~
+- thon 340 | {2} boîte~ (170 g) de thon, égoutté
+1. Couper [pdt] en quartiers. Les cuire dans l'eau salée bouillante 12 à 15 minutes, jusqu'à ce qu'un couteau les traverse facilement. Égoutter.
+2. Pendant ce temps, cuire [oeufs] 10 minutes dans l'eau bouillante, les refroidir à l'eau froide, les écaler et les couper en quartiers.
+3. Vinaigrette : fouetter [olive], [vinaigre] et [moutarde]. Saler et poivrer. Mélanger 2 c. à soupe de vinaigrette avec les pommes de terre tièdes.
+4. Disposer [romaine] en morceaux dans 4 assiettes. Ajouter les pommes de terre, [tomate] en quartiers, les œufs et [thon].
+5. Arroser du reste de la vinaigrette.
+
+=== croquettes_thon
+nom: Croquettes de thon et purée
+origine: Canada
+repas: diner, souper
+niveau: facile
+temps: 20 + 15
+portions: 4
+tags: congel
+desc: Croustillantes dehors, tendres dedans, avec des ingrédients de garde-manger.
+- pdt 400 | {2} pomme~ de terre moyenne~
+- thon 340 | {2} boîte~ (170 g) de thon, égoutté
+- oeufs 1 | {1} œuf~
+- oignonvert 0.3 | {2} oignon~ vert~
+- citron 0.5 | {½} citron~
+- chapelure 60 | {¾} tasse~ (60 g) de chapelure
+- canola 45 | {3} c. à soupe d'huile de canola
+- mayo 60 | {¼} tasse~ (60 ml) de mayonnaise
+- romaine 1 | {1} cœur~ de laitue romaine
+1. Peler [pdt], les couper en cubes et les cuire 12 minutes dans l'eau salée. Égoutter et écraser en purée. Laisser tiédir 5 minutes.
+2. Ajouter [thon], [oeufs], [oignonvert] émincé, le zeste et la moitié du jus de [citron]. Saler, poivrer et mélanger.
+3. Façonner 8 galettes de 2 cm d'épaisseur. Les enrober de [chapelure] en pressant.
+4. Dans une grande poêle, chauffer [canola] à feu moyen. Cuire les croquettes 3 à 4 minutes de chaque côté, jusqu'à ce qu'elles soient dorées.
+5. Mélanger [mayo] avec le reste du jus de citron pour la sauce. Servir avec [romaine] en salade.
+
+=== sloppy_joes
+nom: Sloppy joes au bœuf
+origine: États-Unis
+repas: diner, souper
+niveau: facile
+temps: 10 + 15
+portions: 4
+tags: restes, congel
+desc: Bœuf haché en sauce sucrée-acidulée, servi sur du pain grillé.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 90 | {½} poivron~
+- boeuf_hache 450 | {450} g de bœuf haché mi-maigre
+- sauce_tomate 250 | {1} tasse~ (250 ml) de sauce tomate
+- ketchup 30 | {2} c. à soupe de ketchup
+- moutarde 10 | {2} c. à thé de moutarde
+- cassonade 12 | {1} c. à soupe de cassonade
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- pain 300 | {8} tranche~ de pain
+1. Hacher finement [oignon] et [poivron].
+2. Dans une grande poêle, cuire [boeuf_hache] à feu moyen-vif 5 minutes en le défaisant. Ajouter l'oignon et le poivron, puis cuire 4 minutes. Retirer l'excès de gras.
+3. Ajouter [sauce_tomate], [ketchup], [moutarde], [cassonade] et [vinaigre]. Mijoter 8 minutes à feu moyen-doux, jusqu'à ce que la sauce épaississe. Saler et poivrer.
+4. Griller [pain] et napper généreusement de garniture.
+
+=== soupe_tortilla
+nom: Soupe tortilla au poulet
+origine: Mexique
+repas: diner, souper
+niveau: moyen
+temps: 15 + 30
+portions: 4
+equip: four
+desc: Bouillon tomaté épicé, poulet effiloché et croustilles de tortillas.
+- tortillas 125 | {2} grande~ tortilla~ de blé
+- canola 30 | {2} c. à soupe d'huile de canola
+- oignon 150 | {1} oignon~ moyen~
+- ail 10 | {2} gousse~ d'ail
+- chili 8 | {1} c. à soupe d'assaisonnement au chili
+- cumin 2 | {1} c. à thé de cumin moulu
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_poulet 1000 | {4} tasse~ (1 L) de bouillon de poulet
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- lime 1 | {1} lime~
+- avocat 1 | {1} avocat~
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Préchauffer le four à 200 °C (400 °F). Couper [tortillas] en lanières, les mélanger avec [canola:½] et les cuire 8 minutes sur une plaque, jusqu'à ce qu'elles soient croustillantes.
+2. Hacher [oignon] et [ail]. Dans une casserole, chauffer [canola:½] à feu moyen et cuire l'oignon 5 minutes. Ajouter l'ail, [chili] et [cumin], puis cuire 30 secondes.
+3. Ajouter [tomates_des] et [bouillon_poulet]. Porter à ébullition.
+4. Ajouter [poulet_poitrine] entières et pocher 15 minutes à frémissement. Retirer le poulet et l'effilocher avec deux fourchettes.
+5. Remettre le poulet dans la soupe avec le jus de [lime]. Saler au goût.
+6. Servir avec les lanières croustillantes, [avocat] en dés, [cremesure] et [coriandre].

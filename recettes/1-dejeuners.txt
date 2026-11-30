@@ -1,0 +1,565 @@
+# Déjeuners. Format : voir recettes.py
+
+=== crepes
+nom: Crêpes minces au sirop d'érable
+origine: Québec
+repas: dejeuner
+niveau: facile
+temps: 10 + 25 + 10
+portions: 4
+tags: congel
+desc: Environ 12 crêpes de 20 cm, avec des ingrédients qu'on a presque toujours.
+- farine 140 | {1} tasse~ (140 g) de farine tout usage
+- sucre 12 | {1} c. à soupe de sucre
+- sel 1 | {1} pincée~ de sel
+- oeufs 3 | {3} œuf~
+- lait2 500 | {2} tasse~ (500 ml) de lait
+- beurre 30 | {2} c. à soupe de beurre
+- ?erable 125 | {½} tasse~ de sirop d'érable, pour servir
+1. Faire fondre [beurre:½] au micro-ondes, 20 à 30 secondes, et laisser tiédir.
+2. Dans un grand bol, mélanger [farine], [sucre] et [sel]. Creuser un puits au centre et y casser [oeufs].
+3. Fouetter en partant du centre et en versant [lait2] petit à petit, environ ½ tasse à la fois, jusqu'à obtenir une pâte lisse et liquide comme de la crème. Incorporer le beurre fondu.
+4. Laisser reposer la pâte 10 minutes : les crêpes seront plus souples et se déchireront moins.
+5. Chauffer une poêle antiadhésive de 20 à 25 cm à feu moyen. Y faire fondre une noisette du reste du beurre et l'étaler avec un papier essuie-tout.
+6. Verser ⅓ de tasse (80 ml) de pâte et incliner aussitôt la poêle en la tournant pour couvrir tout le fond. Cuire environ 1 minute, jusqu'à ce que les bords se décollent et que le dessous soit doré.
+7. Retourner avec une spatule et cuire 30 secondes. Empiler les crêpes dans une assiette couverte d'un linge. Beurrer la poêle toutes les 2 ou 3 crêpes.
+8. Servir avec [erable].
+note: Les crêpes refroidies se congèlent empilées avec du papier parchemin entre chacune. Réchauffer 20 secondes au micro-ondes.
+
+=== pain_dore
+nom: Pain doré à la cannelle
+origine: Québec
+repas: dejeuner
+niveau: facile
+temps: 5 + 15
+portions: 4
+desc: Parfait pour utiliser le pain de la veille.
+- oeufs 4 | {4} œuf~
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- pain 300 | {8} tranche~ de pain
+- beurre 30 | {2} c. à soupe de beurre
+- ?erable 125 | {½} tasse~ de sirop d'érable, pour servir
+1. Dans une assiette creuse, battre à la fourchette [oeufs], [lait2] et [cannelle] jusqu'à ce que le mélange soit uniforme.
+2. Chauffer une grande poêle à feu moyen et y faire fondre [beurre:½].
+3. Tremper [pain:½] dans le mélange, 2 à 3 secondes par côté : le pain doit être imbibé sans se défaire.
+4. Déposer les tranches dans la poêle et cuire 2 à 3 minutes de chaque côté, jusqu'à ce qu'elles soient bien dorées.
+5. Recommencer avec [beurre:½] et le reste du pain. Garder les premières tranches au four à 90 °C (200 °F) en attendant.
+6. Servir chaud avec [erable].
+
+=== gruau_pommes
+nom: Gruau crémeux aux pommes et à la cannelle
+origine: Canada
+repas: dejeuner
+niveau: facile
+temps: 5 + 10
+portions: 4
+tags: restes
+desc: Un déjeuner chaud, nourrissant et très économique.
+- pomme 180 | {1} pomme~ moyenne~
+- lait2 500 | {2} tasse~ (500 ml) de lait
+- sel 1 | {1} pincée~ de sel
+- avoine 200 | {2} tasse~ (200 g) de flocons d'avoine à cuisson rapide
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- cassonade 40 | {3} c. à soupe de cassonade
+1. Peler [pomme], retirer le cœur et la couper en dés de 1 cm.
+2. Dans une casserole moyenne, verser [lait2], 1 tasse (250 ml) d'eau et [sel]. Chauffer à feu moyen jusqu'à ce que de petites bulles apparaissent sur les bords, environ 4 minutes.
+3. Ajouter [avoine], les dés de pomme et [cannelle]. Cuire 5 minutes à feu doux en remuant souvent, jusqu'à ce que le gruau soit crémeux.
+4. Hors du feu, ajouter [cassonade] et mélanger. Si le gruau est trop épais, ajouter un peu de lait.
+note: Se réchauffe au micro-ondes avec un trait de lait, 1 minute par bol.
+
+=== huevos_rancheros
+nom: Huevos rancheros
+origine: Mexique
+repas: dejeuner, diner
+niveau: moyen
+temps: 10 + 20
+portions: 4
+desc: Œufs sur tortillas dorées, haricots noirs et sauce tomate épicée.
+- oignon 150 | {1} oignon~ moyen~
+- ail 5 | {1} gousse~ d'ail
+- canola 15 | {1} c. à soupe d'huile de canola
+- cumin 2 | {1} c. à thé de cumin moulu
+- chili 4 | {½} c. à soupe d'assaisonnement au chili
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés et égouttés
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- oeufs 8 | {8} œuf~
+- cheddar 80 | {¾} tasse~ (80 g) de cheddar râpé
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Hacher finement [oignon] et [ail].
+2. Sauce : dans une poêle moyenne, chauffer [canola] à feu moyen. Cuire l'oignon 4 minutes, jusqu'à ce qu'il soit tendre. Ajouter l'ail, [cumin] et [chili], puis cuire 30 secondes en remuant.
+3. Ajouter [tomates_des], saler légèrement et laisser mijoter 8 minutes à feu doux, jusqu'à ce que la sauce épaississe.
+4. Pendant ce temps, réchauffer [haricots_noirs] dans une petite casserole avec 2 c. à soupe d'eau, 4 minutes. Les écraser grossièrement à la fourchette.
+5. Dorer [tortillas] une à la fois dans une grande poêle sèche à feu moyen-vif, 1 minute de chaque côté. Les déposer dans les assiettes.
+6. Dans la même poêle, cuire [oeufs] au plat, à feu moyen, 3 à 4 minutes, jusqu'à ce que le blanc soit pris et le jaune encore coulant.
+7. Monter les assiettes : tortilla, haricots, deux œufs, sauce tomate, [cheddar] et [coriandre].
+
+=== shakshuka
+nom: Shakshuka aux poivrons et feta
+origine: Afrique du Nord
+repas: dejeuner, souper
+niveau: facile
+temps: 10 + 25
+portions: 4
+desc: Œufs pochés dans une sauce tomate aux épices, à saucer avec du pain.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~ rouge~
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- cumin 2 | {1} c. à thé de cumin moulu
+- paprika 3 | {1} c. à thé de paprika
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- sel 2 | {¼} c. à thé de sel
+- oeufs 8 | {8} œuf~
+- feta 100 | {¾} tasse~ (100 g) de feta émiettée
+- ?persil 0.3 | {¼} botte~ de persil, pour garnir
+- ?pain 200 | {4} tranche~ de pain, pour servir
+1. Émincer [oignon] et couper [poivron] en fines lanières. Hacher [ail].
+2. Dans une grande poêle de 30 cm avec couvercle, chauffer [olive] à feu moyen. Cuire l'oignon et le poivron 6 à 8 minutes, jusqu'à ce qu'ils soient bien tendres.
+3. Ajouter l'ail, [cumin] et [paprika], puis cuire 30 secondes en remuant.
+4. Ajouter [tomates_des] et [sel]. Laisser mijoter 10 minutes à feu moyen-doux, jusqu'à ce que la sauce épaississe.
+5. Avec une cuillère, creuser 8 petits creux dans la sauce et y casser [oeufs]. Couvrir et cuire 6 à 8 minutes à feu doux, jusqu'à ce que les blancs soient pris mais les jaunes encore coulants.
+6. Parsemer de [feta] et de [persil] haché. Servir directement dans la poêle, avec [pain].
+
+=== tortilla_espanola
+nom: Tortilla espagnole aux pommes de terre
+origine: Espagne
+repas: dejeuner, diner, souper
+niveau: moyen
+temps: 15 + 30
+portions: 4
+tags: restes
+desc: Une omelette épaisse et fondante, aussi bonne chaude que froide en lunch.
+- pdt 600 | {3} pomme~ de terre moyenne~
+- oignon 150 | {1} oignon~ moyen~
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- oeufs 6 | {6} œuf~
+- sel 3 | {½} c. à thé de sel
+1. Peler [pdt] et les couper en tranches très minces, environ 3 mm. Émincer [oignon].
+2. Dans une poêle antiadhésive de 25 cm, chauffer [olive] à feu moyen-doux. Ajouter les pommes de terre et l'oignon, couvrir et cuire 15 minutes en remuant de temps en temps : ils doivent être tendres, sans dorer.
+3. Dans un grand bol, battre [oeufs] avec [sel]. Égoutter les légumes dans une passoire placée sur un bol pour garder l'huile, puis les ajouter aux œufs. Laisser reposer 5 minutes.
+4. Remettre 1 c. à soupe de l'huile réservée dans la poêle, à feu moyen-doux. Verser le mélange et cuire 6 minutes, jusqu'à ce que le dessous soit doré et les bords pris.
+5. Poser une grande assiette sur la poêle et retourner d'un coup sec. Glisser la tortilla dans la poêle, côté cuit vers le haut, et cuire encore 4 minutes.
+6. Laisser tiédir 5 minutes avant de couper en pointes.
+
+=== omelette_legumes
+nom: Omelette aux légumes et cheddar
+origine: France
+repas: dejeuner, diner
+niveau: facile
+temps: 10 + 10
+portions: 4
+desc: Rapide, et pratique pour finir les légumes du frigo.
+- poivron 90 | {½} poivron~ rouge~
+- champignon 120 | {1½} tasse~ (120 g) de champignons
+- beurre 15 | {1} c. à soupe de beurre
+- epinard 60 | {2} tasse~ (60 g) de bébés épinards
+- oeufs 8 | {8} œuf~
+- sel 1 | {¼} c. à thé de sel
+- poivre 1 | poivre, au goût
+- cheddar 80 | {¾} tasse~ (80 g) de cheddar râpé
+1. Couper [poivron] en petits dés et trancher [champignon].
+2. Dans une poêle antiadhésive de 25 cm, faire fondre [beurre] à feu moyen. Faire sauter le poivron et les champignons 4 minutes, jusqu'à ce que les champignons aient rendu leur eau.
+3. Ajouter [epinard] et remuer 1 minute, jusqu'à ce qu'ils tombent.
+4. Dans un bol, battre [oeufs] avec [sel] et [poivre]. Les verser sur les légumes.
+5. Cuire à feu moyen-doux 4 à 5 minutes : avec une spatule, ramener les bords cuits vers le centre et incliner la poêle pour que l'œuf liquide coule dessous.
+6. Quand le dessus est presque pris, parsemer de [cheddar], plier l'omelette en deux et cuire 1 minute. Couper en 4 et servir.
+
+=== bol_smoothie
+nom: Bol smoothie aux petits fruits
+origine: Simple
+repas: dejeuner
+niveau: facile
+temps: 5 + 0
+portions: 4
+equip: robot
+desc: Prêt en 5 minutes, sans cuisson.
+- fruits_surg 300 | {2} tasse~ (300 g) de petits fruits surgelés
+- banane 240 | {2} banane~
+- yogourt 400 | {1½} tasse~ (400 g) de yogourt nature
+- miel 30 | {1½} c. à soupe de miel
+- avoine 60 | {½} tasse~ (60 g) de flocons d'avoine, pour garnir
+1. Au mélangeur ou au robot, mélanger [fruits_surg], [banane:½], [yogourt] et [miel] 1 minute, jusqu'à consistance lisse et épaisse. Ajouter un peu de lait si le mélange bloque.
+2. Verser dans 4 bols. Trancher [banane:½] et la répartir sur les bols avec [avoine].
+
+=== muffins_bananes
+nom: Muffins aux bananes
+origine: Québec
+repas: dejeuner
+niveau: moyen
+temps: 15 + 22
+portions: 6
+equip: four
+tags: congel, avance
+desc: Douze muffins moelleux : idéal pour les bananes trop mûres et les collations.
+- farine 280 | {2} tasse~ (280 g) de farine tout usage
+- poudre_pate 8 | {2} c. à thé de poudre à pâte
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- sel 1 | {1} pincée~ de sel
+- banane 360 | {3} banane~ bien mûre~
+- oeufs 2 | {2} œuf~
+- sucre 150 | {¾} tasse~ (150 g) de sucre
+- canola 80 | {⅓} tasse~ (80 ml) d'huile de canola
+- lait2 125 | {½} tasse~ (125 ml) de lait
+1. Placer la grille au centre du four et préchauffer à 180 °C (350 °F). Graisser un moule à 12 muffins ou y mettre des moules en papier.
+2. Dans un bol, mélanger [farine], [poudre_pate], [cannelle] et [sel].
+3. Dans un grand bol, écraser [banane] à la fourchette. Ajouter [oeufs], [sucre], [canola] et [lait2], puis fouetter jusqu'à ce que le mélange soit homogène.
+4. Ajouter les ingrédients secs et mélanger à la spatule, juste assez pour qu'il ne reste plus de farine sèche. Trop mélanger rend les muffins durs.
+5. Répartir la pâte dans les 12 moules, aux ¾ de la hauteur. Cuire 20 à 22 minutes, jusqu'à ce qu'un cure-dent piqué au centre ressorte propre.
+6. Laisser tiédir 5 minutes dans le moule, puis démouler sur une grille.
+note: Se congèlent 3 mois dans un sac. Sortir la veille ou réchauffer 30 secondes au micro-ondes.
+
+=== dej_classique
+nom: Œufs brouillés, bacon et pommes de terre rissolées
+origine: Québec
+repas: dejeuner
+niveau: facile
+temps: 5 + 20
+portions: 4
+desc: Le déjeuner de fin de semaine à la québécoise.
+- pdt 400 | {2} pomme~ de terre moyenne~
+- bacon 250 | {8} tranche~ de bacon
+- sel 2 | {¼} c. à thé de sel
+- oeufs 8 | {8} œuf~
+- lait2 60 | {¼} tasse~ (60 ml) de lait
+- beurre 30 | {2} c. à soupe de beurre
+- poivre 1 | poivre, au goût
+- pain 300 | {8} tranche~ de pain
+1. Couper [pdt] en dés de 1 cm, sans les peler. Les cuire 4 minutes au micro-ondes dans un bol couvert avec 2 c. à soupe d'eau, puis égoutter.
+2. Dans une grande poêle, cuire [bacon] à feu moyen 6 à 8 minutes, en le retournant, jusqu'à ce qu'il soit croustillant. Égoutter sur du papier essuie-tout. Garder 1 c. à soupe de gras dans la poêle.
+3. Mettre les pommes de terre dans la poêle avec [sel] et les faire rissoler à feu moyen-vif 8 à 10 minutes en remuant de temps en temps, jusqu'à ce qu'elles soient dorées.
+4. Dans un bol, battre [oeufs] avec [lait2] et [poivre].
+5. Dans une poêle antiadhésive, faire fondre [beurre] à feu doux. Verser les œufs et remuer lentement avec une spatule pendant 3 à 4 minutes. Retirer du feu quand ils sont encore un peu brillants : ils finissent de cuire dans l'assiette.
+6. Griller [pain] et servir le tout ensemble.
+
+=== burritos_dej
+nom: Burritos déjeuner aux œufs et haricots noirs
+origine: Mexique
+repas: dejeuner, diner
+niveau: facile
+temps: 10 + 10
+portions: 4
+tags: congel, avance
+desc: Se préparent d'avance et se réchauffent au micro-ondes les matins pressés.
+- poivron 90 | {½} poivron~ rouge~
+- oignonvert 0.3 | {2} oignon~ vert~
+- canola 15 | {1} c. à soupe d'huile de canola
+- haricots_noirs 270 | {½} boîte (540 ml) de haricots noirs, rincés et égouttés
+- cumin 1 | {½} c. à thé de cumin moulu
+- oeufs 6 | {6} œuf~
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+1. Couper [poivron] en petits dés et émincer [oignonvert].
+2. Dans une poêle antiadhésive, chauffer [canola] à feu moyen. Cuire le poivron 3 minutes. Ajouter [haricots_noirs] et [cumin], puis réchauffer 2 minutes.
+3. Battre [oeufs] avec une pincée de sel, les verser dans la poêle et remuer doucement 2 à 3 minutes, jusqu'à ce qu'ils soient juste pris.
+4. Réchauffer [tortillas] 20 secondes au micro-ondes pour les assouplir.
+5. Répartir les œufs au centre des tortillas. Ajouter [cheddar] et l'oignon vert. Replier les côtés, puis rouler serré.
+6. Pour congeler : envelopper chaque burrito de pellicule plastique et mettre dans un sac. Réchauffer 2 minutes au micro-ondes, sans pellicule, dans un essuie-tout humide.
+
+=== roties_avocat
+nom: Rôties à l'avocat et œuf
+origine: Simple
+repas: dejeuner, diner
+niveau: facile
+temps: 5 + 8
+portions: 4
+desc: Rapide et nourrissant, avec un filet de lime.
+- oeufs 4 | {4} œuf~
+- avocat 2 | {2} avocat~ mûr~
+- lime 1 | {1} lime~
+- sel 1 | {¼} c. à thé de sel
+- pain 300 | {8} tranche~ de pain
+- chili 1 | {1} pincée~ d'assaisonnement au chili
+1. Porter une casserole d'eau à ébullition. Y déposer délicatement [oeufs] à la cuillère et cuire 7 minutes pour un jaune moelleux. Les plonger dans l'eau froide 2 minutes, puis les écaler.
+2. Pendant la cuisson, couper [avocat] en deux, retirer le noyau et vider la chair dans un bol. L'écraser à la fourchette avec le jus de [lime] et [sel].
+3. Griller [pain].
+4. Tartiner l'avocat sur les rôties, ajouter un demi-œuf par tranche et saupoudrer de [chili].
+
+=== granola
+nom: Granola maison, yogourt et petits fruits
+origine: Canada
+repas: dejeuner
+niveau: facile
+temps: 10 + 25
+portions: 8
+equip: four
+tags: restes, avance
+desc: Une grande plaque pour toute la semaine, bien moins chère que le granola acheté.
+- miel 120 | {⅓} tasse~ (120 g) de miel
+- canola 60 | {¼} tasse~ (60 ml) d'huile de canola
+- avoine 300 | {3} tasse~ (300 g) de flocons d'avoine à l'ancienne
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- sel 1 | {1} pincée~ de sel
+- yogourt 1000 | {4} tasse~ (1 kg) de yogourt nature, pour servir
+- fruits_surg 300 | {2} tasse~ (300 g) de petits fruits surgelés, décongelés
+1. Placer la grille au centre du four et préchauffer à 160 °C (325 °F). Tapisser une grande plaque de papier parchemin.
+2. Dans une petite casserole, chauffer [miel] et [canola] à feu doux 1 minute, juste pour liquéfier le miel.
+3. Dans un grand bol, mélanger [avoine], [cannelle] et [sel]. Verser le miel chaud et mélanger jusqu'à ce que tous les flocons soient enrobés.
+4. Étaler en une couche mince sur la plaque. Cuire 20 à 25 minutes en remuant à mi-cuisson, jusqu'à ce que le granola soit doré.
+5. Laisser refroidir complètement sur la plaque : il devient croustillant en refroidissant. Conserver dans un pot fermé jusqu'à 2 semaines.
+6. Servir environ ½ tasse de granola sur ½ tasse de [yogourt], avec [fruits_surg].
+
+=== parfait_yogourt
+nom: Yogourt aux petits fruits, miel et cannelle
+origine: Simple
+repas: dejeuner
+niveau: facile
+temps: 5 + 0
+portions: 4
+desc: Le déjeuner le plus rapide : rien à cuire.
+- fruits_surg 300 | {2} tasse~ (300 g) de petits fruits surgelés
+- yogourt 700 | {3} tasse~ (700 g) de yogourt nature
+- miel 40 | {2} c. à soupe de miel
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- avoine 60 | {½} tasse~ (60 g) de flocons d'avoine
+1. La veille si possible, mettre [fruits_surg] au réfrigérateur dans un bol couvert pour qu'ils décongèlent. Sinon, les chauffer 1 minute au micro-ondes.
+2. Mélanger [yogourt], [miel] et [cannelle].
+3. Dans 4 bols ou pots, alterner le yogourt, les fruits et leur jus, puis [avoine].
+
+=== gruau_nuit
+nom: Gruau de nuit banane et cannelle
+origine: Canada
+repas: dejeuner
+niveau: facile
+temps: 5 + 0 + 480
+portions: 4
+tags: avance
+desc: Se prépare en 5 minutes le soir, se mange froid le matin, sans cuisson.
+- avoine 200 | {2} tasse~ (200 g) de flocons d'avoine à l'ancienne
+- lait2 500 | {2} tasse~ (500 ml) de lait
+- yogourt 175 | {¾} tasse~ (175 g) de yogourt nature
+- miel 40 | {2} c. à soupe de miel
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- banane 240 | {2} banane~
+1. Le soir, dans un grand plat ou 4 pots, mélanger [avoine], [lait2], [yogourt], [miel] et [cannelle].
+2. Couvrir et réfrigérer au moins 8 heures : l'avoine absorbe le liquide et devient tendre.
+3. Le matin, remuer, ajouter un peu de lait si c'est trop épais et garnir de [banane] tranchée.
+note: Se garde 3 jours au réfrigérateur : on peut en préparer pour plusieurs matins.
+
+=== roties_arachide
+nom: Rôties au beurre d'arachide et banane
+origine: Simple
+repas: dejeuner
+niveau: facile
+temps: 5 + 3
+portions: 4
+desc: Le classique des matins pressés, rassasiant jusqu'au dîner.
+- pain 300 | {8} tranche~ de pain
+- arachide 120 | {½} tasse~ (120 g) de beurre d'arachide
+- banane 240 | {2} banane~
+- cannelle 1 | {1} pincée~ de cannelle moulue
+- ?miel 20 | {1} c. à soupe de miel, pour servir
+1. Griller [pain].
+2. Tartiner chaque rôtie de [arachide], environ 1 c. à soupe par tranche.
+3. Trancher [banane] en rondelles et les répartir sur les rôties. Saupoudrer de [cannelle] et ajouter un filet de [miel].
+
+=== smoothie_arachide
+nom: Smoothie banane, avoine et beurre d'arachide
+origine: Simple
+repas: dejeuner
+niveau: facile
+temps: 5 + 0
+portions: 4
+equip: robot
+desc: Un déjeuner à boire, nourrissant et bon marché.
+- banane 360 | {3} banane~
+- lait2 750 | {3} tasse~ (750 ml) de lait
+- avoine 60 | {½} tasse~ (60 g) de flocons d'avoine
+- arachide 60 | {¼} tasse~ (60 g) de beurre d'arachide
+- miel 20 | {1} c. à soupe de miel
+- cannelle 1 | {½} c. à thé de cannelle moulue
+1. Peler [banane] et la couper en morceaux. Pour un smoothie plus froid, utiliser des bananes congelées.
+2. Mettre dans le mélangeur avec [lait2], [avoine], [arachide], [miel] et [cannelle].
+3. Mélanger 1 minute à vitesse maximale, jusqu'à ce que ce soit bien lisse. Servir aussitôt.
+
+=== oeufs_epinards_feta
+nom: Œufs brouillés aux épinards et feta
+origine: Grèce
+repas: dejeuner, diner
+niveau: facile
+temps: 5 + 7
+portions: 4
+desc: Un déjeuner salé, prêt en 12 minutes.
+- oeufs 8 | {8} œuf~
+- lait2 30 | {2} c. à soupe de lait
+- olive 15 | {1} c. à soupe d'huile d'olive
+- epinard 90 | {3} tasse~ (90 g) de bébés épinards
+- feta 75 | {½} tasse~ (75 g) de feta émiettée
+- poivre 1 | poivre, au goût
+- pain 300 | {8} tranche~ de pain
+1. Battre [oeufs] avec [lait2]. Ne pas saler : la feta est déjà salée.
+2. Dans une poêle antiadhésive, chauffer [olive] à feu moyen. Ajouter [epinard] et remuer 1 à 2 minutes, jusqu'à ce qu'ils tombent.
+3. Baisser à feu doux, verser les œufs et remuer lentement avec une spatule 3 à 4 minutes, jusqu'à ce qu'ils soient pris mais encore moelleux.
+4. Hors du feu, ajouter [feta] et [poivre]. Servir avec [pain] grillé.
+
+=== sandwich_dej
+nom: Sandwichs déjeuner œuf, jambon et cheddar
+origine: Canada
+repas: dejeuner
+niveau: facile
+temps: 5 + 8
+portions: 4
+tags: congel, avance
+desc: La version maison du sandwich de restaurant, pour bien moins cher.
+- beurre 15 | {1} c. à soupe de beurre
+- oeufs 4 | {4} œuf~
+- pain 300 | {8} tranche~ de pain
+- jambon 120 | {4} tranche~ (120 g) de jambon cuit
+- cheddar 80 | {4} tranche~ (80 g) de cheddar
+1. Dans une grande poêle antiadhésive, faire fondre [beurre] à feu moyen-doux.
+2. Casser [oeufs] dans la poêle, crever les jaunes avec une fourchette, couvrir et cuire 3 à 4 minutes, jusqu'à ce qu'ils soient pris.
+3. Pendant ce temps, griller [pain].
+4. Sur 4 rôties, déposer [jambon], un œuf (replié pour qu'il ait la taille du pain) et [cheddar]. Couvrir avec les autres rôties.
+5. Passer 20 secondes au micro-ondes pour faire fondre le fromage.
+note: Pour congeler : envelopper chaque sandwich refroidi. Réchauffer 1 min 30 au micro-ondes dans un essuie-tout.
+
+=== tamagoyaki
+nom: Omelette roulée japonaise (tamagoyaki)
+origine: Japon
+repas: dejeuner, diner
+niveau: moyen
+temps: 5 + 10
+portions: 4
+desc: Une omelette sucrée-salée roulée en couches, servie avec du riz.
+- oeufs 8 | {8} œuf~
+- soya 15 | {1} c. à soupe de sauce soya
+- sucre 12 | {1} c. à soupe de sucre
+- oignonvert 0.3 | {2} oignon~ vert~
+- canola 15 | {1} c. à soupe d'huile de canola
+- riz 200 | {1} tasse~ (200 g) de riz, cuit
+1. Cuire [riz] selon le sac, ou utiliser du riz cuit de la veille réchauffé.
+2. Battre [oeufs] avec [soya], [sucre] et [oignonvert] finement émincé, sans faire trop de mousse.
+3. Chauffer une poêle antiadhésive de 20 cm à feu moyen et l'huiler avec un essuie-tout trempé dans [canola].
+4. Verser environ ⅓ tasse d'œufs et étaler en couche mince. Quand le dessus est presque pris, après environ 1 minute, rouler l'omelette vers soi avec une spatule.
+5. Pousser le rouleau au fond de la poêle, huiler de nouveau et verser une autre couche, en soulevant le rouleau pour que l'œuf coule dessous. Rouler à nouveau. Répéter jusqu'à épuisement des œufs.
+6. Laisser reposer 2 minutes, couper en tranches de 2 cm et servir avec le riz.
+
+=== oeufs_coque
+nom: Œufs à la coque et mouillettes
+origine: France
+repas: dejeuner
+niveau: facile
+temps: 2 + 8
+portions: 4
+desc: Le déjeuner simple : jaune coulant et bâtonnets de pain beurré.
+- oeufs 8 | {8} œuf~
+- pain 300 | {8} tranche~ de pain
+- beurre 30 | {2} c. à soupe de beurre
+- sel 1 | {1} pincée~ de sel
+1. Sortir [oeufs] du réfrigérateur. Porter une casserole d'eau à ébullition, assez pour couvrir les œufs.
+2. Déposer les œufs dans l'eau bouillante avec une cuillère. Cuire exactement 6 minutes à petits bouillons pour un jaune coulant et un blanc pris.
+3. Pendant ce temps, griller [pain], le tartiner de [beurre] et le couper en bâtonnets.
+4. Placer les œufs dans des coquetiers ou des tasses, couper le haut avec un couteau, saler avec [sel] et tremper les mouillettes.
+
+=== pan_tomate
+nom: Pain à la tomate et œufs au plat
+origine: Espagne
+repas: dejeuner, diner
+niveau: facile
+temps: 5 + 6
+portions: 4
+desc: Pan con tomate : pain grillé frotté à l'ail, tomate râpée et huile d'olive.
+- pain 300 | {8} tranche~ de pain
+- ail 5 | {1} gousse~ d'ail
+- tomate 300 | {2} tomate~ bien mûre~
+- olive 45 | {3} c. à soupe d'huile d'olive
+- sel 1 | {¼} c. à thé de sel
+- oeufs 4 | {4} œuf~
+1. Griller [pain]. Couper [ail] en deux et frotter le côté coupé sur les rôties chaudes.
+2. Couper [tomate] en deux et la râper sur une râpe à gros trous, côté coupé, jusqu'à ce qu'il ne reste que la peau. Mélanger la pulpe avec [olive:⅔] et [sel].
+3. Dans une poêle, chauffer [olive:⅓] à feu moyen et cuire [oeufs] au plat 3 à 4 minutes.
+4. Étaler la tomate sur les rôties et servir avec les œufs.
+
+=== pancakes_banane
+nom: Crêpes épaisses banane et avoine
+origine: Canada
+repas: dejeuner
+niveau: facile
+temps: 10 + 15
+portions: 4
+tags: congel
+desc: Des pancakes moelleux, sucrés seulement par la banane.
+- banane 240 | {2} banane~ bien mûre~
+- oeufs 2 | {2} œuf~
+- lait2 250 | {1} tasse~ (250 ml) de lait
+- farine 140 | {1} tasse~ (140 g) de farine tout usage
+- avoine 50 | {½} tasse~ (50 g) de flocons d'avoine
+- poudre_pate 8 | {2} c. à thé de poudre à pâte
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- beurre 15 | {1} c. à soupe de beurre
+- ?erable 125 | {½} tasse~ de sirop d'érable, pour servir
+1. Dans un grand bol, écraser [banane] à la fourchette. Ajouter [oeufs] et [lait2], puis fouetter.
+2. Ajouter [farine], [avoine], [poudre_pate] et [cannelle]. Mélanger juste assez pour humecter : il doit rester quelques grumeaux.
+3. Chauffer une grande poêle antiadhésive à feu moyen et la badigeonner d'un peu de [beurre].
+4. Verser ¼ tasse (60 ml) de pâte par crêpe. Cuire 2 minutes, jusqu'à ce que des bulles apparaissent sur le dessus, puis retourner et cuire 1 minute.
+5. Servir avec [erable].
+
+=== muffins_oeufs
+nom: Muffins aux œufs, jambon et légumes
+origine: Canada
+repas: dejeuner, diner
+niveau: facile
+temps: 10 + 22
+portions: 6
+equip: four
+tags: congel, avance
+desc: Douze petites omelettes au four à préparer d'avance pour la semaine.
+- poivron 180 | {1} poivron~ rouge~
+- epinard 60 | {2} tasse~ (60 g) de bébés épinards
+- jambon 150 | {1} tasse~ (150 g) de jambon cuit
+- oeufs 10 | {10} œuf~
+- lait2 60 | {¼} tasse~ (60 ml) de lait
+- sel 2 | {¼} c. à thé de sel
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+1. Préchauffer le four à 180 °C (350 °F). Bien graisser un moule à 12 muffins.
+2. Couper [poivron] en petits dés, hacher grossièrement [epinard] et couper [jambon] en petits cubes. Répartir dans les 12 moules.
+3. Dans un bol avec bec verseur, battre [oeufs], [lait2] et [sel].
+4. Verser les œufs dans les moules, aux ¾ de la hauteur. Parsemer de [cheddar].
+5. Cuire 20 à 22 minutes, jusqu'à ce que le centre soit ferme au toucher. Laisser tiédir 5 minutes et démouler avec un couteau.
+note: Se gardent 4 jours au réfrigérateur ou 2 mois au congélateur. Réchauffer 30 à 45 secondes au micro-ondes.
+
+=== rosti
+nom: Rösti de pommes de terre et œufs
+origine: Suisse
+repas: dejeuner, diner
+niveau: moyen
+temps: 10 + 20
+portions: 4
+desc: Une grande galette de pommes de terre râpées, croustillante, servie avec des œufs.
+- pdt 800 | {4} pomme~ de terre moyenne~
+- oignon 75 | {½} oignon~
+- sel 4 | {¾} c. à thé de sel
+- beurre 45 | {3} c. à soupe de beurre
+- oeufs 4 | {4} œuf~
+1. Peler [pdt] et les râper avec [oignon] sur une râpe à gros trous.
+2. Mettre dans un linge propre et tordre au-dessus de l'évier pour retirer le plus de liquide possible : c'est le secret d'un rösti croustillant. Mélanger avec [sel].
+3. Dans une poêle antiadhésive de 25 cm, faire fondre [beurre:⅔] à feu moyen. Étaler les pommes de terre et presser avec une spatule. Cuire 10 minutes sans toucher, jusqu'à ce que le dessous soit bien doré.
+4. Glisser le rösti sur une assiette, retourner la poêle par-dessus et renverser. Ajouter [beurre:⅓] autour et cuire encore 8 à 10 minutes.
+5. Pendant ce temps, cuire [oeufs] au plat dans une autre poêle. Couper le rösti en 4 et servir avec un œuf.
+
+=== chilaquiles
+nom: Chilaquiles rouges aux œufs
+origine: Mexique
+repas: dejeuner, diner
+niveau: moyen
+temps: 10 + 20
+portions: 4
+equip: four
+desc: Croustilles de tortillas maison mijotées dans une sauce tomate, avec œufs et crème sure.
+- tortillas 245 | {4} grande~ tortilla~ de blé
+- canola 30 | {2} c. à soupe d'huile de canola
+- oignon 150 | {1} oignon~ moyen~
+- ail 5 | {1} gousse~ d'ail
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- chili 4 | {½} c. à soupe d'assaisonnement au chili
+- cumin 1 | {½} c. à thé de cumin moulu
+- oeufs 4 | {4} œuf~
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Préchauffer le four à 200 °C (400 °F). Couper [tortillas] en 8 pointes, les mélanger avec [canola:½] et les étaler sur une plaque. Cuire 8 à 10 minutes, jusqu'à ce qu'elles soient dorées et croustillantes.
+2. Pendant ce temps, hacher [oignon] et [ail]. Dans une grande poêle, chauffer [canola:½] à feu moyen et cuire l'oignon 4 minutes. Ajouter l'ail, [chili] et [cumin], puis cuire 30 secondes.
+3. Ajouter [tomates_des] et ½ tasse d'eau. Mijoter 6 minutes, puis réduire en purée avec un pied-mélangeur ou écraser à la fourchette.
+4. Dans une autre poêle, cuire [oeufs] au plat.
+5. Ajouter les croustilles dans la sauce et mélanger 1 minute, juste pour les enrober : elles doivent rester un peu croquantes.
+6. Servir aussitôt avec un œuf, [cremesure] et [coriandre].

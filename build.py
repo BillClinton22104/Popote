@@ -1,5 +1,6 @@
-import json,os
+import json,os,subprocess,sys
 d=os.path.dirname(os.path.abspath(__file__))
+subprocess.run([sys.executable,os.path.join(d,'recettes.py')],check=True)
 src=open(os.path.join(d,'index.html'),encoding='utf-8').read()
 def data(n):
     t=open(os.path.join(d,'data',n),encoding='utf-8').read()

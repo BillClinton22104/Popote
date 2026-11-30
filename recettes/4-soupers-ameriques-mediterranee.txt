@@ -1,0 +1,558 @@
+# Soupers : Amérique latine, Méditerranée, Moyen-Orient
+
+=== tacos_poulet
+nom: Tacos au poulet et salsa fraîche
+origine: Mexique
+repas: souper
+niveau: moyen
+temps: 20 + 15
+portions: 4
+desc: Poulet épicé, salsa tomate-coriandre-lime faite maison.
+- poulet_poitrine 600 | {3} poitrine~ de poulet désossée~
+- chili 8 | {1} c. à soupe d'assaisonnement au chili
+- cumin 2 | {1} c. à thé de cumin moulu
+- paprika 2 | {1} c. à thé de paprika
+- lime 2 | {2} lime~
+- canola 15 | {1} c. à soupe d'huile de canola
+- tomate 300 | {2} tomate~
+- oignon 75 | {½} oignon~
+- coriandre 0.5 | {½} botte~ de coriandre
+- tortillas 490 | {8} petite~ tortilla~ de blé
+- romaine 0.5 | {½} cœur~ de laitue romaine
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+1. Couper [poulet_poitrine] en lanières de 1 cm. Dans un bol, les mélanger avec [chili], [cumin], [paprika], le jus de [lime:½] et une pincée de sel. Laisser reposer pendant la préparation de la salsa.
+2. Salsa : couper [tomate] en petits dés, hacher très finement [oignon] et [coriandre]. Mélanger avec le jus de [lime:½] et une pincée de sel.
+3. Dans une grande poêle, chauffer [canola] à feu moyen-vif. Cuire le poulet 6 à 8 minutes en remuant, jusqu'à ce qu'il soit doré et cuit.
+4. Réchauffer [tortillas] 10 secondes chacune dans une poêle sèche, ou toutes ensemble 30 secondes au micro-ondes sous un linge humide.
+5. Garnir les tortillas de [romaine] émincée, de poulet, de salsa et de [cremesure].
+
+=== fajitas
+nom: Fajitas au poulet et poivrons
+origine: Mexique
+repas: souper
+niveau: facile
+temps: 15 + 15
+portions: 4
+desc: Le poulet et les légumes grésillants, chacun garnit ses tortillas à table.
+- poulet_poitrine 600 | {3} poitrine~ de poulet désossée~
+- poivron 360 | {2} poivron~ de couleurs différentes
+- oignon 150 | {1} oignon~ moyen~
+- chili 8 | {1} c. à soupe d'assaisonnement au chili
+- cumin 2 | {1} c. à thé de cumin moulu
+- paprika 2 | {1} c. à thé de paprika
+- canola 30 | {2} c. à soupe d'huile de canola
+- lime 1 | {1} lime~
+- tortillas 490 | {8} petite~ tortilla~ de blé
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+1. Couper [poulet_poitrine] en lanières de 1 cm, [poivron] et [oignon] en lanières. Mélanger [chili], [cumin], [paprika] et une pincée de sel.
+2. Dans une grande poêle, chauffer [canola:½] à feu vif. Cuire le poulet avec la moitié des épices 6 minutes, jusqu'à ce qu'il soit doré. Réserver.
+3. Ajouter [canola:½], les poivrons, l'oignon et le reste des épices. Sauter 5 minutes à feu vif : les légumes doivent griller un peu et rester croquants.
+4. Remettre le poulet et arroser du jus de [lime].
+5. Réchauffer [tortillas]. Servir avec [cheddar] et [cremesure].
+
+=== chili
+nom: Chili con carne
+origine: Mexique
+repas: souper, diner
+niveau: facile
+temps: 15 + 45
+portions: 6
+tags: restes, congel, avance
+desc: Une grosse recette pour la semaine ou le congélateur.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- ail 10 | {2} gousse~ d'ail
+- canola 15 | {1} c. à soupe d'huile de canola
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- chili 16 | {2} c. à soupe d'assaisonnement au chili
+- cumin 4 | {2} c. à thé de cumin moulu
+- origan 1 | {1} c. à thé d'origan séché
+- pate_tomate 75 | {⅓} tasse~ (75 ml) de pâte de tomates
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- haricots_rouges 540 | {1} boîte~ (540 ml) de haricots rouges, rincés
+1. Hacher [oignon], couper [poivron] en dés et hacher [ail].
+2. Dans une grande casserole, chauffer [canola] à feu moyen-vif. Cuire [boeuf_hache] 6 minutes en le défaisant. Ajouter l'oignon, le poivron et l'ail, puis cuire 5 minutes.
+3. Ajouter [chili], [cumin], [origan] et [pate_tomate]. Cuire 1 minute en remuant.
+4. Ajouter [tomates_des], [haricots_rouges] et 1 tasse (250 ml) d'eau. Porter à ébullition.
+5. Baisser le feu et mijoter 30 à 40 minutes à découvert, en remuant de temps en temps, jusqu'à ce que le chili soit épais. Saler au goût.
+note: Se fait aussi à la mijoteuse : 6 heures à faible intensité.
+
+=== chili_lentilles
+nom: Chili végé aux lentilles et haricots noirs
+origine: Mexique
+repas: souper, diner
+niveau: facile
+temps: 15 + 40
+portions: 6
+tags: restes, congel, avance
+desc: Aussi nourrissant que le chili à la viande, pour une fraction du prix.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- carotte 80 | {1} carotte~
+- ail 10 | {2} gousse~ d'ail
+- canola 15 | {1} c. à soupe d'huile de canola
+- chili 16 | {2} c. à soupe d'assaisonnement au chili
+- cumin 4 | {2} c. à thé de cumin moulu
+- lentilles 200 | {1} tasse~ (200 g) de lentilles sèches
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés
+- mais_surg 200 | {1¼} tasse~ (200 g) de maïs surgelé
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+1. Hacher [oignon], couper [poivron] et [carotte] en petits dés, hacher [ail]. Rincer [lentilles].
+2. Dans une grande casserole, chauffer [canola] à feu moyen. Cuire l'oignon, le poivron et la carotte 6 minutes.
+3. Ajouter l'ail, [chili] et [cumin]. Cuire 1 minute.
+4. Ajouter les lentilles, [tomates_des] et 3 tasses (750 ml) d'eau. Porter à ébullition, puis couvrir et mijoter 25 minutes, jusqu'à ce que les lentilles soient tendres.
+5. Ajouter [haricots_noirs] et [mais_surg]. Cuire 5 minutes à découvert. Saler et servir avec [cremesure].
+
+=== boeuf_riz_mexicain
+nom: Bœuf et riz à la mexicaine en une poêle
+origine: Mexique
+repas: souper
+niveau: facile
+temps: 10 + 25
+portions: 4
+tags: restes, congel
+desc: Un repas complet cuit dans un seul chaudron.
+- oignon 150 | {1} oignon~ moyen~
+- boeuf_hache 450 | {450} g de bœuf haché mi-maigre
+- chili 8 | {1} c. à soupe d'assaisonnement au chili
+- cumin 2 | {1} c. à thé de cumin moulu
+- riz 200 | {1} tasse~ (200 g) de riz à grain long
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_poulet 500 | {2} tasse~ (500 ml) de bouillon de poulet
+- mais_surg 200 | {1¼} tasse~ (200 g) de maïs surgelé
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+1. Hacher [oignon]. Dans une grande poêle profonde avec couvercle, cuire [boeuf_hache] et l'oignon à feu moyen-vif 6 minutes en défaisant la viande.
+2. Ajouter [chili] et [cumin], puis cuire 30 secondes. Ajouter [riz] et remuer 1 minute pour l'enrober.
+3. Ajouter [tomates_des] et [bouillon_poulet]. Porter à ébullition.
+4. Couvrir, baisser à feu doux et cuire 18 minutes sans soulever le couvercle, jusqu'à ce que le riz soit tendre.
+5. Ajouter [mais_surg] et [haricots_noirs], mélanger et réchauffer 3 minutes. Parsemer de [cheddar], couvrir 2 minutes pour le faire fondre.
+
+=== enchiladas
+nom: Enchiladas au poulet et aux haricots
+origine: Mexique
+repas: souper
+niveau: moyen
+temps: 30 + 25
+portions: 4
+equip: four
+tags: restes, congel
+desc: Tortillas roulées, sauce tomate épicée et fromage gratiné.
+- poulet_poitrine 500 | {2} poitrine~ de poulet désossée~
+- oignon 150 | {1} oignon~ moyen~
+- sauce_tomate 680 | {1} boîte~ (680 ml) de sauce tomate
+- chili 8 | {1} c. à soupe d'assaisonnement au chili
+- cumin 3 | {1½} c. à thé de cumin moulu
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, rincés
+- cheddar 200 | {2} tasse~ (200 g) de cheddar râpé
+- tortillas 490 | {8} petite~ tortilla~ de blé
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Déposer [poulet_poitrine] dans une casserole, couvrir d'eau froide salée et porter à frémissement. Pocher 15 minutes, puis effilocher avec deux fourchettes.
+2. Sauce : hacher finement [oignon]. Dans une casserole, mijoter [sauce_tomate], l'oignon, [chili] et [cumin] 10 minutes à feu moyen-doux.
+3. Placer la grille au centre du four et préchauffer à 190 °C (375 °F).
+4. Mélanger le poulet, [haricots_noirs], la moitié de [cheddar] et ½ tasse de sauce.
+5. Étaler ½ tasse de sauce au fond d'un plat de 23 x 33 cm. Répartir la garniture sur [tortillas], les rouler et les placer dans le plat, jointure dessous.
+6. Napper du reste de la sauce et parsemer du reste du fromage. Cuire 20 minutes, jusqu'à ce que ça bouillonne. Servir avec [cremesure] et [coriandre].
+
+=== picadillo
+nom: Picadillo cubain et riz blanc
+origine: Cuba
+repas: souper
+niveau: moyen
+temps: 15 + 30
+portions: 4
+tags: restes, congel
+desc: Bœuf haché mijoté à la tomate, au cumin et au vinaigre, servi sur du riz.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- ail 10 | {2} gousse~ d'ail
+- olive 15 | {1} c. à soupe d'huile d'olive
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- sauce_tomate 340 | {½} boîte (680 ml) de sauce tomate
+- cumin 2 | {1} c. à thé de cumin moulu
+- origan 1 | {1} c. à thé d'origan séché
+- vinaigre 15 | {1} c. à soupe de vinaigre
+1. Cuire [riz] selon le sac.
+2. Hacher [oignon], couper [poivron] en petits dés et hacher [ail].
+3. Dans une grande poêle, chauffer [olive] à feu moyen. Cuire l'oignon et le poivron 5 minutes, puis ajouter l'ail et cuire 30 secondes.
+4. Augmenter à feu moyen-vif et ajouter [boeuf_hache]. Cuire 6 à 8 minutes en défaisant la viande avec une cuillère, jusqu'à ce qu'elle ne soit plus rosée.
+5. Ajouter [sauce_tomate], [cumin], [origan] et [vinaigre]. Mijoter 15 minutes à feu doux, en remuant de temps en temps. Saler et poivrer.
+6. Servir sur le riz.
+note: À Cuba, on ajoute aussi des olives vertes et des raisins secs (facultatif).
+
+=== moros
+nom: Moros y cristianos (riz aux haricots noirs)
+origine: Cuba
+repas: souper, diner
+niveau: facile
+temps: 10 + 30
+portions: 4
+tags: restes, congel
+desc: Le riz aux haricots noirs cubain, complet et végétalien.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- riz 300 | {1½} tasse~ (300 g) de riz à grain long
+- cumin 2 | {1} c. à thé de cumin moulu
+- origan 1 | {1} c. à thé d'origan séché
+- haricots_noirs 540 | {1} boîte~ (540 ml) de haricots noirs, avec leur liquide
+- bouillon_legumes 600 | {2½} tasse~ (600 ml) de bouillon de légumes
+1. Hacher [oignon], couper [poivron] en petits dés et hacher [ail].
+2. Dans une casserole moyenne avec couvercle, chauffer [olive] à feu moyen. Cuire l'oignon, le poivron et l'ail 5 minutes.
+3. Ajouter [riz], [cumin] et [origan]. Remuer 1 minute pour bien enrober le riz.
+4. Ajouter [haricots_noirs] avec leur liquide et [bouillon_legumes]. Porter à ébullition.
+5. Couvrir, baisser à feu doux et cuire 20 minutes sans soulever le couvercle. Retirer du feu et laisser reposer 5 minutes, toujours couvert. Défaire à la fourchette.
+
+=== frijoles_negros
+nom: Soupe cubaine aux haricots noirs
+origine: Cuba
+repas: souper, diner
+niveau: facile
+temps: 10 + 30
+portions: 4
+tags: restes, congel, avance
+desc: Épaisse et parfumée au cumin, servie sur du riz comme à La Havane.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- ail 15 | {3} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- cumin 3 | {1½} c. à thé de cumin moulu
+- origan 1 | {1} c. à thé d'origan séché
+- haricots_noirs 1080 | {2} boîte~ (540 ml) de haricots noirs, avec leur liquide
+- bouillon_legumes 500 | {2} tasse~ (500 ml) de bouillon de légumes
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- riz 200 | {1} tasse~ (200 g) de riz
+1. Hacher [oignon], [poivron] et [ail].
+2. Dans une casserole, chauffer [olive] à feu moyen. Cuire les légumes 6 minutes. Ajouter [cumin] et [origan], puis cuire 30 secondes.
+3. Ajouter [haricots_noirs] avec leur liquide et [bouillon_legumes]. Mijoter 20 minutes à feu moyen-doux.
+4. Écraser environ le tiers des haricots au pilon ou à la fourchette pour épaissir la soupe. Ajouter [vinaigre], saler et poivrer.
+5. Pendant ce temps, cuire [riz]. Servir la soupe sur une cuillerée de riz.
+
+=== arroz_con_pollo
+nom: Arroz con pollo (riz au poulet cubain)
+origine: Cuba
+repas: souper
+niveau: moyen
+temps: 15 + 45
+portions: 6
+tags: restes, congel
+desc: Le riz cuit dans le bouillon avec le poulet, les poivrons et les petits pois.
+- poulet_cuisse 900 | {900} g de hauts de cuisse de poulet désossés
+- paprika 4 | {1½} c. à thé de paprika
+- cumin 2 | {1} c. à thé de cumin moulu
+- olive 30 | {2} c. à soupe d'huile d'olive
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- ail 15 | {3} gousse~ d'ail
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- riz 400 | {2} tasse~ (400 g) de riz à grain long
+- bouillon_poulet 900 | {3½} tasse~ (875 ml) de bouillon de poulet
+- pois_surg 150 | {1} tasse~ (150 g) de petits pois surgelés
+1. Couper [poulet_cuisse] en morceaux de 4 cm. Assaisonner avec [paprika], [cumin] et ½ c. à thé de sel.
+2. Dans une grande casserole avec couvercle, chauffer [olive] à feu moyen-vif. Dorer le poulet 6 minutes. Réserver.
+3. Hacher [oignon], [poivron] et [ail]. Les cuire 5 minutes dans la même casserole.
+4. Ajouter [tomates_des] et cuire 3 minutes. Ajouter [riz] et remuer 1 minute.
+5. Remettre le poulet, verser [bouillon_poulet] et porter à ébullition. Couvrir, baisser à feu doux et cuire 20 minutes.
+6. Ajouter [pois_surg] sur le dessus, couvrir et laisser reposer 5 minutes hors du feu. Mélanger délicatement avant de servir.
+
+=== ropa_vieja
+nom: Ropa vieja (bœuf effiloché cubain)
+origine: Cuba
+repas: souper
+niveau: complexe
+temps: 20 + 150
+portions: 6
+tags: restes, congel
+desc: Bœuf mijoté longtemps puis effiloché, dans une sauce tomate aux poivrons.
+- boeuf_ragout 900 | {900} g de cubes de bœuf à ragoût
+- canola 30 | {2} c. à soupe d'huile de canola
+- bouillon_boeuf 500 | {2} tasse~ (500 ml) de bouillon de bœuf
+- oignon 300 | {2} oignon~ moyen~
+- poivron 360 | {2} poivron~
+- ail 15 | {3} gousse~ d'ail
+- sauce_tomate 680 | {1} boîte~ (680 ml) de sauce tomate
+- cumin 4 | {2} c. à thé de cumin moulu
+- origan 2 | {2} c. à thé d'origan séché
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- riz 300 | {1½} tasse~ (300 g) de riz
+1. Éponger [boeuf_ragout] et saler. Dans une grande casserole, chauffer [canola] à feu moyen-vif et dorer la viande en 3 fois, 4 minutes par fournée.
+2. Remettre toute la viande, ajouter [bouillon_boeuf] et 1 tasse d'eau. Couvrir et mijoter à feu doux 2 heures, jusqu'à ce que la viande se défasse à la fourchette.
+3. Retirer la viande et l'effilocher avec deux fourchettes. Garder 1 tasse du liquide de cuisson.
+4. Émincer [oignon] et [poivron], hacher [ail]. Dans la même casserole, les cuire 8 minutes à feu moyen.
+5. Ajouter [sauce_tomate], [cumin], [origan], [vinaigre] et la tasse de liquide. Remettre la viande et mijoter 15 minutes.
+6. Pendant ce temps, cuire [riz] et servir avec la viande.
+note: Se fait aussi à la mijoteuse : 8 heures à faible intensité après avoir doré la viande.
+
+=== empanadas
+nom: Empanadas au bœuf
+origine: Argentine
+repas: souper, diner
+niveau: complexe
+temps: 45 + 25 + 30
+portions: 6
+equip: four
+tags: restes, congel
+desc: Douze chaussons dorés farcis au bœuf épicé, parfaits pour les lunchs.
+- farine 420 | {3} tasse~ (420 g) de farine tout usage
+- sel 4 | {¾} c. à thé de sel
+- beurre 115 | {½} tasse~ (115 g) de beurre froid
+- oeufs 2 | {2} œuf~
+- oignon 150 | {1} oignon~ moyen~
+- canola 15 | {1} c. à soupe d'huile de canola
+- boeuf_hache 450 | {450} g de bœuf haché
+- cumin 2 | {1} c. à thé de cumin moulu
+- paprika 4 | {1½} c. à thé de paprika
+- origan 1 | {½} c. à thé d'origan séché
+1. Pâte : mélanger [farine] et [sel:½]. Ajouter [beurre] en cubes et travailler du bout des doigts jusqu'à une texture de chapelure. Ajouter [oeufs:½] battu et ⅔ tasse (160 ml) d'eau froide, puis mélanger jusqu'à former une boule. Envelopper et réfrigérer 30 minutes.
+2. Garniture : hacher finement [oignon]. Dans une poêle, chauffer [canola] à feu moyen et cuire l'oignon 5 minutes. Ajouter [boeuf_hache] et cuire 8 minutes en le défaisant.
+3. Ajouter [cumin], [paprika], [origan] et [sel:½]. Cuire 1 minute. Laisser refroidir complètement : une garniture chaude ramollit la pâte.
+4. Placer la grille au centre du four et préchauffer à 200 °C (400 °F). Abaisser la pâte à 3 mm d'épaisseur et découper 12 cercles de 13 cm, avec un bol comme guide.
+5. Mettre 2 c. à soupe de garniture sur chaque cercle. Plier en demi-lune, presser les bords et les sceller en les pinçant ou avec une fourchette.
+6. Déposer sur une plaque tapissée de papier parchemin et badigeonner de [oeufs:½] battu. Cuire 22 à 25 minutes, jusqu'à ce qu'elles soient dorées.
+
+=== lomo_saltado
+nom: Lomo saltado (sauté de bœuf péruvien)
+origine: Pérou
+repas: souper
+niveau: moyen
+temps: 20 + 25
+portions: 4
+equip: four
+desc: Un sauté de bœuf aux tomates et à la sauce soya, servi avec des frites et du riz.
+- pdt 600 | {3} pomme~ de terre moyenne~
+- canola 45 | {3} c. à soupe d'huile de canola
+- riz 300 | {1½} tasse~ (300 g) de riz
+- steak 600 | {600} g de bifteck de surlonge
+- oignon 150 | {1} oignon~ rouge ou jaune
+- tomate 300 | {2} tomate~
+- ail 10 | {2} gousse~ d'ail
+- soya 45 | {3} c. à soupe de sauce soya
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- cumin 1 | {½} c. à thé de cumin moulu
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Placer la grille au centre du four et préchauffer à 220 °C (425 °F). Couper [pdt] en frites de 1 cm, les mélanger avec [canola:⅔] et du sel, puis les étaler sur une plaque. Cuire 25 minutes en les retournant à mi-cuisson.
+2. Cuire [riz] selon le sac.
+3. Couper [steak] en lanières de 1 cm sur 5 cm. Couper [oignon] et [tomate] en quartiers épais et hacher [ail].
+4. Dans une grande poêle, chauffer [canola:⅓] à feu très vif jusqu'à ce qu'elle fume légèrement. Saisir le bœuf en 2 fois, 1 à 2 minutes, sans remuer au début pour qu'il dore. Réserver.
+5. Sauter l'oignon 2 minutes à feu vif. Ajouter l'ail, les tomates, [soya], [vinaigre] et [cumin]. Cuire 1 minute : les tomates doivent garder leur forme.
+6. Remettre le bœuf et ajouter les frites. Mélanger, garnir de [coriandre] et servir avec le riz.
+
+=== jambalaya
+nom: Jambalaya au poulet, saucisse et crevettes
+origine: États-Unis
+repas: souper
+niveau: moyen
+temps: 20 + 40
+portions: 6
+tags: restes
+desc: Le riz épicé de la Louisiane, tout cuit dans une seule casserole.
+- saucisse 300 | {3} saucisse~ (300 g)
+- poulet_cuisse 450 | {450} g de hauts de cuisse de poulet désossés
+- canola 15 | {1} c. à soupe d'huile de canola
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- celeri 0.2 | {2} branche~ de céleri
+- ail 10 | {2} gousse~ d'ail
+- paprika 6 | {2} c. à thé de paprika
+- thym 1 | {1} c. à thé de thym séché
+- chili 2 | {¼} c. à thé d'assaisonnement au chili
+- riz 300 | {1½} tasse~ (300 g) de riz à grain long
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- bouillon_poulet 750 | {3} tasse~ (750 ml) de bouillon de poulet
+- crevettes 300 | {300} g de crevettes crues décortiquées
+1. Trancher [saucisse] en rondelles et couper [poulet_cuisse] en bouchées. Dans une grande casserole, chauffer [canola] à feu moyen-vif et dorer la saucisse et le poulet 6 minutes. Réserver.
+2. Hacher [oignon], [poivron], [celeri] et [ail]. Les cuire 5 minutes dans la casserole.
+3. Ajouter [paprika], [thym] et [chili], puis [riz]. Remuer 1 minute.
+4. Ajouter [tomates_des], [bouillon_poulet], la saucisse et le poulet. Porter à ébullition, couvrir et cuire 20 minutes à feu doux.
+5. Enfoncer [crevettes] dans le riz, couvrir et cuire 5 à 6 minutes, jusqu'à ce qu'elles soient roses. Laisser reposer 5 minutes.
+
+=== paella
+nom: Paella au poulet et aux crevettes
+origine: Espagne
+repas: souper
+niveau: complexe
+temps: 25 + 45
+portions: 6
+tags: restes
+desc: Riz au paprika cuit avec le bouillon, poulet et crevettes : un plat à partager.
+- poulet_cuisse 600 | {600} g de hauts de cuisse de poulet désossés
+- olive 45 | {3} c. à soupe d'huile d'olive
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~ rouge~
+- ail 15 | {3} gousse~ d'ail
+- paprika 6 | {2} c. à thé de paprika
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- riz 400 | {2} tasse~ (400 g) de riz
+- bouillon_poulet 1200 | {5} tasse~ (1,2 L) de bouillon de poulet chaud
+- crevettes 340 | {340} g de crevettes crues décortiquées
+- pois_surg 150 | {1} tasse~ (150 g) de petits pois surgelés
+- citron 1 | {1} citron~
+1. Couper [poulet_cuisse] en morceaux de 4 cm et saler. Dans la plus grande poêle possible (30 cm ou plus), chauffer [olive] à feu moyen-vif et dorer le poulet 6 minutes. Réserver.
+2. Hacher [oignon], [poivron] et [ail]. Les cuire 5 minutes dans la poêle.
+3. Ajouter [paprika] et [tomates_des]. Cuire 5 minutes, jusqu'à ce que le mélange épaississe.
+4. Ajouter [riz] et remuer 2 minutes. Verser [bouillon_poulet], remettre le poulet, étaler le riz uniformément et saler.
+5. À partir de ce moment, ne plus remuer. Cuire 18 minutes à feu moyen-doux, jusqu'à ce que le riz ait absorbé presque tout le bouillon.
+6. Enfoncer [crevettes] et [pois_surg] dans le riz. Couvrir de papier d'aluminium et cuire 6 à 8 minutes. Servir avec [citron] en quartiers.
+note: Une pincée de safran ajoute la couleur et le goût traditionnels (facultatif).
+
+=== shawarma
+nom: Assiette shawarma au poulet
+origine: Liban
+repas: souper
+niveau: moyen
+temps: 20 + 25 + 30
+portions: 4
+equip: four
+tags: restes
+desc: Poulet mariné aux épices, riz, crudités et sauce yogourt à l'ail.
+- poulet_poitrine 700 | {3} poitrine~ de poulet désossée~
+- yogourt 250 | {1} tasse~ (250 g) de yogourt nature
+- citron 1 | {1} citron~
+- ail 15 | {3} gousse~ d'ail
+- cumin 3 | {1½} c. à thé de cumin moulu
+- paprika 4 | {1½} c. à thé de paprika
+- cannelle 1 | {¼} c. à thé de cannelle moulue
+- olive 30 | {2} c. à soupe d'huile d'olive
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- concombre 1 | {1} concombre~ anglais
+- tomate 300 | {2} tomate~
+1. Couper [poulet_poitrine] en lanières de 1 cm. Dans un bol, mélanger avec [yogourt:½], le jus de [citron], [ail:⅔] haché, [cumin], [paprika], [cannelle], [olive] et ½ c. à thé de sel. Couvrir et réfrigérer au moins 30 minutes, jusqu'à 12 heures.
+2. Placer la grille au tiers supérieur du four et préchauffer à 220 °C (425 °F). Étaler le poulet sur une plaque tapissée de papier parchemin, sans entasser.
+3. Cuire 18 à 20 minutes, puis allumer le gril et dorer 2 à 3 minutes, jusqu'à ce que les bords soient grillés.
+4. Pendant ce temps, cuire [basmati] selon le sac.
+5. Sauce à l'ail : mélanger [yogourt:½], [ail:⅓] râpé et une pincée de sel.
+6. Couper [concombre] et [tomate] en dés. Servir le poulet sur le riz avec les crudités et la sauce.
+
+=== mujadara
+nom: Mujadara (lentilles, riz et oignons caramélisés)
+origine: Liban
+repas: souper, diner
+niveau: facile
+temps: 10 + 45
+portions: 4
+tags: restes, congel, avance
+desc: Un plat végétarien très économique, au goût profond d'oignons caramélisés.
+- lentilles 250 | {1¼} tasse~ (250 g) de lentilles brunes sèches
+- oignon 600 | {4} oignon~ moyen~
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- basmati 200 | {1} tasse~ (200 g) de riz basmati
+- cumin 3 | {1½} c. à thé de cumin moulu
+- cannelle 1 | {¼} c. à thé de cannelle moulue
+- sel 4 | {¾} c. à thé de sel
+- yogourt 250 | {1} tasse~ (250 g) de yogourt nature
+1. Rincer [lentilles] et les mettre dans une casserole avec 4 tasses (1 L) d'eau. Porter à ébullition et cuire 15 minutes à feu moyen : elles doivent être à moitié cuites. Ne pas égoutter.
+2. Pendant ce temps, émincer finement [oignon]. Dans une grande poêle, chauffer [olive] à feu moyen. Cuire les oignons 25 à 30 minutes en remuant souvent, jusqu'à ce qu'ils soient brun foncé et sucrés. Baisser le feu s'ils brûlent.
+3. Rincer [basmati] et l'ajouter aux lentilles avec [cumin], [cannelle], [sel] et la moitié des oignons. Le liquide doit couvrir le riz de 1 cm : ajouter de l'eau au besoin.
+4. Couvrir et cuire 18 minutes à feu doux, puis laisser reposer 5 minutes.
+5. Servir garni du reste des oignons, avec [yogourt].
+
+=== tajine
+nom: Tajine de poulet aux carottes et pois chiches
+origine: Maroc
+repas: souper
+niveau: moyen
+temps: 20 + 45
+portions: 4
+tags: restes, congel
+desc: Doux et épicé, avec cannelle, cumin et citron.
+- poulet_cuisse 1000 | {8} haut~ de cuisse de poulet avec os (1 kg)
+- olive 30 | {2} c. à soupe d'huile d'olive
+- oignon 150 | {1} oignon~ moyen~
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- cumin 3 | {1½} c. à thé de cumin moulu
+- cannelle 2 | {1} c. à thé de cannelle moulue
+- paprika 3 | {1} c. à thé de paprika
+- carotte 320 | {4} carotte~
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- bouillon_poulet 500 | {2} tasse~ (500 ml) de bouillon de poulet
+- pois_chiches 540 | {1} boîte~ (540 ml) de pois chiches, rincés
+- citron 1 | {1} citron~
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Saler [poulet_cuisse]. Dans une grande casserole, chauffer [olive] à feu moyen-vif. Dorer le poulet côté peau 6 minutes, puis 2 minutes de l'autre côté. Réserver.
+2. Hacher [oignon] et [ail]. Cuire l'oignon 5 minutes dans la casserole. Ajouter l'ail, [gingembre], [cumin], [cannelle] et [paprika], puis cuire 1 minute.
+3. Couper [carotte] en tronçons de 4 cm. Les ajouter avec [tomates_des] et [bouillon_poulet]. Remettre le poulet par-dessus.
+4. Couvrir et mijoter 30 minutes à feu doux.
+5. Ajouter [pois_chiches] et le jus de [citron]. Cuire 10 minutes à découvert, jusqu'à ce que la sauce épaississe un peu. Garnir de [coriandre].
+note: Délicieux avec du couscous, ou simplement avec du pain.
+
+=== souvlaki
+nom: Souvlaki de porc et tzatziki
+origine: Grèce
+repas: souper
+niveau: moyen
+temps: 25 + 15 + 30
+portions: 4
+tags: restes
+desc: Porc mariné au citron et à l'origan, sauce au yogourt et au concombre.
+- porc_filet 700 | {2} filet~ de porc (700 g en tout)
+- citron 1 | {1} citron~
+- origan 3 | {1} c. à soupe d'origan séché
+- ail 15 | {3} gousse~ d'ail
+- olive 45 | {3} c. à soupe d'huile d'olive
+- concombre 0.5 | {½} concombre~ anglais
+- yogourt 300 | {1¼} tasse~ (300 g) de yogourt nature
+- tortillas 490 | {8} petite~ tortilla~ de blé, en guise de pitas
+- tomate 300 | {2} tomate~
+- oignon 75 | {½} oignon~
+1. Couper [porc_filet] en cubes de 3 cm. Mélanger avec le jus de [citron], [origan], [ail:⅔] haché, [olive] et ½ c. à thé de sel. Réfrigérer au moins 30 minutes.
+2. Tzatziki : râper [concombre], le mettre dans un linge et presser pour retirer l'eau. Mélanger avec [yogourt], [ail:⅓] râpé et une pincée de sel.
+3. Chauffer une grande poêle ou une poêle striée à feu vif. Cuire le porc 10 à 12 minutes en le tournant, jusqu'à ce qu'il soit doré et légèrement rosé au centre (63 °C).
+4. Réchauffer [tortillas]. Garnir de porc, de [tomate] en dés, de [oignon] émincé et de tzatziki.
+
+=== kafta
+nom: Kafta (brochettes de bœuf haché libanaises)
+origine: Liban
+repas: souper
+niveau: facile
+temps: 20 + 12
+portions: 4
+tags: congel
+desc: Bœuf haché aux herbes et aux épices, servi avec du riz et une sauce au yogourt.
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- oignon 75 | {½} oignon~
+- persil 0.5 | {½} botte~ de persil
+- boeuf_hache 600 | {600} g de bœuf haché mi-maigre
+- cumin 2 | {1} c. à thé de cumin moulu
+- paprika 3 | {1} c. à thé de paprika
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- sel 4 | {¾} c. à thé de sel
+- canola 15 | {1} c. à soupe d'huile de canola
+- yogourt 250 | {1} tasse~ (250 g) de yogourt nature
+- citron 0.5 | {½} citron~
+- tomate 300 | {2} tomate~
+1. Cuire [basmati] selon le sac.
+2. Râper [oignon] et hacher très finement [persil]. Dans un bol, mélanger avec [boeuf_hache], [cumin], [paprika], [cannelle] et [sel].
+3. Diviser en 8 portions et façonner des boudins de 12 cm, autour de brochettes si on en a.
+4. Dans une grande poêle, chauffer [canola] à feu moyen-vif. Cuire les kaftas 10 à 12 minutes en les tournant, jusqu'à ce qu'elles soient dorées et cuites (71 °C).
+5. Sauce : mélanger [yogourt], le jus de [citron] et une pincée de sel. Servir avec le riz et [tomate] en quartiers.
+
+=== bolo_lentilles
+nom: Spaghetti bolognaise aux lentilles
+origine: Italie
+repas: souper
+niveau: facile
+temps: 15 + 35
+portions: 6
+tags: restes, congel
+desc: Une sauce végétalienne qui ressemble à la bolognaise, pour presque rien.
+- oignon 150 | {1} oignon~ moyen~
+- carotte 80 | {1} carotte~
+- celeri 0.1 | {1} branche~ de céleri
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- lentilles 200 | {1} tasse~ (200 g) de lentilles sèches
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- sauce_tomate 680 | {1} boîte~ (680 ml) de sauce tomate
+- origan 2 | {2} c. à thé d'origan séché
+- spaghetti 675 | {1½} paquet~ (675 g) de spaghettis
+1. Hacher finement [oignon], [carotte], [celeri] et [ail]. Rincer [lentilles].
+2. Dans une grande casserole, chauffer [olive] à feu moyen. Cuire les légumes 8 minutes, jusqu'à ce qu'ils soient tendres.
+3. Ajouter les lentilles, [tomates_des], [sauce_tomate], [origan] et 2 tasses (500 ml) d'eau. Porter à ébullition.
+4. Couvrir à demi et mijoter 30 minutes à feu doux, en remuant de temps en temps, jusqu'à ce que les lentilles soient tendres. Ajouter de l'eau si la sauce épaissit trop. Saler et poivrer.
+5. Pendant les 10 dernières minutes, cuire [spaghetti] selon le sac et servir avec la sauce.

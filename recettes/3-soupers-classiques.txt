@@ -1,0 +1,758 @@
+# Soupers : classiques d'ici et d'Europe
+
+=== steak_riz
+nom: Steak, riz et légumes sautés
+origine: Simple
+repas: souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+desc: L'assiette simple et complète : une viande, un féculent et des légumes.
+- steak 600 | {4} petit~ bifteck~ de surlonge (600 g)
+- riz 300 | {1½} tasse~ (300 g) de riz
+- brocoli 1 | {1} couronne~ de brocoli
+- carotte 160 | {2} carotte~
+- poivron 180 | {1} poivron~
+- ail 5 | {1} gousse~ d'ail
+- sel 2 | {¼} c. à thé de sel
+- poivre 1 | poivre, au goût
+- canola 15 | {1} c. à soupe d'huile de canola
+- beurre 15 | {1} c. à soupe de beurre
+- soya 15 | {1} c. à soupe de sauce soya
+1. Sortir [steak] du réfrigérateur 15 minutes avant la cuisson : il cuira plus également.
+2. Cuire [riz] selon le sac.
+3. Couper [brocoli] en petits bouquets, [carotte] en rondelles minces et [poivron] en lanières. Hacher [ail].
+4. Éponger les biftecks avec un papier essuie-tout. Assaisonner de [sel] et [poivre].
+5. Dans une grande poêle, chauffer [canola] à feu vif jusqu'à ce que l'huile ondule. Saisir les biftecks 3 à 4 minutes de chaque côté pour une cuisson mi-saignante (57 °C), 5 minutes pour à point (63 °C). Les déposer sur une planche et laisser reposer 5 minutes : le jus reste dans la viande.
+6. Dans la même poêle à feu moyen-vif, ajouter [beurre], les carottes et le brocoli avec 2 c. à soupe d'eau. Couvrir 3 minutes. Ajouter le poivron et l'ail, puis sauter 2 minutes à découvert. Ajouter [soya].
+7. Trancher les biftecks contre le grain et servir avec le riz et les légumes.
+
+=== poulet_roti
+nom: Poulet rôti, pommes de terre et carottes
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 80 + 10
+portions: 4
+equip: four
+tags: restes, congel
+desc: Un poulet entier pour le souper, et les restes pour les lunchs.
+- pdt 800 | {4} pomme~ de terre moyenne~
+- carotte 400 | {5} carotte~
+- oignon 150 | {1} oignon~ moyen~
+- poulet_entier 1700 | {1} poulet~ entier~ (environ 1,7 kg)
+- beurre 30 | {2} c. à soupe de beurre
+- ail 10 | {2} gousse~ d'ail
+- thym 2 | {1} c. à thé de thym séché
+- paprika 3 | {1} c. à thé de paprika
+- sel 4 | {¾} c. à thé de sel
+- poivre 1 | poivre, au goût
+1. Placer la grille au bas du four et préchauffer à 200 °C (400 °F).
+2. Couper [pdt] en quartiers, [carotte] en tronçons de 5 cm et [oignon] en quartiers. Les étaler dans une rôtissoire ou un grand plat, saler légèrement.
+3. Éponger [poulet_entier] avec du papier essuie-tout, dedans et dehors. Le déposer sur les légumes, poitrine vers le haut.
+4. Faire fondre [beurre] et y ajouter [ail] râpé, [thym] et [paprika]. Badigeonner tout le poulet. Assaisonner de [sel] et [poivre].
+5. Rôtir 1 h 15 à 1 h 20. Le poulet est cuit quand le jus de la cuisse est clair et qu'un thermomètre dans la cuisse indique 82 °C (180 °F). Remuer les légumes à mi-cuisson.
+6. Laisser reposer 10 minutes sous un papier d'aluminium avant de découper.
+
+=== saumon_four
+nom: Saumon au four, riz et brocoli
+origine: Simple
+repas: souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+equip: four
+desc: Un souper de semaine rapide et santé.
+- riz 250 | {1¼} tasse~ (250 g) de riz
+- saumon 600 | {4} filet~ de saumon (600 g)
+- beurre 30 | {2} c. à soupe de beurre
+- ail 5 | {1} gousse~ d'ail
+- citron 1 | {1} citron~
+- sel 2 | {¼} c. à thé de sel
+- poivre 1 | poivre, au goût
+- brocoli 1 | {1} couronne~ de brocoli
+1. Placer la grille au centre du four et préchauffer à 200 °C (400 °F). Cuire [riz] selon le sac.
+2. Déposer [saumon] sur une plaque tapissée de papier parchemin, peau dessous.
+3. Faire fondre [beurre] avec [ail] râpé et le zeste de [citron]. Badigeonner le saumon. Assaisonner de [sel] et [poivre].
+4. Cuire 12 à 15 minutes, jusqu'à ce que la chair se défasse en flocons à la fourchette.
+5. Pendant ce temps, couper [brocoli] en bouquets et le cuire à la vapeur 4 minutes.
+6. Servir avec le riz et le citron coupé en quartiers.
+
+=== cotelettes_puree
+nom: Côtelettes de porc, purée et maïs
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 25
+portions: 4
+desc: Le souper de famille classique.
+- pdt 800 | {4} pomme~ de terre moyenne~
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- beurre 30 | {2} c. à soupe de beurre
+- porc_cotelette 700 | {4} côtelette~ de porc (700 g)
+- paprika 2 | {½} c. à thé de paprika
+- sel 3 | {½} c. à thé de sel
+- poivre 1 | poivre, au goût
+- mais_surg 400 | {2½} tasse~ (400 g) de maïs surgelé
+1. Peler [pdt], les couper en gros cubes et les mettre dans une casserole d'eau froide salée. Porter à ébullition et cuire 15 à 18 minutes, jusqu'à ce qu'un couteau les traverse sans résistance.
+2. Égoutter, puis écraser au pilon avec [lait2] chaud et [beurre:½]. Saler.
+3. Pendant la cuisson des pommes de terre, éponger [porc_cotelette] et les assaisonner de [paprika], [sel] et [poivre].
+4. Dans une grande poêle, faire fondre [beurre:½] à feu moyen-vif. Cuire les côtelettes 4 à 5 minutes de chaque côté, jusqu'à ce qu'elles soient dorées et que l'intérieur soit légèrement rosé (63 °C). Laisser reposer 3 minutes.
+5. Chauffer [mais_surg] au micro-ondes 3 minutes ou dans une casserole avec un peu d'eau. Servir le tout.
+
+=== pates_thon
+nom: Spaghetti au thon et aux tomates
+origine: Italie
+repas: souper, diner
+niveau: facile
+temps: 5 + 15
+portions: 4
+tags: restes
+desc: Un souper de garde-manger prêt en 20 minutes.
+- spaghetti 450 | {1} paquet~ (450 g) de spaghettis
+- ail 10 | {2} gousse~ d'ail
+- olive 30 | {2} c. à soupe d'huile d'olive
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- origan 1 | {1} c. à thé d'origan séché
+- thon 340 | {2} boîte~ (170 g) de thon, égoutté
+- parmesan 40 | {½} tasse~ (40 g) de parmesan râpé
+1. Porter une grande casserole d'eau salée à ébullition et cuire [spaghetti] selon le sac.
+2. Pendant ce temps, hacher [ail]. Dans une grande poêle, chauffer [olive] à feu moyen et cuire l'ail 1 minute sans le laisser brunir.
+3. Ajouter [tomates_des] et [origan]. Mijoter 10 minutes à feu moyen, jusqu'à ce que la sauce épaississe.
+4. Ajouter [thon] en morceaux et réchauffer 2 minutes. Saler et poivrer.
+5. Égoutter les pâtes, les mélanger avec la sauce et servir avec [parmesan].
+
+=== saucisses_plaque
+nom: Saucisses, poivrons et pommes de terre sur plaque
+origine: Italie
+repas: souper
+niveau: facile
+temps: 10 + 35
+portions: 4
+equip: four
+tags: restes
+desc: Tout cuit ensemble au four : peu de vaisselle.
+- pdt 600 | {3} pomme~ de terre moyenne~
+- poivron 360 | {2} poivron~
+- oignon 300 | {2} oignon~
+- olive 30 | {2} c. à soupe d'huile d'olive
+- origan 1 | {1} c. à thé d'origan séché
+- sel 2 | {¼} c. à thé de sel
+- saucisse 600 | {6} saucisse~ italienne~ (600 g)
+1. Placer la grille au centre du four et préchauffer à 220 °C (425 °F).
+2. Couper [pdt] en cubes de 2 cm, [poivron] en lanières larges et [oignon] en quartiers.
+3. Sur une grande plaque, mélanger les légumes avec [olive], [origan] et [sel]. Les étaler en une seule couche.
+4. Piquer [saucisse] 3 ou 4 fois à la fourchette et les déposer sur les légumes.
+5. Cuire 30 à 35 minutes en retournant les saucisses et en remuant les légumes à mi-cuisson. Les saucisses sont cuites quand l'intérieur n'est plus rosé (71 °C).
+
+=== hamburger_steak
+nom: Hamburger steak, sauce à l'oignon et purée
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 25
+portions: 4
+tags: restes, congel
+desc: Le réconfort à la québécoise, avec une sauce brune maison.
+- pdt 800 | {4} pomme~ de terre moyenne~
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- beurre 30 | {2} c. à soupe de beurre
+- boeuf_hache 600 | {600} g de bœuf haché mi-maigre
+- chapelure 30 | {⅓} tasse~ (30 g) de chapelure
+- oeufs 1 | {1} œuf~
+- sel 3 | {½} c. à thé de sel
+- poivre 1 | poivre, au goût
+- oignon 300 | {2} oignon~ moyen~
+- bouillon_boeuf 500 | {2} tasse~ (500 ml) de bouillon de bœuf
+- fecule 16 | {2} c. à soupe de fécule de maïs
+- pois_surg 300 | {2} tasse~ (300 g) de petits pois surgelés
+1. Peler [pdt], les couper en cubes et les cuire 15 à 18 minutes dans l'eau salée. Égoutter et écraser avec [lait2] et [beurre]. Garder au chaud.
+2. Dans un bol, mélanger avec les mains [boeuf_hache], [chapelure], [oeufs], [sel] et [poivre], sans trop pétrir. Façonner 4 galettes ovales de 2 cm d'épaisseur.
+3. Dans une grande poêle à feu moyen-vif, dorer les galettes 4 minutes de chaque côté. Les réserver dans une assiette.
+4. Émincer [oignon]. Dans la même poêle, à feu moyen, cuire les oignons 8 minutes dans le gras de cuisson, jusqu'à ce qu'ils soient tendres et dorés.
+5. Ajouter [bouillon_boeuf]. Délayer [fecule] dans 3 c. à soupe d'eau froide, verser dans la poêle et remuer jusqu'à ce que la sauce épaississe, environ 1 minute.
+6. Remettre les galettes dans la sauce, couvrir et mijoter 5 minutes à feu doux (71 °C à l'intérieur).
+7. Cuire [pois_surg] 3 minutes au micro-ondes. Servir avec la purée.
+
+=== poulet_grec
+nom: Poulet au citron et à l'origan, pommes de terre grecques
+origine: Grèce
+repas: souper
+niveau: facile
+temps: 15 + 45
+portions: 4
+equip: four
+tags: restes
+desc: Les pommes de terre cuisent dans le jus citronné du poulet.
+- citron 2 | {2} citron~
+- ail 15 | {3} gousse~ d'ail
+- origan 3 | {1} c. à soupe d'origan séché
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- sel 4 | {¾} c. à thé de sel
+- pdt 800 | {4} pomme~ de terre moyenne~
+- poulet_cuisse 1000 | {8} haut~ de cuisse de poulet avec os (1 kg)
+- bouillon_poulet 250 | {1} tasse~ (250 ml) de bouillon de poulet
+1. Placer la grille au centre du four et préchauffer à 200 °C (400 °F).
+2. Dans un grand bol, mélanger le jus et le zeste de [citron], [ail] haché, [origan], [olive] et [sel].
+3. Peler [pdt] et les couper en quartiers sur la longueur. Les ajouter dans le bol avec [poulet_cuisse] et bien enrober.
+4. Étaler les pommes de terre dans un grand plat de 23 x 33 cm. Déposer le poulet par-dessus, peau vers le haut. Verser [bouillon_poulet] et le reste de la marinade.
+5. Cuire 45 minutes, jusqu'à ce que la peau soit dorée, que les pommes de terre soient tendres et que le poulet atteigne 74 °C. Arroser avec le jus du plat avant de servir.
+
+=== carbonara
+nom: Spaghetti carbonara
+origine: Italie
+repas: souper
+niveau: moyen
+temps: 10 + 15
+portions: 4
+desc: La vraie, sans crème : œufs, fromage, bacon et poivre.
+- spaghetti 450 | {1} paquet~ (450 g) de spaghettis
+- sel 3 | {1} c. à soupe de sel, pour l'eau
+- bacon 250 | {250} g de bacon
+- oeufs 4 | {4} œuf~
+- parmesan 75 | {¾} tasse~ (75 g) de parmesan râpé
+- poivre 2 | {1} c. à thé de poivre noir moulu
+1. Porter une grande casserole d'eau à ébullition avec [sel]. Cuire [spaghetti] selon le sac. Avant d'égoutter, garder 1 tasse (250 ml) d'eau de cuisson.
+2. Pendant ce temps, couper [bacon] en lanières de 1 cm. Le cuire à sec dans une grande poêle à feu moyen 6 à 8 minutes, jusqu'à ce qu'il soit doré. Retirer la poêle du feu sans jeter le gras.
+3. Dans un bol, battre [oeufs] avec [parmesan] et [poivre].
+4. Ajouter les pâtes égouttées dans la poêle du bacon, hors du feu, et mélanger pour les enrober de gras.
+5. Attendre 1 minute, puis verser les œufs en mélangeant vivement avec des pinces. Ajouter l'eau de cuisson 2 c. à soupe à la fois jusqu'à obtenir une sauce crémeuse. Ne pas remettre sur le feu : les œufs deviendraient grumeleux.
+
+=== pate_chinois
+nom: Pâté chinois
+origine: Québec
+repas: souper
+niveau: moyen
+temps: 25 + 30
+portions: 6
+equip: four
+tags: restes, congel
+desc: Steak, blé d'Inde, patates : le grand classique québécois.
+- pdt 1000 | {5} pomme~ de terre moyenne~
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- beurre 45 | {3} c. à soupe de beurre
+- oignon 150 | {1} oignon~ moyen~
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- sel 4 | {¾} c. à thé de sel
+- poivre 1 | poivre, au goût
+- mais_surg 400 | {2½} tasse~ (400 g) de maïs surgelé
+- paprika 1 | {1} pincée~ de paprika
+1. Peler [pdt], les couper en cubes et les cuire 15 à 18 minutes dans l'eau salée. Égoutter et écraser avec [lait2] et [beurre]. Saler.
+2. Placer la grille au centre du four et préchauffer à 190 °C (375 °F).
+3. Hacher [oignon]. Dans une grande poêle à feu moyen-vif, cuire [boeuf_hache] et l'oignon 8 minutes en défaisant la viande, jusqu'à ce qu'elle ne soit plus rosée. Retirer l'excès de gras. Assaisonner de [sel] et [poivre].
+4. Dans un plat de 20 x 30 cm, étaler le bœuf, puis [mais_surg], puis la purée. Lisser avec une fourchette et saupoudrer de [paprika].
+5. Cuire 30 minutes. Allumer le gril les 3 dernières minutes pour dorer le dessus.
+note: Pour la version d'origine, remplacer la moitié du maïs par une boîte de maïs en crème.
+
+=== tourtiere
+nom: Tourtière québécoise
+origine: Québec
+repas: souper
+niveau: complexe
+temps: 45 + 60 + 60
+portions: 8
+equip: four
+tags: restes, congel
+desc: Pâte maison et garniture porc-bœuf épicée : la recette des Fêtes.
+- farine 420 | {3} tasse~ (420 g) de farine tout usage
+- sel 5 | {1} c. à thé de sel
+- beurre 250 | {1} tasse~ (250 g) de beurre très froid
+- oignon 150 | {1} oignon~ moyen~
+- pdt 200 | {1} pomme~ de terre moyenne~
+- porc_hache 450 | {450} g de porc haché
+- boeuf_hache 450 | {450} g de bœuf haché
+- bouillon_boeuf 250 | {1} tasse~ (250 ml) de bouillon de bœuf
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- thym 1 | {½} c. à thé de thym séché
+- oeufs 1 | {1} œuf~
+1. Pâte : dans un grand bol, mélanger [farine] et [sel:½]. Ajouter [beurre] coupé en cubes de 1 cm. Avec le bout des doigts ou un coupe-pâte, travailler jusqu'à obtenir des morceaux de la taille de petits pois.
+2. Ajouter 8 à 10 c. à soupe d'eau glacée, une à la fois, en mélangeant à la fourchette, juste assez pour que la pâte se tienne quand on la presse. Former 2 disques, les envelopper et réfrigérer 1 heure.
+3. Garniture : hacher finement [oignon] et râper [pdt]. Dans une grande casserole à feu moyen, mettre [porc_hache], [boeuf_hache], l'oignon, la pomme de terre, [bouillon_boeuf], [cannelle], [thym] et [sel:½].
+4. Cuire 30 minutes à feu doux en défaisant la viande, jusqu'à ce que le liquide soit presque évaporé. Laisser tiédir 20 minutes.
+5. Placer la grille au bas du four et préchauffer à 200 °C (400 °F). Sur un plan fariné, abaisser un disque en cercle de 30 cm et en foncer une assiette à tarte de 23 cm. Ajouter la garniture.
+6. Abaisser le deuxième disque, couvrir et sceller les bords en les pinçant. Faire une incision au centre. Badigeonner de [oeufs] battu.
+7. Cuire 15 minutes, puis baisser à 180 °C (350 °F) et cuire 35 à 45 minutes, jusqu'à ce que la croûte soit bien dorée.
+
+=== lasagne
+nom: Lasagne à la viande et béchamel
+origine: Italie
+repas: souper
+niveau: complexe
+temps: 40 + 60 + 15
+portions: 8
+equip: four
+tags: restes, congel
+desc: Sauce à la viande mijotée, béchamel maison et fromage gratiné.
+- oignon 150 | {1} oignon~ moyen~
+- ail 10 | {2} gousse~ d'ail
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- sauce_tomate 680 | {1} boîte~ (680 ml) de sauce tomate
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- origan 2 | {2} c. à thé d'origan séché
+- beurre 45 | {3} c. à soupe de beurre
+- farine 45 | {⅓} tasse~ (45 g) de farine tout usage
+- lait2 750 | {3} tasse~ (750 ml) de lait
+- lasagne 450 | {12} pâte~ à lasagne
+- mozza 300 | {3} tasse~ (300 g) de mozzarella râpée
+- parmesan 50 | {½} tasse~ (50 g) de parmesan râpé
+1. Sauce : hacher [oignon] et [ail]. Dans une grande casserole à feu moyen-vif, cuire [boeuf_hache] avec l'oignon 8 minutes en défaisant la viande. Ajouter l'ail et cuire 1 minute.
+2. Ajouter [sauce_tomate], [tomates_des] et [origan]. Mijoter 30 minutes à feu doux, à demi couvert. Saler et poivrer.
+3. Béchamel : dans une autre casserole, faire fondre [beurre] à feu moyen. Ajouter [farine] et cuire 1 minute en fouettant. Verser [lait2] petit à petit en fouettant sans arrêt et cuire 5 à 6 minutes, jusqu'à ce que la sauce nappe une cuillère. Saler.
+4. Cuire [lasagne] dans une grande casserole d'eau salée 2 minutes de moins que le temps indiqué. Les étaler sur un linge propre.
+5. Placer la grille au centre du four et préchauffer à 180 °C (350 °F). Dans un plat de 23 x 33 cm, étaler 1 tasse de sauce à la viande. Monter 3 étages : pâtes, sauce à la viande, béchamel, puis le tiers de [mozza]. Terminer par la mozzarella et [parmesan].
+6. Couvrir de papier d'aluminium et cuire 30 minutes. Retirer le papier et cuire encore 15 minutes, jusqu'à ce que le dessus soit doré.
+7. Laisser reposer 15 minutes avant de couper : les étages se tiendront.
+
+=== pizza
+nom: Pizza maison aux légumes
+origine: Italie
+repas: souper
+niveau: moyen
+temps: 30 + 15 + 60
+portions: 4
+equip: four
+tags: restes, congel
+desc: Pâte maison avec 1 heure de levée : beaucoup moins chère qu'une pizza commandée.
+- farine 450 | {3¼} tasse~ (450 g) de farine tout usage
+- levure 8 | {1} sachet~ (8 g) de levure instantanée
+- sucre 5 | {1} c. à thé de sucre
+- sel 6 | {1} c. à thé de sel
+- olive 30 | {2} c. à soupe d'huile d'olive
+- sauce_tomate 250 | {1} tasse~ (250 ml) de sauce tomate
+- origan 1 | {1} c. à thé d'origan séché
+- poivron 180 | {1} poivron~
+- champignon 150 | {2} tasse~ (150 g) de champignons
+- mozza 300 | {3} tasse~ (300 g) de mozzarella râpée
+1. Dans un grand bol, mélanger [farine], [levure], [sucre] et [sel]. Ajouter 1¼ tasse (310 ml) d'eau tiède, comme pour un biberon, et [olive].
+2. Mélanger à la cuillère, puis pétrir sur un plan fariné 8 minutes, jusqu'à ce que la pâte soit lisse et élastique : elle doit reprendre sa forme quand on la presse du doigt.
+3. Remettre dans le bol huilé, couvrir d'un linge et laisser lever 1 heure dans un endroit tiède, jusqu'à ce que la pâte double de volume.
+4. Placer la grille au bas du four et préchauffer à 240 °C (475 °F). Diviser la pâte en 2 et abaisser chaque moitié en cercle de 30 cm sur une plaque huilée.
+5. Étaler [sauce_tomate] en laissant 2 cm de bordure. Saupoudrer de [origan]. Ajouter [poivron] en lanières, [champignon] tranchés et [mozza].
+6. Cuire une pizza à la fois 12 à 15 minutes, jusqu'à ce que la croûte soit dorée dessous et que le fromage fasse des bulles.
+
+=== spag_viande
+nom: Spaghetti sauce à la viande
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 45
+portions: 6
+tags: restes, congel
+desc: Le « spag » québécois : une grosse sauce qui se congèle pour les soirs pressés.
+- oignon 150 | {1} oignon~ moyen~
+- carotte 80 | {1} carotte~
+- celeri 0.1 | {1} branche~ de céleri
+- ail 10 | {2} gousse~ d'ail
+- canola 15 | {1} c. à soupe d'huile de canola
+- boeuf_hache 700 | {700} g de bœuf haché mi-maigre
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- sauce_tomate 680 | {1} boîte~ (680 ml) de sauce tomate
+- origan 2 | {2} c. à thé d'origan séché
+- sucre 5 | {1} c. à thé de sucre
+- sel 3 | {½} c. à thé de sel
+- spaghetti 675 | {1½} paquet~ (675 g) de spaghettis
+- parmesan 50 | {½} tasse~ (50 g) de parmesan râpé
+1. Hacher finement [oignon], [carotte], [celeri] et [ail]. Plus les légumes sont fins, plus ils se fondent dans la sauce.
+2. Dans une grande casserole, chauffer [canola] à feu moyen-vif. Cuire [boeuf_hache] 8 minutes en le défaisant, jusqu'à ce qu'il ne soit plus rosé. Retirer l'excès de gras.
+3. Ajouter les légumes et cuire 5 minutes en remuant.
+4. Ajouter [tomates_des], [sauce_tomate], [origan], [sucre] et [sel]. Porter à ébullition, puis mijoter à feu doux 30 minutes, à demi couvert, en remuant de temps en temps.
+5. Pendant les 10 dernières minutes, cuire [spaghetti] dans une grande casserole d'eau salée selon le sac.
+6. Servir la sauce sur les pâtes avec [parmesan].
+note: La sauce se congèle 3 mois en portions. Elle est encore meilleure le lendemain.
+
+=== macaroni_viande
+nom: Macaroni à la viande
+origine: Québec
+repas: souper, diner
+niveau: facile
+temps: 10 + 25
+portions: 6
+tags: restes, congel
+desc: Le macaroni chinois de la cafétéria, en version maison.
+- macaroni 450 | {1} sac~ (450 g) de macaronis
+- oignon 150 | {1} oignon~ moyen~
+- celeri 0.2 | {2} branche~ de céleri
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- sauce_tomate 340 | {½} boîte (680 ml) de sauce tomate
+- origan 1 | {1} c. à thé d'origan séché
+- cheddar 150 | {1½} tasse~ (150 g) de cheddar râpé
+1. Cuire [macaroni] dans une grande casserole d'eau salée 1 minute de moins que le temps indiqué. Égoutter.
+2. Pendant ce temps, hacher [oignon] et couper [celeri] en petits dés.
+3. Dans une grande poêle profonde à feu moyen-vif, cuire [boeuf_hache] avec l'oignon et le céleri 8 minutes en défaisant la viande.
+4. Ajouter [tomates_des], [sauce_tomate] et [origan]. Mijoter 10 minutes. Saler et poivrer.
+5. Ajouter les pâtes, mélanger et parsemer de [cheddar]. Couvrir 2 minutes pour faire fondre le fromage.
+
+=== pain_viande
+nom: Pain de viande glacé et pommes de terre au four
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 60 + 10
+portions: 6
+equip: four
+tags: restes, congel
+desc: Un classique économique, encore meilleur en sandwich le lendemain.
+- oignon 150 | {1} oignon~ moyen~
+- boeuf_hache 900 | {900} g de bœuf haché mi-maigre
+- avoine 80 | {¾} tasse~ (80 g) de flocons d'avoine
+- oeufs 2 | {2} œuf~
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- sel 5 | {1} c. à thé de sel
+- ketchup 125 | {½} tasse~ (125 ml) de ketchup
+- cassonade 25 | {2} c. à soupe de cassonade
+- moutarde 10 | {2} c. à thé de moutarde
+- pdt 1000 | {5} pomme~ de terre moyenne~
+- canola 30 | {2} c. à soupe d'huile de canola
+1. Placer la grille au centre du four et préchauffer à 180 °C (350 °F).
+2. Hacher très finement [oignon]. Dans un grand bol, mélanger avec les mains [boeuf_hache], l'oignon, [avoine], [oeufs], [lait2], [sel] et la moitié de [ketchup], sans trop pétrir.
+3. Presser le mélange dans un moule à pain de 23 x 13 cm, ou façonner un pain sur une plaque.
+4. Glaçage : mélanger le reste du ketchup, [cassonade] et [moutarde]. Étaler sur le pain de viande.
+5. Couper [pdt] en quartiers, les mélanger avec [canola] et une pincée de sel, puis les étaler sur une plaque.
+6. Cuire le pain de viande et les pommes de terre ensemble 1 heure, jusqu'à ce que le centre du pain atteigne 71 °C. Retourner les pommes de terre à mi-cuisson.
+7. Laisser reposer le pain 10 minutes avant de le trancher.
+
+=== saumon_erable
+nom: Saumon glacé à l'érable et légumes rôtis
+origine: Québec
+repas: souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+equip: four
+desc: Sucré-salé, prêt en 30 minutes sur une seule plaque.
+- patatedouce 600 | {2} patate~ douce~ moyenne~
+- olive 30 | {2} c. à soupe d'huile d'olive
+- brocoli 1 | {1} couronne~ de brocoli
+- saumon 600 | {4} filet~ de saumon (600 g)
+- erable 60 | {¼} tasse~ (60 ml) de sirop d'érable
+- soya 30 | {2} c. à soupe de sauce soya
+- ail 5 | {1} gousse~ d'ail
+- moutarde 5 | {1} c. à thé de moutarde
+1. Placer la grille au centre du four et préchauffer à 220 °C (425 °F).
+2. Peler [patatedouce] et les couper en cubes de 2 cm. Sur une grande plaque, les mélanger avec [olive:½] et une pincée de sel. Cuire 10 minutes.
+3. Pendant ce temps, couper [brocoli] en bouquets et le mélanger avec [olive:½]. Glaçage : mélanger [erable], [soya], [ail] râpé et [moutarde].
+4. Pousser les patates sur les côtés, ajouter le brocoli et déposer [saumon] au centre. Badigeonner le saumon de la moitié du glaçage.
+5. Cuire 12 minutes, jusqu'à ce que le saumon se défasse à la fourchette. Napper du reste du glaçage avant de servir.
+
+=== porc_erable_moutarde
+nom: Filet de porc érable et moutarde, pommes de terre et carottes
+origine: Québec
+repas: souper
+niveau: facile
+temps: 15 + 30 + 5
+portions: 4
+equip: four
+tags: restes
+desc: Un filet tendre et juteux, avec une sauce sucrée-moutardée.
+- pdt 600 | {6} petite~ pomme~ de terre
+- carotte 320 | {4} carotte~
+- canola 30 | {2} c. à soupe d'huile de canola
+- sel 3 | {½} c. à thé de sel
+- porc_filet 700 | {2} filet~ de porc (700 g en tout)
+- erable 60 | {¼} tasse~ (60 ml) de sirop d'érable
+- moutarde 30 | {2} c. à soupe de moutarde
+- ail 5 | {1} gousse~ d'ail
+1. Placer la grille au centre du four et préchauffer à 200 °C (400 °F).
+2. Couper [pdt] en deux et [carotte] en bâtonnets. Sur une plaque, les mélanger avec [canola:½] et [sel:½]. Cuire 10 minutes.
+3. Pendant ce temps, éponger [porc_filet] et l'assaisonner de [sel:½]. Dans une poêle, chauffer [canola:½] à feu vif et dorer les filets 1 minute de chaque côté.
+4. Mélanger [erable], [moutarde] et [ail] râpé. Badigeonner les filets.
+5. Déposer les filets sur la plaque, au milieu des légumes. Cuire 18 à 20 minutes, jusqu'à ce que le centre atteigne 63 °C : la viande sera juteuse et légèrement rosée.
+6. Laisser reposer 5 minutes, puis trancher en médaillons de 2 cm.
+
+=== poulet_creme_champignons
+nom: Poulet à la crème et aux champignons
+origine: France
+repas: souper
+niveau: facile
+temps: 10 + 25
+portions: 4
+tags: restes
+desc: Une sauce crémeuse au thym, à servir sur du riz ou des pâtes.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- poulet_poitrine 600 | {3} poitrine~ de poulet désossée~
+- sel 2 | {¼} c. à thé de sel
+- beurre 30 | {2} c. à soupe de beurre
+- oignon 150 | {1} oignon~ moyen~
+- champignon 250 | {3} tasse~ (250 g) de champignons
+- ail 5 | {1} gousse~ d'ail
+- thym 1 | {½} c. à thé de thym séché
+- bouillon_poulet 250 | {1} tasse~ (250 ml) de bouillon de poulet
+- creme35 125 | {½} tasse~ (125 ml) de crème 35 %
+1. Cuire [riz] selon le sac.
+2. Couper [poulet_poitrine] en lanières de 2 cm et assaisonner de [sel].
+3. Dans une grande poêle, faire fondre [beurre:½] à feu moyen-vif. Dorer le poulet 5 à 6 minutes, jusqu'à ce qu'il soit cuit. Réserver dans une assiette.
+4. Émincer [oignon] et trancher [champignon]. Dans la même poêle, faire fondre [beurre:½] et cuire l'oignon et les champignons 6 minutes, jusqu'à ce que les champignons soient dorés. Ajouter [ail] haché et [thym], puis cuire 30 secondes.
+5. Verser [bouillon_poulet] et gratter le fond avec une cuillère de bois. Laisser réduire de moitié, environ 4 minutes.
+6. Ajouter [creme35] et le poulet. Mijoter 3 minutes, jusqu'à ce que la sauce nappe la cuillère. Poivrer et servir sur le riz.
+
+=== pates_poulet_brocoli
+nom: Pennes crémeuses au poulet et brocoli
+origine: Italie
+repas: souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+tags: restes
+desc: Une sauce au parmesan qui plaît aux enfants.
+- penne 340 | {3} tasse~ (340 g) de pennes
+- brocoli 1 | {1} couronne~ de brocoli
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- olive 15 | {1} c. à soupe d'huile d'olive
+- ail 10 | {2} gousse~ d'ail
+- creme35 250 | {1} tasse~ (250 ml) de crème 35 %
+- parmesan 60 | {⅔} tasse~ (60 g) de parmesan râpé
+1. Porter une grande casserole d'eau salée à ébullition. Cuire [penne] selon le sac. Couper [brocoli] en petits bouquets et les ajouter aux pâtes 3 minutes avant la fin. Égoutter en gardant ½ tasse d'eau de cuisson.
+2. Pendant ce temps, couper [poulet_poitrine] en bouchées. Saler et poivrer.
+3. Dans une grande poêle, chauffer [olive] à feu moyen-vif et cuire le poulet 6 minutes, jusqu'à ce qu'il soit doré et cuit.
+4. Ajouter [ail] haché et cuire 30 secondes. Verser [creme35] et laisser frémir 3 minutes.
+5. Hors du feu, ajouter [parmesan], les pâtes et le brocoli. Mélanger en ajoutant un peu d'eau de cuisson si la sauce est trop épaisse.
+
+=== primavera
+nom: Pâtes primavera aux légumes
+origine: Italie
+repas: souper, diner
+niveau: facile
+temps: 15 + 15
+portions: 4
+tags: restes
+desc: Plein de légumes sautés à l'huile d'olive, prêt en 30 minutes.
+- penne 340 | {3} tasse~ (340 g) de pennes
+- courgette 200 | {1} courgette~
+- poivron 180 | {1} poivron~
+- brocoli 0.5 | {½} couronne~ de brocoli
+- tomate 300 | {2} tomate~
+- ail 10 | {2} gousse~ d'ail
+- olive 45 | {3} c. à soupe d'huile d'olive
+- parmesan 50 | {½} tasse~ (50 g) de parmesan râpé
+1. Cuire [penne] dans une grande casserole d'eau salée selon le sac. Garder ½ tasse d'eau de cuisson avant d'égoutter.
+2. Pendant ce temps, couper [courgette] en demi-rondelles, [poivron] en lanières, [brocoli] en petits bouquets et [tomate] en dés. Hacher [ail].
+3. Dans une grande poêle, chauffer [olive] à feu moyen-vif. Sauter le brocoli et le poivron 4 minutes. Ajouter la courgette et cuire 3 minutes.
+4. Ajouter l'ail et les tomates, puis cuire 2 minutes. Saler et poivrer.
+5. Ajouter les pâtes et l'eau de cuisson, mélanger 1 minute et servir avec [parmesan].
+
+=== crevettes_ail
+nom: Crevettes à l'ail et au paprika, riz au citron
+origine: Espagne
+repas: souper
+niveau: facile
+temps: 10 + 20
+portions: 4
+desc: Gambas al ajillo : cuites en 5 minutes dans l'huile à l'ail.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- citron 1 | {1} citron~
+- crevettes 450 | {450} g de crevettes crues décortiquées, décongelées
+- ail 20 | {4} gousse~ d'ail
+- olive 60 | {¼} tasse~ (60 ml) d'huile d'olive
+- paprika 3 | {1} c. à thé de paprika
+- chili 1 | {1} pincée~ d'assaisonnement au chili
+- persil 0.3 | {¼} botte~ de persil
+- legumes_surg 400 | {2½} tasse~ (400 g) de légumes mélangés surgelés
+1. Cuire [riz] selon le sac. Ajouter le zeste de [citron] et une pincée de sel.
+2. Décongeler [crevettes] sous l'eau froide si nécessaire, puis bien les éponger avec du papier essuie-tout : elles doivent être sèches pour dorer.
+3. Trancher finement [ail]. Dans une grande poêle, chauffer [olive] et l'ail à feu moyen 2 minutes, jusqu'à ce que l'ail commence à dorer.
+4. Ajouter les crevettes, [paprika] et [chili]. Cuire 2 minutes de chaque côté, jusqu'à ce qu'elles soient roses et opaques. Ne pas trop cuire : elles deviennent caoutchouteuses.
+5. Ajouter le jus du citron et [persil] haché.
+6. Cuire [legumes_surg] au micro-ondes 4 minutes. Servir les crevettes et leur huile sur le riz, avec les légumes.
+
+=== pates_crevettes
+nom: Linguine aux crevettes, ail et citron
+origine: Italie
+repas: souper
+niveau: facile
+temps: 10 + 15
+portions: 4
+desc: Un souper de restaurant en 25 minutes.
+- spaghetti 450 | {1} paquet~ (450 g) de spaghettis
+- crevettes 400 | {400} g de crevettes crues décortiquées
+- beurre 30 | {2} c. à soupe de beurre
+- olive 15 | {1} c. à soupe d'huile d'olive
+- ail 15 | {3} gousse~ d'ail
+- citron 1 | {1} citron~
+- epinard 90 | {3} tasse~ (90 g) de bébés épinards
+- parmesan 40 | {½} tasse~ (40 g) de parmesan râpé
+1. Cuire [spaghetti] dans une grande casserole d'eau salée selon le sac. Garder 1 tasse d'eau de cuisson avant d'égoutter.
+2. Éponger [crevettes]. Dans une grande poêle, chauffer [beurre] et [olive] à feu moyen-vif. Cuire les crevettes 2 minutes de chaque côté. Les réserver.
+3. Baisser à feu moyen. Ajouter [ail] haché et cuire 1 minute. Ajouter le zeste et le jus de [citron] et ½ tasse d'eau de cuisson.
+4. Ajouter les pâtes et [epinard]. Mélanger 1 à 2 minutes, jusqu'à ce que les épinards tombent.
+5. Remettre les crevettes, ajouter [parmesan] et mélanger. Ajouter un peu d'eau si c'est sec.
+
+=== poulet_bbq
+nom: Hauts de cuisse sauce barbecue maison et maïs
+origine: États-Unis
+repas: souper
+niveau: facile
+temps: 10 + 40
+portions: 4
+equip: four
+tags: restes
+desc: Une sauce BBQ faite avec ce qu'on a au frigo.
+- ketchup 125 | {½} tasse~ (125 ml) de ketchup
+- cassonade 25 | {2} c. à soupe de cassonade
+- vinaigre 15 | {1} c. à soupe de vinaigre
+- moutarde 10 | {2} c. à thé de moutarde
+- paprika 3 | {1} c. à thé de paprika
+- ail 5 | {1} gousse~ d'ail
+- poulet_cuisse 1000 | {8} haut~ de cuisse de poulet avec os (1 kg)
+- pdt 600 | {3} pomme~ de terre moyenne~
+- canola 15 | {1} c. à soupe d'huile de canola
+- mais_surg 400 | {2½} tasse~ (400 g) de maïs surgelé
+1. Placer la grille au centre du four et préchauffer à 200 °C (400 °F).
+2. Sauce : mélanger [ketchup], [cassonade], [vinaigre], [moutarde], [paprika] et [ail] râpé.
+3. Déposer [poulet_cuisse] dans un plat, peau vers le haut. Saler et cuire 20 minutes.
+4. Pendant ce temps, couper [pdt] en quartiers, les mélanger avec [canola] et une pincée de sel, puis les étaler sur une plaque. Les mettre au four avec le poulet.
+5. Après les 20 minutes, badigeonner le poulet de la moitié de la sauce. Cuire 10 minutes. Badigeonner du reste et cuire encore 10 minutes, jusqu'à ce que la sauce soit collante et le poulet à 74 °C.
+6. Chauffer [mais_surg] et servir le tout.
+
+=== chaudree_mais
+nom: Chaudrée de maïs et pommes de terre au bacon
+origine: Canada
+repas: souper, diner
+niveau: facile
+temps: 15 + 30
+portions: 6
+tags: restes, avance
+desc: La soupe-repas crémeuse des Maritimes.
+- bacon 150 | {6} tranche~ de bacon
+- oignon 150 | {1} oignon~ moyen~
+- celeri 0.2 | {2} branche~ de céleri
+- farine 20 | {3} c. à soupe de farine tout usage
+- bouillon_poulet 750 | {3} tasse~ (750 ml) de bouillon de poulet
+- pdt 600 | {3} pomme~ de terre moyenne~
+- thym 1 | {½} c. à thé de thym séché
+- mais_surg 500 | {3} tasse~ (500 g) de maïs surgelé
+- lait2 500 | {2} tasse~ (500 ml) de lait
+1. Couper [bacon] en morceaux de 1 cm. Dans une grande casserole à feu moyen, le cuire 6 minutes, jusqu'à ce qu'il soit croustillant. Réserver sur du papier essuie-tout en gardant 2 c. à soupe de gras.
+2. Hacher [oignon] et couper [celeri] en dés. Cuire dans le gras 5 minutes.
+3. Saupoudrer de [farine] et remuer 1 minute.
+4. Ajouter [bouillon_poulet] en remuant, puis [pdt] pelées en cubes de 1 cm et [thym]. Mijoter 12 minutes, jusqu'à ce que les pommes de terre soient tendres.
+5. Ajouter [mais_surg] et [lait2]. Chauffer 5 minutes sans faire bouillir. Saler, poivrer et garnir de bacon.
+
+=== colcannon
+nom: Colcannon et saucisses
+origine: Irlande
+repas: souper
+niveau: facile
+temps: 10 + 25
+portions: 4
+desc: Purée de pommes de terre au chou et au beurre, avec saucisses dorées.
+- pdt 1000 | {5} pomme~ de terre moyenne~
+- saucisse 600 | {6} saucisse~ (600 g)
+- chou 300 | {¼} chou~ vert~ (300 g)
+- oignonvert 0.5 | {4} oignon~ vert~
+- beurre 45 | {3} c. à soupe de beurre
+- lait2 180 | {¾} tasse~ (180 ml) de lait
+- sel 3 | {½} c. à thé de sel
+1. Peler [pdt], les couper en cubes et les cuire 15 à 18 minutes dans l'eau salée.
+2. Pendant ce temps, cuire [saucisse] dans une poêle à feu moyen 12 à 15 minutes en les tournant, jusqu'à ce qu'elles soient dorées et cuites (71 °C).
+3. Émincer finement [chou] et [oignonvert]. Dans une autre poêle, faire fondre [beurre:⅓] à feu moyen et cuire le chou 6 minutes, jusqu'à ce qu'il soit tendre.
+4. Égoutter les pommes de terre et les écraser avec [lait2] chaud, [beurre:⅔] et [sel]. Incorporer le chou et l'oignon vert.
+5. Servir la purée avec les saucisses.
+
+=== boulettes_suedoises
+nom: Boulettes suédoises en sauce crémeuse
+origine: Suède
+repas: souper
+niveau: moyen
+temps: 25 + 20
+portions: 4
+tags: restes, congel
+desc: Petites boulettes tendres dans une sauce brune à la crème, sur des nouilles.
+- oignon 75 | {½} oignon~
+- chapelure 30 | {⅓} tasse~ (30 g) de chapelure
+- lait2 60 | {¼} tasse~ (60 ml) de lait
+- boeuf_hache 300 | {300} g de bœuf haché
+- porc_hache 200 | {200} g de porc haché
+- oeufs 1 | {1} œuf~
+- sel 3 | {½} c. à thé de sel
+- beurre 30 | {2} c. à soupe de beurre
+- farine 15 | {2} c. à soupe de farine tout usage
+- bouillon_boeuf 500 | {2} tasse~ (500 ml) de bouillon de bœuf
+- creme35 125 | {½} tasse~ (125 ml) de crème 35 %
+- nouilles_oeufs 340 | {340} g de nouilles aux œufs
+1. Râper [oignon] finement. Dans un grand bol, laisser tremper [chapelure] dans [lait2] 5 minutes.
+2. Ajouter l'oignon, [boeuf_hache], [porc_hache], [oeufs] et [sel]. Mélanger avec les mains. Façonner des boulettes de 3 cm, environ 24.
+3. Dans une grande poêle, faire fondre [beurre:½] à feu moyen. Dorer les boulettes en 2 fois, 8 minutes en les roulant. Les réserver.
+4. Dans la même poêle, ajouter [beurre:½] et [farine]. Cuire 1 minute en fouettant. Verser [bouillon_boeuf] en fouettant et laisser épaissir 2 minutes.
+5. Ajouter [creme35] et les boulettes. Mijoter 8 minutes à feu doux (71 °C au centre).
+6. Pendant ce temps, cuire [nouilles_oeufs] selon le sac. Servir les boulettes et la sauce sur les nouilles.
+
+=== ratatouille
+nom: Ratatouille provençale et riz
+origine: France
+repas: souper, diner
+niveau: facile
+temps: 20 + 40
+portions: 4
+tags: restes, congel, avance
+desc: Légumes mijotés à l'huile d'olive et aux herbes, végétalien.
+- oignon 150 | {1} oignon~ moyen~
+- poivron 360 | {2} poivron~
+- courgette 400 | {2} courgette~
+- ail 10 | {2} gousse~ d'ail
+- olive 45 | {3} c. à soupe d'huile d'olive
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- thym 1 | {1} c. à thé de thym séché
+- origan 1 | {1} c. à thé d'origan séché
+- riz 250 | {1¼} tasse~ (250 g) de riz
+1. Couper [oignon] et [poivron] en morceaux de 2 cm, [courgette] en cubes de 2 cm. Hacher [ail].
+2. Dans une grande casserole, chauffer [olive] à feu moyen. Cuire l'oignon et les poivrons 8 minutes en remuant.
+3. Ajouter les courgettes et l'ail, puis cuire 5 minutes.
+4. Ajouter [tomates_des], [thym] et [origan]. Couvrir à demi et mijoter 25 minutes à feu doux, jusqu'à ce que les légumes soient fondants. Saler et poivrer.
+5. Pendant ce temps, cuire [riz] selon le sac. Servir la ratatouille sur le riz.
+
+=== goulash
+nom: Goulash de bœuf au paprika
+origine: Hongrie
+repas: souper
+niveau: moyen
+temps: 20 + 120
+portions: 6
+tags: restes, congel
+desc: Un ragoût mijoté au paprika, idéal les soirs d'hiver.
+- boeuf_ragout 900 | {900} g de cubes de bœuf à ragoût
+- canola 30 | {2} c. à soupe d'huile de canola
+- oignon 300 | {2} oignon~ moyen~
+- ail 10 | {2} gousse~ d'ail
+- paprika 12 | {2} c. à soupe de paprika
+- cumin 1 | {½} c. à thé de cumin moulu
+- pate_tomate 30 | {2} c. à soupe de pâte de tomates
+- bouillon_boeuf 1000 | {4} tasse~ (1 L) de bouillon de bœuf
+- pdt 600 | {3} pomme~ de terre moyenne~
+- poivron 180 | {1} poivron~
+- cremesure 125 | {½} tasse~ (125 ml) de crème sure
+1. Éponger [boeuf_ragout] et saler. Dans une grande casserole, chauffer [canola] à feu moyen-vif. Dorer la viande en 3 fois, 4 minutes par fournée : trop de viande à la fois la fait bouillir au lieu de dorer. Réserver.
+2. Émincer [oignon]. Baisser à feu moyen et cuire les oignons 8 minutes dans la même casserole.
+3. Ajouter [ail] haché, [paprika], [cumin] et [pate_tomate]. Cuire 1 minute en remuant.
+4. Remettre la viande, verser [bouillon_boeuf] et gratter le fond. Couvrir et mijoter à feu doux 1 h 15.
+5. Ajouter [pdt] et [poivron] coupés en cubes de 2 cm. Cuire encore 30 minutes à découvert, jusqu'à ce que la viande soit tendre.
+6. Servir avec une cuillerée de [cremesure].
+note: Se fait aussi à la mijoteuse : 8 heures à faible intensité, après avoir doré la viande.
+
+=== quiche
+nom: Quiche lorraine
+origine: France
+repas: souper, diner
+niveau: complexe
+temps: 30 + 45 + 30
+portions: 6
+equip: four
+tags: restes, congel
+desc: Pâte brisée maison, bacon et crème : la vraie, se mange chaude ou froide.
+- farine 210 | {1½} tasse~ (210 g) de farine tout usage
+- beurre 115 | {½} tasse~ (115 g) de beurre froid
+- sel 2 | {¼} c. à thé de sel
+- bacon 200 | {8} tranche~ de bacon
+- oeufs 4 | {4} œuf~
+- creme35 250 | {1} tasse~ (250 ml) de crème 35 %
+- lait2 125 | {½} tasse~ (125 ml) de lait
+- cheddar 100 | {1} tasse~ (100 g) de cheddar râpé
+- poivre 1 | {1} pincée~ de poivre
+- romaine 1 | {1} cœur~ de laitue romaine
+1. Pâte : mélanger [farine] et [sel]. Ajouter [beurre] en cubes et travailler du bout des doigts jusqu'à obtenir une texture de chapelure. Ajouter 4 à 5 c. à soupe d'eau glacée, juste assez pour former une boule. Aplatir en disque et réfrigérer 30 minutes.
+2. Placer la grille au bas du four et préchauffer à 190 °C (375 °F). Abaisser la pâte en cercle de 28 cm et foncer une assiette à tarte de 23 cm. Piquer le fond à la fourchette.
+3. Couvrir la pâte de papier parchemin et de haricots secs ou de riz pour la garder à plat. Cuire 12 minutes, retirer le papier et cuire 5 minutes de plus.
+4. Pendant ce temps, couper [bacon] en lanières et le cuire à la poêle 6 minutes. Égoutter.
+5. Dans un bol, fouetter [oeufs], [creme35], [lait2] et [poivre].
+6. Répartir le bacon et [cheddar] dans la croûte, puis verser le mélange. Baisser le four à 180 °C (350 °F) et cuire 30 à 35 minutes, jusqu'à ce que le centre soit à peine tremblotant.
+7. Laisser reposer 10 minutes. Servir avec [romaine] en salade.

@@ -1,0 +1,484 @@
+# Soupers : Asie et Inde
+
+=== tofu_sesame
+nom: Tofu croustillant au sésame et légumes
+origine: Chine
+repas: souper
+niveau: moyen
+temps: 20 + 20
+portions: 4
+tags: restes
+desc: Une version végétalienne, sucrée à l'érable.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- tofu 450 | {1} bloc~ (450 g) de tofu ferme
+- fecule 24 | {3} c. à soupe de fécule de maïs
+- canola 30 | {2} c. à soupe d'huile de canola
+- brocoli 1 | {1} couronne~ de brocoli
+- poivron 180 | {1} poivron~
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- erable 30 | {2} c. à soupe de sirop d'érable
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- ail 5 | {1} gousse~ d'ail
+- sesame 10 | {2} c. à thé d'huile de sésame
+1. Cuire [riz] selon le sac.
+2. Envelopper [tofu] dans un linge propre, poser une assiette et une boîte de conserve dessus et presser 10 minutes pour retirer l'eau. Le couper en cubes de 2 cm et l'enrober de [fecule].
+3. Dans une grande poêle antiadhésive, chauffer [canola] à feu moyen-vif. Dorer le tofu 8 à 10 minutes en le retournant, jusqu'à ce qu'il soit croustillant de tous les côtés. Réserver.
+4. Couper [brocoli] en petits bouquets et [poivron] en lanières. Les sauter 4 minutes dans la poêle avec 2 c. à soupe d'eau.
+5. Mélanger [soya], [erable], [gingembre], [ail] râpé et 3 c. à soupe d'eau. Verser dans la poêle, remettre le tofu et remuer 1 minute pour l'enrober.
+6. Servir sur le riz avec un filet de [sesame].
+
+=== boeuf_brocoli
+nom: Sauté de bœuf au brocoli
+origine: Chine
+repas: souper
+niveau: moyen
+temps: 15 + 15
+portions: 4
+tags: restes
+desc: Le classique du comptoir chinois, fait maison en 30 minutes.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- steak 500 | {500} g de bifteck de surlonge
+- fecule 16 | {2} c. à soupe de fécule de maïs
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- cassonade 25 | {2} c. à soupe de cassonade
+- bouillon_boeuf 125 | {½} tasse~ (125 ml) de bouillon de bœuf
+- canola 30 | {2} c. à soupe d'huile de canola
+- brocoli 2 | {2} couronne~ de brocoli
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- sesame 5 | {1} c. à thé d'huile de sésame
+1. Cuire [riz] selon le sac.
+2. Couper [steak] en tranches très minces, 3 mm, contre le grain. Astuce : 15 minutes au congélateur rendent la viande plus facile à trancher. Enrober de [fecule:½].
+3. Sauce : mélanger [soya], [cassonade], [bouillon_boeuf] et [fecule:½].
+4. Dans une grande poêle ou un wok, chauffer [canola:½] à feu très vif. Saisir le bœuf en 2 fois, 1 à 2 minutes. Réserver.
+5. Ajouter [canola:½], [brocoli] en petits bouquets, [ail] haché et [gingembre]. Sauter 2 minutes, ajouter 3 c. à soupe d'eau, couvrir et cuire 2 minutes.
+6. Remettre le bœuf, verser la sauce et remuer 1 minute, jusqu'à ce qu'elle épaississe. Ajouter [sesame] et servir sur le riz.
+
+=== general_tao
+nom: Poulet général Tao maison
+origine: Chine
+repas: souper
+niveau: complexe
+temps: 25 + 25
+portions: 4
+desc: Poulet croustillant dans une sauce sucrée-piquante, comme au restaurant.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- brocoli 1 | {1} couronne~ de brocoli
+- poulet_poitrine 700 | {3} poitrine~ de poulet désossée~
+- oeufs 1 | {1} œuf~
+- fecule 60 | {½} tasse~ (60 g) de fécule de maïs
+- canola 500 | {2} tasse~ (500 ml) d'huile de canola, pour frire
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- cassonade 60 | {⅓} tasse~ (60 g) de cassonade
+- vinaigre 45 | {3} c. à soupe de vinaigre
+- ketchup 30 | {2} c. à soupe de ketchup
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- chili 2 | {¼} c. à thé d'assaisonnement au chili
+1. Cuire [riz] selon le sac et [brocoli] à la vapeur.
+2. Couper [poulet_poitrine] en cubes de 3 cm. Les enrober de [oeufs] battu, puis de [fecule] en gardant 1 c. à soupe de fécule pour la sauce.
+3. Dans une casserole profonde, chauffer [canola] à 180 °C (350 °F) : un cube de pain doit y dorer en 30 secondes. Ne jamais laisser la casserole sans surveillance.
+4. Frire le poulet en 3 fois, 4 à 5 minutes par fournée, jusqu'à ce qu'il soit doré. Égoutter sur une grille ou du papier essuie-tout.
+5. Sauce : dans une grande poêle, chauffer [soya], [cassonade], [vinaigre], [ketchup], [ail] haché, [gingembre], [chili] et ½ tasse d'eau. Délayer la fécule gardée dans 2 c. à soupe d'eau froide, l'ajouter et cuire 1 minute, jusqu'à ce que la sauce épaississe.
+6. Ajouter le poulet, mélanger pour l'enrober et servir aussitôt avec le riz et le brocoli.
+note: L'huile refroidie peut être filtrée et réutilisée une ou deux fois.
+
+=== porc_aigre_doux
+nom: Porc aigre-doux aux poivrons
+origine: Chine
+repas: souper
+niveau: moyen
+temps: 15 + 20
+portions: 4
+desc: Sauce sucrée-acidulée maison, bien moins sucrée que celle du restaurant.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- porc_filet 500 | {1} gros~ filet~ de porc (500 g)
+- fecule 30 | {¼} tasse~ (30 g) de fécule de maïs
+- canola 30 | {2} c. à soupe d'huile de canola
+- poivron 360 | {2} poivron~
+- oignon 150 | {1} oignon~ moyen~
+- ketchup 60 | {¼} tasse~ (60 ml) de ketchup
+- vinaigre 45 | {3} c. à soupe de vinaigre
+- cassonade 25 | {2} c. à soupe de cassonade
+- soya 15 | {1} c. à soupe de sauce soya
+1. Cuire [riz] selon le sac.
+2. Couper [porc_filet] en cubes de 2 cm. Saler et enrober de [fecule], en gardant 2 c. à thé de fécule pour la sauce.
+3. Dans une grande poêle, chauffer [canola] à feu moyen-vif. Dorer le porc 6 à 7 minutes, jusqu'à ce qu'il soit croustillant et cuit. Réserver.
+4. Couper [poivron] et [oignon] en morceaux de 3 cm. Les sauter 4 minutes dans la poêle : ils doivent rester croquants.
+5. Sauce : mélanger [ketchup], [vinaigre], [cassonade], [soya], la fécule gardée et ⅓ tasse d'eau. Verser dans la poêle et remuer 1 minute, jusqu'à ce qu'elle épaississe.
+6. Remettre le porc, mélanger et servir sur le riz.
+
+=== pad_thai
+nom: Pad thaï aux crevettes
+origine: Thaïlande
+repas: souper
+niveau: moyen
+temps: 20 + 15
+portions: 4
+desc: Une version maison avec des ingrédients faciles à trouver.
+- nouilles_riz 300 | {1} paquet~ (300 g) de nouilles de riz
+- arachide 30 | {2} c. à soupe de beurre d'arachide
+- lime 2 | {2} lime~
+- soya 45 | {3} c. à soupe de sauce soya
+- cassonade 30 | {2½} c. à soupe de cassonade
+- ketchup 30 | {2} c. à soupe de ketchup
+- canola 30 | {2} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- crevettes 340 | {340} g de crevettes crues décortiquées
+- oeufs 2 | {2} œuf~
+- carotte 80 | {1} carotte~
+- oignonvert 0.5 | {4} oignon~ vert~
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Faire tremper [nouilles_riz] dans un grand bol d'eau très chaude du robinet 8 à 10 minutes, jusqu'à ce qu'elles soient souples mais encore fermes. Égoutter.
+2. Sauce : fouetter [arachide], le jus de [lime:½], [soya], [cassonade], [ketchup] et 3 c. à soupe d'eau chaude.
+3. Râper [carotte] et émincer [oignonvert].
+4. Dans un wok ou une grande poêle, chauffer [canola] à feu vif. Sauter [ail] haché et [crevettes] 2 à 3 minutes, jusqu'à ce qu'elles soient roses.
+5. Pousser les crevettes sur le côté. Casser [oeufs] dans l'espace libre et les brouiller 1 minute.
+6. Ajouter les nouilles, la carotte et la sauce. Mélanger avec des pinces 2 minutes, jusqu'à ce que les nouilles soient enrobées. Ajouter un peu d'eau si elles collent.
+7. Servir avec l'oignon vert, [coriandre] et [lime:½] en quartiers.
+note: Contient des arachides.
+
+=== cari_thai_poulet
+nom: Cari jaune au poulet et lait de coco
+origine: Thaïlande
+repas: souper
+niveau: facile
+temps: 15 + 20
+portions: 4
+tags: restes, congel
+desc: Doux et crémeux, prêt en 35 minutes.
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- poulet_poitrine 600 | {3} poitrine~ de poulet désossée~
+- oignon 150 | {1} oignon~ moyen~
+- poivron 180 | {1} poivron~
+- canola 15 | {1} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- cari 12 | {2} c. à soupe de poudre de cari
+- lait_coco 400 | {1} boîte~ (400 ml) de lait de coco
+- cassonade 12 | {1} c. à soupe de cassonade
+- lime 1 | {1} lime~
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Cuire [basmati] selon le sac.
+2. Couper [poulet_poitrine] en bouchées, [oignon] et [poivron] en lanières.
+3. Dans une grande poêle profonde, chauffer [canola] à feu moyen. Cuire l'oignon 4 minutes. Ajouter [ail] haché, [gingembre] et [cari], puis cuire 1 minute en remuant.
+4. Ajouter le poulet et remuer 3 minutes pour l'enrober d'épices.
+5. Verser [lait_coco], ½ tasse d'eau et [cassonade]. Ajouter le poivron. Mijoter 10 à 12 minutes à feu moyen-doux, jusqu'à ce que le poulet soit cuit.
+6. Ajouter le jus de [lime] et saler. Garnir de [coriandre] et servir sur le riz.
+
+=== tom_kha
+nom: Soupe thaïe au poulet et lait de coco
+origine: Thaïlande
+repas: souper, diner
+niveau: facile
+temps: 15 + 20
+portions: 4
+tags: restes
+desc: Une soupe-repas parfumée au gingembre et à la lime.
+- gingembre 20 | {2} c. à soupe de gingembre frais tranché
+- bouillon_poulet 750 | {3} tasse~ (750 ml) de bouillon de poulet
+- lait_coco 400 | {1} boîte~ (400 ml) de lait de coco
+- poulet_poitrine 450 | {2} poitrine~ de poulet désossée~
+- champignon 150 | {2} tasse~ (150 g) de champignons
+- nouilles_riz 150 | {½} paquet (300 g) de nouilles de riz
+- cassonade 12 | {1} c. à soupe de cassonade
+- soya 15 | {1} c. à soupe de sauce soya
+- lime 2 | {2} lime~
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Dans une casserole, mettre [gingembre] en tranches fines et [bouillon_poulet]. Porter à ébullition et frémir 5 minutes pour parfumer.
+2. Ajouter [lait_coco]. Couper [poulet_poitrine] en fines lanières et trancher [champignon]. Les ajouter et cuire 8 minutes à frémissement, sans bouillir fort.
+3. Pendant ce temps, faire tremper [nouilles_riz] dans l'eau très chaude 8 minutes, puis égoutter.
+4. Ajouter [cassonade], [soya] et le jus de [lime]. Goûter : la soupe doit être à la fois salée, acidulée et un peu sucrée.
+5. Répartir les nouilles dans les bols, verser la soupe et garnir de [coriandre].
+
+=== poulet_beurre
+nom: Poulet au beurre
+origine: Inde
+repas: souper
+niveau: moyen
+temps: 15 + 30 + 15
+portions: 4
+tags: restes, congel
+desc: Une sauce tomate crémeuse et parfumée, moins chère qu'au restaurant.
+- poulet_cuisse 800 | {800} g de hauts de cuisse de poulet désossés
+- yogourt 125 | {½} tasse~ (125 g) de yogourt nature
+- cari 12 | {2} c. à soupe de poudre de cari
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- beurre 45 | {3} c. à soupe de beurre
+- ail 15 | {3} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- creme35 125 | {½} tasse~ (125 ml) de crème 35 %
+- sel 3 | {½} c. à thé de sel
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Couper [poulet_cuisse] en bouchées. Mélanger avec [yogourt] et [cari:½]. Laisser mariner au moins 15 minutes, ou jusqu'au lendemain au réfrigérateur.
+2. Cuire [basmati] selon le sac.
+3. Dans une grande casserole, faire fondre [beurre] à feu moyen. Ajouter [ail] haché, [gingembre] et [cari:½]. Cuire 1 minute en remuant : les épices doivent sentir fort sans brûler.
+4. Ajouter [tomates_des] et mijoter 10 minutes. Réduire en sauce lisse avec un pied-mélangeur.
+5. Ajouter le poulet avec sa marinade. Mijoter 15 minutes à feu moyen-doux, jusqu'à ce que le poulet soit cuit (74 °C).
+6. Ajouter [creme35] et [sel]. Chauffer 2 minutes, garnir de [coriandre] et servir avec le riz.
+
+=== dal
+nom: Dal de lentilles au lait de coco
+origine: Inde
+repas: souper, diner
+niveau: facile
+temps: 10 + 25
+portions: 4
+tags: restes, congel, avance
+desc: Végétalien, très bon marché et réconfortant.
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- oignon 150 | {1} oignon~ moyen~
+- canola 15 | {1} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- cari 12 | {2} c. à soupe de poudre de cari
+- cumin 2 | {1} c. à thé de cumin moulu
+- lentilles 300 | {1½} tasse~ (300 g) de lentilles sèches
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- lait_coco 400 | {1} boîte~ (400 ml) de lait de coco
+- epinard 100 | {3} tasse~ (100 g) de bébés épinards
+1. Cuire [basmati] selon le sac.
+2. Hacher [oignon]. Dans une casserole, chauffer [canola] à feu moyen et cuire l'oignon 5 minutes.
+3. Ajouter [ail] haché, [gingembre], [cari] et [cumin]. Cuire 1 minute en remuant.
+4. Rincer [lentilles] et les ajouter avec [tomates_des], [lait_coco] et 2 tasses (500 ml) d'eau. Porter à ébullition, puis mijoter 20 minutes à feu doux en remuant souvent, jusqu'à ce que les lentilles soient tendres et le dal épais.
+5. Ajouter [epinard] et remuer 1 minute. Saler et servir sur le riz.
+
+=== cari_pois_chiches
+nom: Cari de pois chiches et patates douces
+origine: Inde
+repas: souper, diner
+niveau: facile
+temps: 15 + 30
+portions: 4
+tags: restes, congel, avance
+desc: Doux, coloré et végétalien.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- oignon 150 | {1} oignon~ moyen~
+- canola 15 | {1} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- cari 12 | {2} c. à soupe de poudre de cari
+- patatedouce 600 | {2} patate~ douce~ moyenne~
+- tomates_des 400 | {½} boîte (796 ml) de tomates en dés
+- lait_coco 400 | {1} boîte~ (400 ml) de lait de coco
+- pois_chiches 540 | {1} boîte~ (540 ml) de pois chiches, rincés
+- epinard 100 | {3} tasse~ (100 g) de bébés épinards
+1. Cuire [riz] selon le sac.
+2. Hacher [oignon]. Dans une grande casserole, chauffer [canola] à feu moyen et cuire l'oignon 5 minutes. Ajouter [ail] haché, [gingembre] et [cari], puis cuire 1 minute.
+3. Peler [patatedouce] et la couper en cubes de 2 cm. L'ajouter avec [tomates_des], [lait_coco] et ½ tasse d'eau.
+4. Couvrir et mijoter 18 à 20 minutes, jusqu'à ce que les patates douces soient tendres.
+5. Ajouter [pois_chiches] et [epinard]. Cuire 5 minutes, saler et servir sur le riz.
+
+=== chana_masala
+nom: Chana masala (pois chiches à la tomate)
+origine: Inde
+repas: souper, diner
+niveau: facile
+temps: 10 + 25
+portions: 4
+tags: restes, congel, avance
+desc: Le plat de pois chiches épicé le plus populaire de l'Inde du Nord.
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- oignon 300 | {2} oignon~ moyen~
+- canola 30 | {2} c. à soupe d'huile de canola
+- ail 15 | {3} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- cari 8 | {4} c. à thé de poudre de cari
+- cumin 2 | {1} c. à thé de cumin moulu
+- tomates_des 796 | {1} boîte~ (796 ml) de tomates en dés
+- pois_chiches 1080 | {2} boîte~ (540 ml) de pois chiches, rincés
+- citron 0.5 | {½} citron~
+- ?coriandre 0.3 | {¼} botte~ de coriandre, pour garnir
+1. Cuire [basmati] selon le sac.
+2. Hacher finement [oignon]. Dans une grande casserole, chauffer [canola] à feu moyen. Cuire les oignons 8 à 10 minutes, jusqu'à ce qu'ils soient bien dorés : c'est ce qui donne le goût.
+3. Ajouter [ail] haché, [gingembre], [cari] et [cumin]. Cuire 1 minute.
+4. Ajouter [tomates_des] et cuire 5 minutes en écrasant les tomates.
+5. Ajouter [pois_chiches] et ½ tasse d'eau. Mijoter 10 minutes, en écrasant quelques pois chiches pour épaissir la sauce.
+6. Ajouter le jus de [citron], saler, garnir de [coriandre] et servir sur le riz.
+
+=== keema
+nom: Keema (bœuf haché au cari et petits pois)
+origine: Inde
+repas: souper
+niveau: facile
+temps: 10 + 25
+portions: 4
+tags: restes, congel
+desc: Un cari de viande hachée rapide et très économique.
+- basmati 300 | {1½} tasse~ (300 g) de riz basmati
+- oignon 150 | {1} oignon~ moyen~
+- canola 15 | {1} c. à soupe d'huile de canola
+- ail 10 | {2} gousse~ d'ail
+- gingembre 10 | {1} c. à soupe de gingembre frais râpé
+- boeuf_hache 500 | {500} g de bœuf haché mi-maigre
+- cari 12 | {2} c. à soupe de poudre de cari
+- cumin 2 | {1} c. à thé de cumin moulu
+- tomate 300 | {2} tomate~
+- pois_surg 225 | {1½} tasse~ (225 g) de petits pois surgelés
+- yogourt 125 | {½} tasse~ (125 g) de yogourt nature
+1. Cuire [basmati] selon le sac.
+2. Hacher [oignon]. Dans une grande poêle, chauffer [canola] à feu moyen et cuire l'oignon 5 minutes. Ajouter [ail] haché et [gingembre], puis cuire 1 minute.
+3. Augmenter à feu moyen-vif. Ajouter [boeuf_hache] et cuire 6 minutes en le défaisant.
+4. Ajouter [cari] et [cumin], puis cuire 1 minute. Ajouter [tomate] coupée en dés et ½ tasse d'eau. Mijoter 10 minutes.
+5. Ajouter [pois_surg] et cuire 3 minutes. Saler et servir sur le riz avec [yogourt].
+
+=== bibimbap
+nom: Bibimbap (bol de riz coréen au bœuf et légumes)
+origine: Corée
+repas: souper
+niveau: moyen
+temps: 25 + 20
+portions: 4
+desc: Riz, bœuf mariné, légumes sautés et œuf au plat, à mélanger dans le bol.
+- riz 300 | {1½} tasse~ (300 g) de riz
+- boeuf_hache 450 | {450} g de bœuf haché
+- soya 60 | {¼} tasse~ (60 ml) de sauce soya
+- cassonade 25 | {2} c. à soupe de cassonade
+- ail 15 | {3} gousse~ d'ail
+- sesame 20 | {4} c. à thé d'huile de sésame
+- carotte 160 | {2} carotte~
+- courgette 200 | {1} courgette~
+- epinard 150 | {5} tasse~ (150 g) de bébés épinards
+- canola 15 | {1} c. à soupe d'huile de canola
+- oeufs 4 | {4} œuf~
+- chili 2 | {¼} c. à thé d'assaisonnement au chili
+1. Cuire [riz] selon le sac.
+2. Dans une poêle à feu moyen-vif, cuire [boeuf_hache] 6 minutes en le défaisant. Ajouter [soya:¾], [cassonade], [ail:⅔] haché et [sesame:½]. Cuire 2 minutes. Réserver.
+3. Couper [carotte] et [courgette] en fines allumettes. Dans la même poêle, chauffer [canola] et sauter chaque légume séparément 2 à 3 minutes, avec une pincée de sel. Réserver chacun dans son coin d'une assiette.
+4. Sauter [epinard] avec [ail:⅓] 1 minute, jusqu'à ce qu'ils tombent.
+5. Cuire [oeufs] au plat, jaunes coulants.
+6. Sauce : mélanger [soya:¼], [sesame:½] et [chili].
+7. Dans 4 bols, mettre le riz, puis disposer le bœuf et les légumes en sections. Ajouter un œuf au centre et arroser de sauce. On mélange tout au moment de manger.
+
+=== okonomiyaki
+nom: Okonomiyaki (crêpe japonaise au chou)
+origine: Japon
+repas: souper, diner
+niveau: moyen
+temps: 15 + 20
+portions: 4
+desc: Une galette épaisse au chou garnie de sauce et de mayonnaise.
+- chou 400 | {⅓} chou~ vert~ (400 g)
+- oignonvert 0.5 | {4} oignon~ vert~
+- farine 140 | {1} tasse~ (140 g) de farine tout usage
+- oeufs 4 | {4} œuf~
+- bouillon_poulet 180 | {¾} tasse~ (180 ml) de bouillon de poulet
+- bacon 120 | {4} tranche~ de bacon
+- canola 15 | {1} c. à soupe d'huile de canola
+- ketchup 45 | {3} c. à soupe de ketchup
+- soya 15 | {1} c. à soupe de sauce soya
+- cassonade 6 | {2} c. à thé de cassonade
+- mayo 45 | {3} c. à soupe de mayonnaise
+1. Émincer très finement [chou], en lanières de 3 mm, et émincer [oignonvert].
+2. Dans un grand bol, fouetter [farine], [oeufs] et [bouillon_poulet] jusqu'à ce que ce soit lisse. Ajouter le chou et l'oignon vert, puis mélanger : la pâte doit juste enrober le chou.
+3. Couper [bacon] en deux. Dans une poêle antiadhésive de 25 cm, chauffer [canola] à feu moyen. Verser la moitié de la pâte et l'étaler en galette de 2 cm d'épaisseur. Déposer la moitié du bacon sur le dessus.
+4. Couvrir et cuire 5 minutes, jusqu'à ce que le dessous soit doré. Retourner avec une grande spatule ou à l'aide d'une assiette et cuire 5 minutes de l'autre côté, côté bacon dessous.
+5. Répéter avec le reste de la pâte.
+6. Sauce : mélanger [ketchup], [soya] et [cassonade]. Napper les galettes de sauce, puis de filets de [mayo]. Couper en pointes.
+
+=== yakisoba
+nom: Yakisoba (nouilles sautées japonaises au porc)
+origine: Japon
+repas: souper, diner
+niveau: facile
+temps: 15 + 12
+portions: 4
+tags: restes
+desc: Nouilles, porc et chou sautés dans une sauce sucrée-salée.
+- nouilles_oeufs 340 | {340} g de nouilles aux œufs
+- porc_filet 300 | {300} g de filet de porc
+- chou 250 | {3} tasse~ (250 g) de chou émincé
+- carotte 80 | {1} carotte~
+- oignon 75 | {½} oignon~
+- canola 30 | {2} c. à soupe d'huile de canola
+- soya 45 | {3} c. à soupe de sauce soya
+- ketchup 30 | {2} c. à soupe de ketchup
+- cassonade 12 | {1} c. à soupe de cassonade
+- oignonvert 0.3 | {2} oignon~ vert~
+1. Cuire [nouilles_oeufs] selon le sac, en retirant 1 minute. Égoutter et rincer à l'eau froide.
+2. Trancher finement [porc_filet]. Émincer [chou], couper [carotte] en julienne et [oignon] en lanières.
+3. Sauce : mélanger [soya], [ketchup], [cassonade] et 2 c. à soupe d'eau.
+4. Dans un wok ou une grande poêle, chauffer [canola] à feu vif. Sauter le porc 3 minutes, jusqu'à ce qu'il soit cuit.
+5. Ajouter le chou, la carotte et l'oignon. Sauter 4 minutes.
+6. Ajouter les nouilles et la sauce, puis sauter 2 minutes avec des pinces. Garnir de [oignonvert] émincé.
+
+=== pho
+nom: Soupe-repas vietnamienne au bœuf (style phở)
+origine: Vietnam
+repas: souper, diner
+niveau: moyen
+temps: 20 + 30
+portions: 4
+desc: Un bouillon parfumé au gingembre et à la cannelle, nouilles de riz et bœuf tranché mince.
+- oignon 150 | {1} oignon~ moyen~
+- gingembre 30 | {1} morceau~ de 5 cm (30 g) de gingembre
+- bouillon_boeuf 1500 | {6} tasse~ (1,5 L) de bouillon de bœuf
+- cannelle 1 | {½} c. à thé de cannelle moulue
+- soya 30 | {2} c. à soupe de sauce soya
+- cassonade 6 | {2} c. à thé de cassonade
+- nouilles_riz 300 | {1} paquet~ (300 g) de nouilles de riz
+- steak 300 | {300} g de bifteck de surlonge
+- lime 2 | {2} lime~
+- oignonvert 0.5 | {4} oignon~ vert~
+- coriandre 0.5 | {½} botte~ de coriandre
+1. Couper [oignon] en deux et trancher [gingembre]. Les faire noircir à sec dans une casserole à feu vif, 4 minutes, en les retournant : ça donne le goût grillé du bouillon.
+2. Ajouter [bouillon_boeuf], 2 tasses (500 ml) d'eau, [cannelle], [soya] et [cassonade]. Mijoter 25 minutes à couvert, puis retirer l'oignon et le gingembre.
+3. Pendant ce temps, faire tremper [nouilles_riz] dans l'eau très chaude 8 à 10 minutes. Égoutter.
+4. Trancher [steak] le plus finement possible, 2 mm. Le passer 15 minutes au congélateur avant aide beaucoup.
+5. Répartir les nouilles dans 4 grands bols et déposer le bœuf cru par-dessus. Verser le bouillon bouillant : il cuit la viande en 1 minute.
+6. Garnir de [oignonvert] émincé, de [coriandre] et de [lime] en quartiers.
+
+=== satay
+nom: Brochettes de poulet satay, sauce aux arachides
+origine: Indonésie
+repas: souper
+niveau: moyen
+temps: 20 + 15 + 30
+portions: 4
+equip: four
+tags: restes
+desc: Poulet mariné au cari, grillé, avec une sauce crémeuse aux arachides.
+- poulet_cuisse 700 | {700} g de hauts de cuisse de poulet désossés
+- soya 45 | {3} c. à soupe de sauce soya
+- cari 6 | {1} c. à soupe de poudre de cari
+- cassonade 24 | {2} c. à soupe de cassonade
+- ail 10 | {2} gousse~ d'ail
+- riz 300 | {1½} tasse~ (300 g) de riz
+- arachide 120 | {½} tasse~ (120 g) de beurre d'arachide
+- lait_coco 200 | {½} boîte (400 ml) de lait de coco
+- lime 1 | {1} lime~
+- concombre 1 | {1} concombre~ anglais
+1. Couper [poulet_cuisse] en lanières de 2 cm. Mélanger avec [soya:⅔], [cari], [cassonade:½] et [ail] râpé. Mariner au moins 30 minutes au réfrigérateur.
+2. Cuire [riz] selon le sac.
+3. Placer la grille au tiers supérieur du four et allumer le gril. Enfiler le poulet sur des brochettes, si on en a, et le déposer sur une plaque tapissée de papier d'aluminium.
+4. Griller 6 à 7 minutes de chaque côté, jusqu'à ce que le poulet soit doré et cuit (74 °C).
+5. Sauce : dans une petite casserole à feu doux, fouetter [arachide], [lait_coco], [soya:⅓], [cassonade:½] et le jus de [lime] 3 minutes, jusqu'à ce que ce soit lisse et chaud.
+6. Servir avec le riz, la sauce et [concombre] en bâtonnets.
+note: Contient des arachides.
+
+=== nasi_goreng
+nom: Nasi goreng (riz frit indonésien)
+origine: Indonésie
+repas: souper, diner
+niveau: facile
+temps: 10 + 15
+portions: 4
+desc: Riz frit sucré-salé au poulet, garni d'un œuf au plat.
+- riz 300 | {1½} tasse~ (300 g) de riz, cuit la veille
+- poulet_cuisse 300 | {300} g de hauts de cuisse de poulet désossés
+- oignon 150 | {1} oignon~ moyen~
+- ail 10 | {2} gousse~ d'ail
+- canola 30 | {2} c. à soupe d'huile de canola
+- chili 2 | {¼} c. à thé d'assaisonnement au chili
+- soya 45 | {3} c. à soupe de sauce soya
+- cassonade 24 | {2} c. à soupe de cassonade
+- oeufs 4 | {4} œuf~
+- concombre 0.5 | {½} concombre~ anglais
+- tomate 150 | {1} tomate~
+1. Si le riz n'est pas cuit : cuire [riz], l'étaler sur une plaque et le refroidir 30 minutes au réfrigérateur.
+2. Couper [poulet_cuisse] en petites bouchées. Émincer [oignon] et hacher [ail].
+3. Dans un wok ou une grande poêle, chauffer [canola:½] à feu vif. Sauter le poulet 5 minutes. Ajouter l'oignon, l'ail et [chili], puis sauter 2 minutes.
+4. Ajouter le riz froid et sauter 4 minutes. Mélanger [soya] et [cassonade], verser sur le riz et sauter 1 minute.
+5. Dans une autre poêle, chauffer [canola:½] et cuire [oeufs] au plat.
+6. Servir le riz garni d'un œuf, avec [concombre] et [tomate] en tranches.
