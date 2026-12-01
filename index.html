@@ -154,6 +154,10 @@ input[type=text]:focus,input[type=number]:focus,input[type=search]:focus{border-
 .opt:last-child{border-bottom:0;padding-bottom:0}
 .opt .d{display:block;font-size:14px;color:var(--muted)}
 .opt .mr{grid-column:1/-1}
+.opt.rest{display:block}.opt.rest>div:first-child{margin-bottom:12px}
+.rsub{display:grid;gap:12px;margin-top:14px;padding:6px 16px 16px;border-radius:14px;background:var(--field)}
+.rsub .ctr{border-bottom:0}.rsub .seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.rsub .sg{text-align:left}
+.cv button:disabled{opacity:.35;cursor:default}
 .opt.off .mr{opacity:.4}
 .sw{appearance:none;-webkit-appearance:none;flex:none;margin:0;width:52px;height:30px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s}
 .sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .15s}
@@ -502,7 +506,7 @@ const ROAD=[["Configuration","Épiceries, foyer, budget, temps et difficulté","
 
 const KEY="popote.v1";
 const D={step:0,maxStep:0,city:null,radius:25,onlyZone:true,filter:"all",stores:[],adults:2,kids:0,budget:160,unit:"sem",freq:"1w",day:"jeu",diet:[],avoid:[],
-meals:{dej:{on:true,min:15},din:{on:true,min:20},sou:{on:true,min:40}},we:true,weMin:90,left:true,levels:["facile","moyen"],equip:["four","micro"],prep:false,prepMin:90};
+meals:{dej:{on:true,min:15},din:{on:true,min:20},sou:{on:true,min:40}},we:true,weMin:90,left:true,lunchN:0,lunchDays:"tous",leftSou:false,leftSouN:1,levels:["facile","moyen"],equip:["four","micro"],prep:false,prepMin:90};
 const fresh=()=>JSON.parse(JSON.stringify(D));
 let S=fresh();
 try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&typeof saved==="object")S=Object.assign(fresh(),saved)}catch(e){}
@@ -638,6 +642,25 @@ function s1(){
 }
 
 /* ---------- Étape 3 : repas et temps ---------- */
+const allPeople=()=>S.adults+S.kids;
+const lunchN=()=>Math.min(allPeople(),S.lunchN||allPeople());
+function restesHTML(canLeft){
+  const canSou=S.meals.sou.on,ln=lunchN(),lunchOn=S.left&&canLeft,souOn=S.leftSou&&canSou;
+  return `<div class="opt rest"><div><b>Les restes</b><span class="d">Cuisiner plus d’un coup pour avoir des repas déjà prêts : moins de cuisine, moins de gaspillage. Le plan calcule les quantités.</span></div>
+    <div class="chips" role="group" aria-label="Utiliser les restes">
+      <button type="button" class="chip" data-a="leftlunch" data-k="leftlunch" aria-pressed="${lunchOn}" ${canLeft?"":"disabled"}>Pour les lunchs du lendemain</button>
+      <button type="button" class="chip" data-a="leftsou" data-k="leftsou" aria-pressed="${souOn}" ${canSou?"":"disabled"}>Pour un autre souper</button>
+    </div>
+    ${!canLeft?`<p class="hint">Active le dîner et le souper pour prévoir des lunchs avec les restes.</p>`:""}
+    ${lunchOn?`<div class="rsub"><div class="ctr"><div><b>Lunchs à prévoir</b><small>Personnes qui mangent les restes au dîner</small></div><div class="cv">
+        <button type="button" data-a="cnt" data-v="lunchN:-1" data-k="lunchN-" aria-label="Un lunch de moins" ${ln<=1?"disabled":""}>−</button><output aria-live="polite">${ln}</output>
+        <button type="button" data-a="cnt" data-v="lunchN:1" data-k="lunchN+" aria-label="Un lunch de plus" ${ln>=allPeople()?"disabled":""}>+</button></div></div>
+      <div class="seg" role="group" aria-label="Jours des lunchs">${[["semaine","Du lundi au vendredi","Un vrai dîner la fin de semaine"],["tous","Tous les jours","Restes même la fin de semaine"]].map(([v,l,s])=>`<button type="button" class="sg" data-a="lunchdays" data-v="${v}" data-k="ld-${v}" aria-pressed="${S.lunchDays===v}">${l}<small>${s}</small></button>`).join("")}</div></div>`:""}
+    ${souOn?`<div class="rsub"><div class="ctr"><div><b>Soirs de restes par semaine</b><small>Un souper cuisiné en double, mangé de nouveau 2 ou 3 jours plus tard</small></div><div class="cv">
+        <button type="button" data-a="cnt" data-v="leftSouN:-1" data-k="leftSouN-" aria-label="Un soir de moins" ${S.leftSouN<=1?"disabled":""}>−</button><output aria-live="polite">${S.leftSouN}</output>
+        <button type="button" data-a="cnt" data-v="leftSouN:1" data-k="leftSouN+" aria-label="Un soir de plus" ${S.leftSouN>=3?"disabled":""}>+</button></div></div></div>`:""}
+  </div>`;
+}
 const speed=m=>m<=15?"Express : 15 minutes ou moins, de la planche à découper à l’assiette":m<=30?"Rapide : idéal les soirs de semaine":m<=60?"Normal : le temps de faire une vraie recette":"Prends ton temps : mijotés, rôtis et recettes élaborées";
 function s2(){
   const canLeft=S.meals.din.on&&S.meals.sou.on;
@@ -649,7 +672,7 @@ function s2(){
       <p class="ms" id="t-${k}">${m.on?speed(m.min):"Non planifié"}</p></div>`}).join("")}
     <div class="opt${S.we?"":" off"}"><label for="we"><b>Plus de temps la fin de semaine</b><span class="d">Le souper du samedi et du dimanche peut être plus élaboré.</span></label><input type="checkbox" role="switch" class="sw" id="we" data-k="we" ${S.we?"checked":""} ${S.meals.sou.on?"":"disabled"}>
       <div class="mr"><input type="range" id="weMin" data-k="weMin" min="30" max="180" step="15" value="${S.weMin}" aria-label="Temps maximum pour le souper de fin de semaine" ${S.we&&S.meals.sou.on?"":"disabled"}><output class="num" id="o-weMin">${fmtMin(S.weMin)}</output></div></div>
-    <div class="opt"><label for="left"><b>Les restes du souper pour le dîner</b><span class="d">${canLeft?"Le souper sera cuisiné en plus grande quantité pour les lunchs du lendemain : moins de cuisine, moins de gaspillage.":"Active le dîner et le souper pour utiliser cette option."}</span></label><input type="checkbox" role="switch" class="sw" id="left" data-k="left" ${S.left&&canLeft?"checked":""} ${canLeft?"":"disabled"}></div>
+    ${restesHTML(canLeft)}
   </section>
   <div class="g2">
     <section class="box"><h2>Niveau de difficulté</h2><p class="note">Choisis un ou plusieurs niveaux : le plan fera un mélange.</p>
@@ -680,7 +703,7 @@ function s3(){
   const c=city(),sel=B.filter(b=>S.stores.includes(b.id)),d=days(),m=mpd(),tot=Math.round(d*m);
   const L=issues();
   const yes=(arr,list)=>arr.length?list.filter(([k])=>arr.includes(k)).map(x=>x[1]).join(", "):"Aucune";
-  const mealTxt=k=>{const x=S.meals[k];if(!x.on)return "Non planifié";let t=`${fmtMin(x.min)} max`;if(k==="sou"&&S.we)t+=` · ${fmtMin(S.weMin)} la fin de semaine`;if(k==="din"&&S.left&&S.meals.sou.on)t+=" · restes du souper";return t};
+  const mealTxt=k=>{const x=S.meals[k];if(!x.on)return "Non planifié";let t=`${fmtMin(x.min)} max`;if(k==="sou"&&S.we)t+=` · ${fmtMin(S.weMin)} la fin de semaine`;if(k==="din"&&S.left&&S.meals.sou.on)t+=` · restes du souper (${lunchN()} lunch${lunchN()>1?"s":""}${S.lunchDays==="semaine"?", lundi au vendredi":""})`;if(k==="sou"&&S.leftSou)t+=` · ${S.leftSouN} soir${S.leftSouN>1?"s":""} de restes par semaine`;return t};
   return `<div class="head"><h1>Ton profil Popote</h1><p class="lede">Vérifie que tout est juste : c’est sur cette base que seront choisis les rabais et les recettes.</p></div>
   <div class="hero">
     <div><span class="num">${d===3.5?"3 à 4":d}</span><span>jours planifiés</span></div>
@@ -772,7 +795,13 @@ panel.addEventListener("click",e=>{
   else if(a==="filter")S.filter=v;
   else if(a==="store")tog(S.stores,v);
   else if(a==="showfar")S.onlyZone=!S.onlyZone;
-  else if(a==="cnt"){const[f,dd]=v.split(":");S[f]=Math.min(12,Math.max(f==="adults"?1:0,S[f]+Number(dd)))}
+  else if(a==="cnt"){const[f,dd]=v.split(":"),n=Number(dd);
+    if(f==="lunchN")S.lunchN=Math.min(allPeople(),Math.max(1,lunchN()+n));
+    else if(f==="leftSouN")S.leftSouN=Math.min(3,Math.max(1,S.leftSouN+n));
+    else S[f]=Math.min(12,Math.max(f==="adults"?1:0,S[f]+n))}
+  else if(a==="leftlunch")S.left=!S.left;
+  else if(a==="leftsou")S.leftSou=!S.leftSou;
+  else if(a==="lunchdays")S.lunchDays=v;
   else if(a==="unit"){if(S.unit!==v){S.budget=r5(v==="epi"?S.budget*days()/7:S.budget*7/days());S.unit=v}}
   else if(a==="preset")S.budget=+v;
   else if(a==="freq")S.freq=v;
@@ -817,7 +846,7 @@ panel.addEventListener("keydown",e=>{
 panel.addEventListener("focusout",e=>{if(e.target.id==="city")setTimeout(closeList,150)});
 $("#stepper").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
 $("#back").addEventListener("click",()=>go(Math.max(0,S.step-1)));
-$("#next").addEventListener("click",()=>{if(S.step<3){if(!why(S.step))go(S.step+1)}else location.hash="#plan"});
+$("#next").addEventListener("click",()=>{if(S.step<3){if(!why(S.step))go(S.step+1)}else{if(S.plan&&S.plan.sig!==pSig()){S.plan=genPlan(true);save()}location.hash="#plan"}});
 
 
 /* ---------- Prix réels ---------- */
@@ -1197,8 +1226,26 @@ function fitLvl(r,m,day){
   const lim=slotLim(day,m),tOK=x.tot<=lim||(hasTag(r,"avance")&&(m!=="sou"||S.prep)),t20=x.tot<=lim+20,lOK=S.levels.includes(r.niveau);
   return tOK&&lOK?0:t20&&lOK?1:(tOK||t20)?2:3;
 }
-const leftAfter=(P,i)=>!!(P.slots[`${i+1}-din`]&&P.slots[`${i+1}-din`].left&&mealsOn().includes("din"));
-const slotPor=(P,i,m)=>m==="sou"&&leftAfter(P,i)?portions()*2:portions();
+/* Restes : un repas « consommateur » a {from:"jour-sou"} ; le souper source est cuisiné en plus pour chacun */
+const lunchDay=d=>S.lunchDays!=="semaine"||(d.getDay()>=1&&d.getDay()<=5);
+const lunchPor=()=>{const n=lunchN(),a=Math.min(n,S.adults);return a+(n-a)*.6};
+const consOf=(P,k)=>Object.keys(P.slots).filter(x=>P.slots[x].from===k&&mealsOn().includes(x.split("-")[1])&&+x.split("-")[0]<P.n);
+const slotPor=(P,i,m)=>{let p=portions();if(m==="sou")for(const k of consOf(P,`${i}-sou`))p+=k.endsWith("din")?lunchPor():portions();return p};
+const canFeed=(r,m)=>!!r&&(hasTag(r,"restes")||(m==="sou"&&hasTag(r,"congel")));
+function leftSouDays(P){
+  /* soirs de restes : de préférence en semaine (soirs plus pressés), répartis dans la période; source 2 ou 3 jours avant */
+  if(!S.leftSou||!S.meals.sou.on||P.n<3)return {};
+  const k=Math.max(1,Math.round(S.leftSouN*P.n/7)),d0=pDate(P.start);
+  const all=[...Array(P.n).keys()].filter(j=>j>=2),wk=all.filter(j=>!isWE(addD(d0,j)));
+  const C=wk.length>=k?wk:all,out={},src=new Set();
+  for(let t=0;t<k&&t<C.length;t++){
+    const j=C[Math.min(C.length-1,Math.floor((t+.5)*C.length/k))];
+    if(out[j]!==undefined||src.has(j))continue;
+    const s=[j-2,j-3,j-1].find(x=>x>=0&&out[x]===undefined&&!src.has(x));
+    if(s===undefined)continue;out[j]=s;src.add(s);
+  }
+  return out;
+}
 function perishIn(P,skip){const s=new Set();for(const k in P.slots){if(k===skip)continue;const x=P.slots[k];if(x.r&&RCM[x.r])for(const i of RCM[x.r].ing)if(PERISH.test(i[0]))s.add(i[0])}return s}
 function counts(P,skip){const c={prot:{},base:{}};for(const k in P.slots){if(k===skip||k.endsWith("dej"))continue;const x=P.slots[k];if(!x.r||!PC[x.r])continue;const p=PC[x.r];c.prot[p.prot]=(c.prot[p.prot]||0)+1;c.base[p.base]=(c.base[p.base]||0)+1}return c}
 function usedDays(P,skip){const u={};for(const k in P.slots){if(k===skip)continue;const x=P.slots[k];if(x.r)(u[x.r]=u[x.r]||[]).push(+k.split("-")[0])}return u}
@@ -1215,12 +1262,13 @@ function scoreR(r,P,i,m,ctx){
     s-=.45*((ctx.cnt.prot[x.prot]||0)+(ctx.cnt.base[x.base]||0));
   }
   let sh=0;for(const i2 of r.ing)if(PERISH.test(i2[0])&&ctx.perish.has(i2[0]))sh++;s+=Math.min(3,sh)*.5;
-  if(m==="sou"&&useLeft()&&i<P.n-1&&hasTag(r,"restes"))s+=1.6;
+  if(m==="sou"&&useLeft()&&i<P.n-1&&lunchDay(addD(ctx.day,1))&&hasTag(r,"restes"))s+=1.6;
   return s-Math.max(0,fitLvl(r,m,ctx.day))*3;
 }
-function pick(P,i,m,day,R,skip){
+function pick(P,i,m,day,R,skip,need){
   const ctx={used:usedDays(P,skip),perish:perishIn(P,skip),cnt:counts(P,skip),day};
-  let L=[];for(const lv of [0,1,2,3]){L=RC.filter(r=>{const f=fitLvl(r,m,day);return f>=0&&f<=lv});if(L.length>=3||(lv===3&&L.length))break}
+  let L=[];for(const lv of [0,1,2,3]){L=RC.filter(r=>{const f=fitLvl(r,m,day);return f>=0&&f<=lv&&(!need||canFeed(r,"sou"))});if(L.length>=3||(lv===3&&L.length))break}
+  if(!L.length&&need)return pick(P,i,m,day,R,skip,false);
   let best=null,bs=-1e9;for(const r of L){const s=scoreR(r,P,i,m,ctx)+(R?R()*2:0);if(s>bs){bs=s;best=r}}
   return best;
 }
@@ -1231,47 +1279,65 @@ function fitBudget(P){
   for(let it=0;it<P.n*3&&pTotal(P)>B;it++){
     let best=null;
     for(const k in P.slots){const x=P.slots[k];if(!x.r||x.lock)continue;const [i,m]=k.split("-"),I=+i,cur=PC[x.r].per,por=slotPor(P,I,m),used=usedDays(P,k);
-      for(const r of RC){const f=fitLvl(r,m,days[I]);if(f<0||f>1||r.id===x.r)continue;if(m!=="dej"&&used[r.id])continue;if(m==="sou"&&leftAfter(P,I)&&!hasTag(r,"restes"))continue;
+      for(const r of RC){const f=fitLvl(r,m,days[I]);if(f<0||f>1||r.id===x.r)continue;if(m!=="dej"&&used[r.id])continue;if(m==="sou"&&consOf(P,k).some(c=>!canFeed(r,c.split("-")[1])))continue;
         const gain=(cur-PC[r.id].per)*por-f*.5;if(gain>.3&&(!best||gain>best.gain))best={k,r,gain}}}
     if(!best)break;P.slots[best.k]={r:best.r.id};
   }
 }
+const pSig=()=>JSON.stringify([S.left&&S.meals.din.on,lunchN(),S.lunchDays,S.leftSou,S.leftSouN,mealsOn(),MEALS.map(([k])=>S.meals[k].min),S.we,S.weMin,S.levels,S.diet,S.avoid,S.equip,S.adults,S.kids,S.budget,S.unit,S.stores,S.prep]);
 function genPlan(keep){
   pCalc();
   const start=pStart(),n=PN[S.freq]||7,R=rng((Math.random()*2147483647)|0);
   const P={start:dKey(start),n,slots:{}};
   if(keep&&S.plan&&S.plan.start===P.start&&S.plan.n===n)for(const k in S.plan.slots)if(S.plan.slots[k].lock)P.slots[k]=S.plan.slots[k];
-  const days=pDays(P),ms=mealsOn();
+  const days=pDays(P),ms=mealsOn(),LS=leftSouDays(P),SRC=new Set(Object.values(LS).map(String));
   for(let i=0;i<n;i++)for(const m of ["sou","din","dej"]){
     if(!ms.includes(m))continue;const k=`${i}-${m}`;if(P.slots[k])continue;
-    if(m==="din"&&useLeft()&&i>0){const p=P.slots[`${i-1}-sou`];if(p&&p.r&&hasTag(RCM[p.r],"restes")){P.slots[k]={left:true};continue}}
-    const r=pick(P,i,m,days[i],R,k);P.slots[k]=r?{r:r.id}:{none:true,empty:true};
+    if(m==="sou"&&LS[i]!==undefined){const src=`${LS[i]}-sou`,s=P.slots[src];if(s&&s.r&&canFeed(RCM[s.r],"sou")){P.slots[k]={from:src,auto:true};continue}}
+    if(m==="din"&&useLeft()&&i>0&&lunchDay(days[i])){const pk=`${i-1}-sou`,p=P.slots[pk];
+      if(p&&p.r&&hasTag(RCM[p.r],"restes")){P.slots[k]={from:pk,auto:true};continue}
+      if(p&&p.from&&P.slots[p.from]&&P.slots[p.from].r&&hasTag(RCM[P.slots[p.from].r],"restes")){P.slots[k]={from:p.from,auto:true};continue}}
+    const r=pick(P,i,m,days[i],R,k,m==="sou"&&SRC.has(String(i)));P.slots[k]=r?{r:r.id}:{none:true,empty:true};
   }
   fitBudget(P);
+  P.sig=pSig();
   return P;
 }
 function normalize(P){
   const days=pDays(P),ms=mealsOn();
   for(let i=0;i<P.n;i++)for(const m of ["sou","din","dej"]){
-    if(!ms.includes(m))continue;const k=`${i}-${m}`,x=P.slots[k];
-    if(x&&x.left){const p=P.slots[`${i-1}-sou`];if(!(useLeft()&&i>0&&p&&p.r&&RCM[p.r]&&hasTag(RCM[p.r],"restes")))delete P.slots[k]}
+    if(!ms.includes(m))continue;const k=`${i}-${m}`;let x=P.slots[k];
+    if(x&&x.left){x=P.slots[k]={from:`${i-1}-sou`,auto:true}}
+    if(x&&x.from){const [si,sm]=x.from.split("-"),s=P.slots[x.from],src=s&&s.r&&RCM[s.r];
+      const ok=sm==="sou"&&ms.includes("sou")&&+si<i&&i-+si<=4&&src&&canFeed(src,m)&&(m!=="din"||ms.includes("din"));
+      const wanted=x.lock||(m==="din"?useLeft()&&lunchDay(days[i]):S.leftSou);
+      if(!ok||!wanted)delete P.slots[k]}
+    x=P.slots[k];
     if(x&&x.r&&!RCM[x.r])delete P.slots[k];
     if(!P.slots[k]||(P.slots[k].empty&&!P.slots[k].lock)){const r=pick(P,i,m,days[i],rng(i*97+m.charCodeAt(0)),k);P.slots[k]=r?{r:r.id}:{none:true,empty:true}}
   }
 }
+function leftSources(P,I,m){
+  const out=[],seen=new Set();
+  for(let j=I-1;j>=Math.max(0,I-4);j--){let k=`${j}-sou`,s=P.slots[k];if(!s)continue;if(s.from){k=s.from;s=P.slots[k]}
+    if(s&&s.r&&RCM[s.r]&&canFeed(RCM[s.r],m)&&!seen.has(k)){seen.add(k);out.push(k)}}
+  return out;
+}
+const slotDay=(P,k)=>pDays(P)[+k.split("-")[0]].toLocaleDateString("fr-CA",{weekday:"long"});
 const plview=$("#planview");
 const PL={pick:null,q:""};
 function slotHTML(P,i,m,d){
   const k=`${i}-${m}`,x=P.slots[k]||{none:true},lab=mLab(m);
-  if(x.left){const r=RCM[P.slots[`${i-1}-sou`].r];
-    return `<div class="ps left"><div class="psh"><span class="pm">${lab}</span></div>
-      <button type="button" class="psr" data-pa="open" data-k="${k}"><b>Restes : ${esc(r.nom)}</b><span>Cuisiné en double au souper d’hier</span></button>
+  if(x.from){const r=RCM[P.slots[x.from].r],si=+x.from.split("-")[0];
+    return `<div class="ps left${x.lock?" lk":""}"><div class="psh"><span class="pm">${lab} · restes</span></div>
+      <button type="button" class="psr" data-pa="open" data-k="${k}"><b>${m==="din"?"Lunch":"Soir de restes"} : ${esc(r.nom)}</b><span>Cuisiné en plus au souper ${si===i-1?"d’hier":"de "+esc(slotDay(P,x.from))}${m==="din"?` · ${lunchN()} lunch${lunchN()>1?"s":""}`:""}</span></button>
       <div class="psf"><span class="pcost free">Déjà compté</span><button type="button" class="link" data-pa="swap" data-k="${k}">Changer</button></div></div>`}
   if(!x.r)return `<div class="ps none"><div class="psh"><span class="pm">${lab}</span></div>
       <p class="psr">${x.empty?`<b>Aucune recette compatible</b><span>Aucune recette de la banque ne respecte toutes tes restrictions pour ce repas.</span>`:`<b>Pas de repas planifié</b><span>Restaurant, repas chez des amis…</span>`}</p>
       <div class="psf"><span class="pcost free">0 $</span><button type="button" class="link" data-pa="swap" data-k="${k}">Choisir un repas</button></div></div>`;
   const r=RCM[x.r],c=PC[r.id],por=slotPor(P,i,m),f=fitLvl(r,m,d),notes=[];
-  if(m==="sou"&&leftAfter(P,i))notes.push(["g","En double pour le dîner de demain"]);
+  const cons=m==="sou"?consOf(P,k):[];
+  if(cons.length){const L=cons.sort((a,b)=>+a.split("-")[0]-+b.split("-")[0]).map(q=>{const [qi,qm]=q.split("-"),w=qm==="din"?"lunch":"souper";return +qi===i+1?`le ${w} de demain`:`le ${w} de ${slotDay(P,q)}`});notes.push(["g","Cuisiné en plus pour "+(L.length>1?L.slice(0,-1).join(", ")+" et "+L[L.length-1]:L[0])])}
   if(f===-1)notes.push(["w","Ne respecte plus ton profil"]);else if(f===1)notes.push(["w","Un peu plus long que ton temps"]);else if(f===2)notes.push(["w","Autre niveau que ton choix"]);else if(f===3)notes.push(["w","Plus long que ton temps"]);
   if(fitLvl(r,m,d)>=0&&hasTag(r,"avance")&&c.tot>slotLim(d,m))notes.push(["","À préparer d’avance"]);
   if(c.sale.length)notes.push(["g","En rabais : "+c.sale.slice(0,2).map(id=>ingNom(id).toLowerCase()).join(", ")]);
@@ -1288,23 +1354,24 @@ function planHTML(){
   if(!S.plan||!S.plan.slots||!S.plan.start){S.plan=genPlan(false)}
   normalize(S.plan);save();
   const P=S.plan,days=pDays(P),B=pBudget(P),T=pTotal(P),today=new Date();today.setHours(12,0,0,0);
-  let cooked=0,left=0,none=0,mins=0,sv=0,eaten=0;const orig=new Set(),sale=new Set();
+  let cooked=0,left=0,leftS=0,none=0,mins=0,sv=0,eaten=0;const orig=new Set(),sale=new Set();
   for(let i=0;i<P.n;i++)for(const m of ms){const x=P.slots[`${i}-${m}`];if(!x)continue;
-    if(x.left){left++;eaten++;continue}if(!x.r){none++;continue}
+    if(x.from){if(m==="sou")leftS++;else left++;eaten++;continue}if(!x.r){none++;continue}
     const r=RCM[x.r],c=PC[r.id];cooked++;eaten++;mins+=r.prep+(r.cuisson||0);sv+=c.save*slotPor(P,i,m);orig.add(r.origine);c.sale.forEach(id=>sale.add(id))}
   const end=addD(pDate(P.start),P.n-1),ended=today>end,stale=!ended&&(P.n!==(PN[S.freq]||7)||(today<pDate(P.start)&&P.start!==dKey(pStart())));
   const over=T>B,pct=Math.min(100,T/Math.max(1,B)*100);
   const who=`${S.adults} adulte${S.adults>1?"s":""}${S.kids?` et ${S.kids} enfant${S.kids>1?"s":""}`:""}`;
   return `<div class="head"><h1 id="plan-h">Ton plan de repas</h1><p class="lede">${fmtDay(days[0])} au ${fmtDay(end).toLowerCase()} : ${P.n} jours jusqu’à ta prochaine épicerie, pour ${who}. Les repas sont choisis selon les prix réels, ton budget, ton temps et la variété.</p></div>
   ${!S.city?`<p class="pwarn">Ta configuration n’est pas terminée : le plan utilise les réglages par défaut. <a class="link" href="#config">Configurer mon profil</a></p>`:""}
+  ${!ended&&!stale&&P.sig&&P.sig!==pSig()?`<p class="pwarn">Ton profil a changé depuis ce plan. <button type="button" class="link" data-pa="regen">Refaire le plan</button> (les repas verrouillés sont gardés)</p>`:""}
   ${ended?`<p class="pwarn">Ce plan est terminé. <button type="button" class="link" data-pa="regen">Faire le plan de la prochaine épicerie</button></p>`:stale?`<p class="pwarn">Ton jour ou ta fréquence d’épicerie a changé. <button type="button" class="link" data-pa="regen">Refaire le plan</button></p>`:""}
   <div class="pband p4">
     <div class="pst"><b>Coût du plan</b><span>Budget de ${m2(B)} pour ${P.n} jours</span><div class="wbar${over?" over":""}" aria-hidden="true"><i style="width:${pct}%"></i></div><p><strong class="num">${money(T)}</strong>${over?"au-dessus du budget":"dans ton budget"}</p><small>≈ ${m2(T/Math.max(1,eaten*portions()))} par portion</small></div>
-    <div class="pst"><b>Repas</b><span>${P.n} jours</span><p><strong class="num">${cooked}</strong>à cuisiner</p><small>${left?`${left} dîner${left>1?"s":""} avec les restes`:"Sans restes planifiés"}${none?` · ${none} sans repas`:""}</small></div>
+    <div class="pst"><b>Repas</b><span>${P.n} jours</span><p><strong class="num">${cooked}</strong>à cuisiner</p><small>${left||leftS?[left?`${left} lunch${left>1?"s":""}`:"",leftS?`${leftS} soir${leftS>1?"s":""}`:""].filter(Boolean).join(" et ")+" avec les restes":"Sans restes planifiés"}${none?` · ${none} sans repas`:""}</small></div>
     <div class="pst"><b>Temps en cuisine</b><span>préparation et cuisson</span><p><strong class="num">${fmtMin(Math.round(mins/5)*5)}</strong>en tout</p><small>≈ ${fmtMin(Math.round(mins/P.n/5)*5)} par jour</small></div>
     <div class="pst"><b>Rabais utilisés</b><span>${sale.size} ingrédient${sale.size>1?"s":""} en spécial</span><p><strong class="num">${m2(sv)}</strong>économisés</p><small>${orig.size} cuisines différentes</small></div>
   </div>
-  ${over?`<p class="pwarn">Même avec les recettes les moins chères qui respectent ton profil, ce plan dépasse ton budget de ${m2(T-B)}. Pour l’alléger : plus de recettes végé, les restes pour le dîner, ou retirer quelques repas (« Changer », puis « Pas de repas »).</p>`:""}
+  ${over?`<p class="pwarn">Même avec les recettes les moins chères qui respectent ton profil, ce plan dépasse ton budget de ${m2(T-B)}. Pour l’alléger : plus de recettes végé, les restes pour les lunchs ou un autre souper (dans la configuration), ou retirer quelques repas (« Changer », puis « Pas de repas »).</p>`:""}
   <div class="pact"><button type="button" class="btn pri" data-pa="regen">Nouveau plan</button><p>Les repas verrouillés ${I.lock} sont gardés. Touche un repas pour voir la recette à la bonne quantité, ou « Changer » pour en choisir un autre.</p></div>
   ${days.map((d,i)=>`<section class="pday" aria-label="${esc(fmtDay(d))}"><h3 class="pdh">${fmtDay(d)}${i===0?`<small>Jour de l’épicerie</small>`:""}${S.we&&isWE(d)?`<small class="we">Fin de semaine</small>`:""}</h3><div class="pslots">${ms.map(m=>slotHTML(P,i,m,d)).join("")}</div></section>`).join("")}
   <p class="pfoot">Le coût d’un repas correspond aux quantités utilisées, au meilleur prix de chaque ingrédient parmi tes épiceries. La liste d’épicerie (étape 6) regroupera tout par épicerie et par rayon, en formats réels. Ton plan est gardé dans ce navigateur.</p>`;
@@ -1312,14 +1379,13 @@ function planHTML(){
 function pickHTML(){
   const P=S.plan,k=PL.pick;if(!P||!k)return "";
   const [i,m]=k.split("-"),I=+i,d=pDays(P)[I],cur=P.slots[k]||{},ctx={used:usedDays(P,k),perish:perishIn(P,k),cnt:counts(P,k),day:d},q=nrm(PL.q);
-  const por=slotPor(P,I,m),prev=P.slots[`${I-1}-sou`];
-  const canLeft=m==="din"&&useLeft()&&I>0&&prev&&prev.r&&hasTag(RCM[prev.r],"restes")&&!cur.left;
+  const por=slotPor(P,I,m),srcs=m==="dej"?[]:leftSources(P,I,m).filter(s=>s!==cur.from);
   const L=RC.map(r=>({r,f:fitLvl(r,m,d)})).filter(o=>o.f>=0&&o.f<=2&&(!q||nrm(o.r.nom+" "+o.r.origine+" "+regOf(o.r.origine)).includes(q)||o.r.ing.some(x=>nrm(ingNom(x[0])).includes(q))))
     .map(o=>({...o,s:scoreR(o.r,P,I,m,ctx)})).sort((a,b)=>b.s-a.s).slice(0,40);
   const lvTxt=["","un peu plus long","autre niveau"];
   return `<div class="rdh"><div><span class="ro">${esc(fmtDay(d))} · ${mLab(m)}</span><h2 id="pk-h">Choisir un repas</h2><p>Classés selon ton profil, les prix, les rabais et la variété de ton plan. Prix pour ${fmtN(por)} portion${por>=2?"s":""}.</p></div><button type="button" class="rdx" data-pa="pclose" aria-label="Fermer">×</button></div>
   <div class="rdb"><input type="search" id="pkq" placeholder="Chercher (ex. : poulet, Cuba, végé)" aria-label="Chercher une recette" value="${esc(PL.q)}">
-    <div class="pkx">${canLeft?`<button type="button" class="pko alt" data-pa="setleft"><b>Restes du souper d’hier</b><span class="pkm">${esc(RCM[prev.r].nom)}, cuisiné en double</span><span class="pkc">inclus</span></button>`:""}
+    <div class="pkx">${srcs.map(s=>`<button type="button" class="pko alt" data-pa="setleft" data-v="${s}"><b>Restes : ${esc(RCM[P.slots[s].r].nom)}</b><span class="pkm">Cuisiné en plus au souper ${+s.split("-")[0]===I-1?"d’hier":"de "+esc(slotDay(P,s))}</span><span class="pkc">inclus</span></button>`).join("")}
       <button type="button" class="pko alt" data-pa="setnone"><b>Pas de repas</b><span class="pkm">Restaurant, repas chez des amis…</span><span class="pkc">0 $</span></button></div>
     <ul class="pkl">${L.map(({r,f})=>{const c=PC[r.id],t=[];if(ctx.used[r.id])t.push("déjà au plan");if(f)t.push(lvTxt[f]);if(c.sale.length)t.push("en rabais");const v=vegTag(r,c.inf);if(v)t.push(v.toLowerCase());
       return `<li><button type="button" class="pko${cur.r===r.id?" on":""}" data-pa="setr" data-v="${esc(r.id)}"><b>${esc(r.nom)}</b><span class="pkm">${esc(r.origine)} · ${fmtTot(r)} · ${LVL[r.niveau][0]}${t.length?" · "+esc(t.join(" · ")):""}</span><span class="pkc num">${m2(c.per*por)}</span></button></li>`}).join("")||`<li class="note">Aucune recette ne correspond.</li>`}</ul>
@@ -1334,7 +1400,7 @@ plview.addEventListener("click",e=>{
   if(a==="regen"){S.plan=genPlan(true);save();drawPlan(false);window.scrollTo(0,0);return}
   if(a==="lock"){S.plan.slots[k].lock=!S.plan.slots[k].lock;save();drawPlan(true);const b=plview.querySelector(`[data-pa="lock"][data-k="${k}"]`);if(b)b.focus({preventScroll:true});return}
   if(a==="swap"){openPick(k);return}
-  if(a==="open"){const [i,m]=k.split("-"),x=S.plan.slots[k];const rid=x.left?S.plan.slots[`${+i-1}-sou`].r:x.r;openRec(rid,x.left?portions():slotPor(S.plan,+i,m));return}
+  if(a==="open"){const [i,m]=k.split("-"),x=S.plan.slots[k];const rid=x.from?S.plan.slots[x.from].r:x.r;openRec(rid,x.from?(m==="din"?lunchPor():portions()):slotPor(S.plan,+i,m));return}
 });
 const pdlg=$("#pdlg");
 pdlg.addEventListener("input",e=>{if(e.target.id==="pkq"){PL.q=e.target.value;const y=pdlg.querySelector(".pkl");const tmp=document.createElement("div");tmp.innerHTML=pickHTML();y.replaceWith(tmp.querySelector(".pkl"))}});
@@ -1344,7 +1410,7 @@ pdlg.addEventListener("click",e=>{
   if(a==="pclose"){pdlg.close();return}
   if(a==="setr")pChange(P=>{P.slots[k]={r:t.dataset.v,lock:true}});
   else if(a==="setnone")pChange(P=>{P.slots[k]={none:true,lock:true}});
-  else if(a==="setleft")pChange(P=>{P.slots[k]={left:true}});
+  else if(a==="setleft")pChange(P=>{P.slots[k]={from:t.dataset.v,lock:true}});
 });
 function applyRoute(){
   const h=location.hash.slice(1),r=["prix","recettes","plan"].includes(h)?h:"config";
