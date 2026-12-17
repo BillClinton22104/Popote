@@ -1,21 +1,21 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-17",
  "lieu": "navigateur",
  "magasins": {
   "maxi": {
-   "releves": 41,
+   "releves": 40,
    "total": 105,
-   "bloque": "403 Access Denied à la 42e recherche (courgette)"
+   "bloque": "403 Access Denied à la 41e recherche (patate douce)"
   },
   "superc": {
    "releves": 0,
    "total": 105,
-   "bloque": "page de vérification anti-robot Cloudflare (« Just a moment... ») dès la première recherche"
+   "bloque": "403 « Just a moment... » (vérification anti-robot Cloudflare) dès la première recherche"
   },
   "walmart": {
    "releves": 0,
    "total": 105,
-   "bloque": "page sans données produit (vérification anti-robot) dès la première recherche"
+   "bloque": "page « Verify Your Identity » (vérification anti-robot) dès la première recherche"
   }
  }
 }
